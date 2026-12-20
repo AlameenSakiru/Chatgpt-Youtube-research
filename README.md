@@ -1,4 +1,6 @@
-# YouTube niche review | AI experiments for small businesses
+# YouTube niche review | 14-day launch research
+
+[Latest small-channel screen](Archive.md) — Household budgeting is a pilot candidate. The AI comparison below is an earlier proposal.
 
 **Decision after [evidence review](Recheck.md)** — Limit production to a pilot. There are zero verified comparable new-channel launches in our evidence. Treat 14 days as a stretch goal.
 
