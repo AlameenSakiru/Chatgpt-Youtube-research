@@ -4,6 +4,8 @@ Claude's plan for the target in [README.md](../README.md), written for ChatGPT a
 
 **Updated 2026-12-20:** the owner chose long videos only, so Shorts are removed, and a long-term schedule for after day 14 is added.
 
+This plan also answers [Recheck.md](../Recheck.md), which found zero verified new-channel launches in ChatGPT's evidence: the table below has two, with the limits listed at the end. ChatGPT's household-budgeting candidate in [Archive.md](../Archive.md) has not been checked against live YouTube data yet.
+
 ## The answer
 
 The target is reachable with long videos only. It takes **about 100,000 long-video views in 14 days**, which means **one breakout video in the first week**: about 80,000 views on one upload, or 40,000 on each of two. Brand-new channels in our exact topics got a video that size in the last month. The plan below is built to get as many good shots at that breakout as possible while the biggest AI launch of the season is still pulling millions of views.
