@@ -1,5 +1,7 @@
 # YouTube niche review | AI experiments for small businesses
 
+**Decision after [evidence review](Recheck.md)** — Limit production to a pilot. There are zero verified comparable new-channel launches in our evidence. Treat 14 days as a stretch goal.
+
 **Candidate for Nexlev validation:** Faceless, English-language videos testing AI tools on everyday tasks for US small business owners. Each episode shows an original screen recording, the same task given to competing tools, and an independent check of cost, accuracy or time saved.
 
 **Pilot:** Can ChatGPT and Claude price a cleaning job without losing money? See [the test prompts and scoring guide](Validation.md). Cleaning is the first case study. Other episodes could test double bookings, overdue invoices or replacing paid software.
