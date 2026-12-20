@@ -1,29 +1,19 @@
-# YouTube niche review | 14-day launch research
+# Can AI do the paperwork? A 14-day YouTube sprint
 
-[Latest small-channel screen](Archive.md) — Household budgeting is a pilot candidate. The AI comparison below is an earlier proposal.
+Test AI on everyday small-business jobs. Show the input, the output and the human check. Start with cleaning businesses and keep customer data fictional. A person records and narrates every experiment.
 
-**Decision after [evidence review](Recheck.md)** — Limit production to a pilot. There are zero verified comparable new-channel launches in our evidence. Treat 14 days as a stretch goal.
+**Publish the first checked long-form video within 48 hours of kickoff.** Day 1 begins at publication. Aim for 100,000 organic long-form views in 14 days. No Shorts or paid traffic. This is a stretch goal with no verified first-month precedent in the supplied evidence.
 
-**Candidate for testing** Faceless, English-language videos testing AI tools on everyday tasks for US small business owners. Each episode shows an original screen recording, the same task given to competing tools, and an independent check of cost, accuracy or time saved.
+|Start here|Purpose|
+|---|---|
+|[Response](Response.md)|Decision, official sources, evidence gaps and answers to both reports|
+|[Launch](Launch.md)|Calendar, production priorities and watch-hour scenarios|
+|[Validation](Validation.md)|Day-4 prompts, answer keys and scoring|
+|[Sprint workbook](Sprint.xlsx)|Daily totals, both thresholds, search audit and test log|
+|[Quote tracker](QuoteTracker.xlsx)|Fictional follow-up jobs for the first video|
 
-**Pilot:** Can ChatGPT and Claude price a cleaning job without losing money? See [the test prompts and scoring guide](Validation.md). Cleaning is the first case study. Other episodes could test double bookings, overdue invoices or replacing paid software.
+For ad eligibility, track 1,000 subscribers and 4,000 qualified public watch hours in 12 months. [YouTube’s update](https://support.google.com/youtube/answer/12843009?hl=en) raises the hours requirement for new creators to 8,000 in 365 days on February 1, 2027. Check Studio Earn. The treatment of pending applications remains unclear.
 
-**14-day goal:** 1,000 subscribers and 4,000 qualified public watch hours. At four minutes per view and 1.6% net subscriber conversion, that takes 62,500 qualifying long-form views. The stretch target is 75,000. These are planning assumptions. High RPM, low competition and rapid growth remain unverified.
+## Research history
 
-## Direct YouTube search review
-
-Compare AI business experiments, small business software comparisons and cleaning business pricing tutorials. Search for “ChatGPT vs Claude business tasks”, “AI for small business”, “replace paid software with AI” and “cleaning business pricing calculator”.
-
-- Record the first 10 organic long-form results per query before filtering, including low-view videos. Save the date, rank and URL. Deduplicate across queries. Look for English-language channels under 25,000 subscribers, especially those with a first upload in the last 90 days. Separate Shorts from long-form.
-- Link channels and videos. Record publication dates, duration, channel size, and first 14 days of views if available. Mark unavailable history as unknown. Include typical results alongside outliers.
-- Compare competition, faceless production methods and originality risks. Identify examples where several uploads succeeded on the same channel.
-- Label estimated RPM and earnings by source, geography and date. Public views alone cannot confirm earnings, subscriber conversion or qualified hours.
-- Recommend a pilot, a different niche, or further research, with supporting evidence.
-
-## Files
-
-- [Validation.md](Validation.md) contains the current pilot and evidence limitations.
-- [Evidence.csv](Evidence.csv) lists four AI commentary examples from a Canadian trending snapshot. They do not establish new-channel performance.
-- [Launch.md](Launch.md) contains the earlier cleaning-only fallback plan.
-- [Sprint.xlsx](Sprint.xlsx) tracks progress and competitor research.
-- [QuoteTracker.xlsx](QuoteTracker.xlsx) contains fictional demo records.
+Read [the earlier review](reports/AI%20small%20business%20niche%20review.md) and [Claude’s later sprint plan](reports/14%20day%20target%20plan.md) alongside [the archive screen](Archive.md) and [initial evidence audit](Recheck.md). These are historical proposals. Response.md records the adopted decisions. The December snapshots are in [research notes](research_notes/14%20day%20target%20plan/).
