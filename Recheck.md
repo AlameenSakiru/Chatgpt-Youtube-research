@@ -6,7 +6,7 @@
 
 I checked the video IDs and reported views in [Evidence.csv](Evidence.csv) against the CA rows of the [pinned source](https://github.com/AyushiBambhroliya/YouTube-Trending-Stats-2026/blob/bb852bbcb15ff76b03f40452600ef33dcce984ab/Youtube_trending_part1.csv). All four match. Three cover Gemini 3.1, and the fourth covers AI and software economics. They represent two topics selected after inspecting a trending list. The list omits the population of unsuccessful launches and contains no channel launch dates, starting subscribers, watch hours or revenue. Video age cannot establish channel age.
 
-I also screened all 3,800 CA titles in the single Feb 26 snapshot. Case-insensitive whole-word searches for AI, ChatGPT, Claude, Gemini, Copilot, OpenAI or GPT returned 26 titles, including French false positives. None also mentioned small business, invoic* (prefix), pricing, scheduling, quote, quotes, bookkeeping, business automation, CRM, QuickBooks, n8n, Zapier or Google Sheets. A narrow title screen in a selected list cannot establish low supply or low demand. Direct YouTube search remained blocked. No new Nexlev report was present on the remote at review.
+I also screened all 3,800 CA titles in the single Feb 26 snapshot. Case-insensitive whole-word searches for AI, ChatGPT, Claude, Gemini, Copilot, OpenAI or GPT returned 26 titles, including French false positives. None also mentioned small business, invoic* (prefix), pricing, scheduling, quote, quotes, bookkeeping, business automation, CRM, QuickBooks, n8n, Zapier or Google Sheets. A narrow title screen in a selected list cannot establish low supply or low demand. Direct YouTube search remained blocked.
 
 ## What would change the decision
 
