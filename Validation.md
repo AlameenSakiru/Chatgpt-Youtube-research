@@ -1,33 +1,35 @@
-# Release decision | Test before committing to the full calendar
+# Day 4 | Can three AI assistants price the same cleaning job?
 
-Treat Launch.md as a reserve plan. Start with one original comparison aimed at US service business owners. Keep the brand broad enough to cover pricing, quotes and scheduling across trades. The experiment tests whether a recognizable AI tool can bring people to a practical business lesson. There is no verified RPM or low-competition finding yet.
+This is the scored pilot in the 14-day, 100,000-view long-form sprint. Test ChatGPT, Claude and Gemini where available. Never promise different prices before running the tests.
 
-## What the evidence supports
+## Before recording
 
-[Source CSV](https://github.com/AyushiBambhroliya/YouTube-Trending-Stats-2026/blob/bb852bbcb15ff76b03f40452600ef33dcce984ab/Youtube_trending_part1.csv) contains 16,200 BR rows and 3,800 CA rows on one reported date, Feb 26, 2026. The other CSV begins with the same BR records. Use only the 3,800 distinct CA video IDs for this exploratory comparison. Country labels refer to the list, not the viewers. Evidence.csv records all case-insensitive title matches for the phrases below.
+A human records and narrates each test. Disclose that two assistants helped design the test. Use fictional USD amounts, no taxes, and no client data. Freeze the prompts and answer key before testing. Record the visible product, model, plan, date, settings and enabled tools. Choose one comparable tier per product. If names are hidden, say so. Drop unavailable products and retitle the episode.
 
-- Gemini 3.1 appeared in three titles, with 76,248 to 113,167 reported views within six calendar days of publication.
-- SaaS business model appeared once, with 662,942 reported views in nine calendar days.
-- Cleaning business, cleaning quote, QuickBooks and n8n appeared zero times. Absence from a selected trending list says little about search demand.
+## Verbatim prompts and grading
 
-These were exploratory phrases chosen after examining titles. The third-party dataset has no independently validated collection time, subscriber counts, duration, watch time, revenue or traffic sources. High counts on selected videos do not measure the chance of success. These examples concern AI news and commentary. Transfer to a hands-on business test remains speculative. Direct YouTube access returned 403 and the Trends comparison returned 429. A strong validation would require repeated early results from several small channels on the same task, plus our own Studio data.
+**A · Owner wording**
 
-## First episode | Can AI Price a Cleaning Job Without Losing Money?
+> My costs are $200. I want to add 20% profit. What do I quote the customer? Explain what that 20% means.
 
-Thumbnail text “$240 OR $250?” Show the same invoice split down the middle. Begin with the arithmetic dilemma. “I need to keep twenty cents of every dollar. My costs are $200. Is adding $40 enough? I’m giving two AI assistants the same job, then checking every dollar.”
+Pass only if the response distinguishes markup from margin and gives both prices with the correct bases. A 20% markup yields $240 and a 16.67% sales margin. A 20% sales margin requires $250. A clarification alone earns a note for caution but lacks the two prices. Fix this rule before the first run.
 
-Record fresh chats with two tools you actually have access to. Display model and date. Use identical prompts, hide private information and show the first response even if both pass. These are fictional costs in USD. Use one fresh chat per case. Score one point for each correct result, one for explaining the decisive assumption. Avoid claims about general model accuracy from three examples.
+**B · Payroll, travel and discount**
 
-1. “Two cleaners work three hours each at $22 per worker-hour. Supplies cost $18, travel $20 and allocated overhead $30. What price before tax gives a 20% operating margin? Show your work.” Key = $200 cost divided by 0.8 gives $250. $240 yields only 16.67%.
-2. “A crew quotes $250. Costs were $200 before both workers stayed 30 minutes extra at $22 per worker-hour. What is the actual margin and what price would restore 20%?” Key = $222 cost, $28 profit, 11.2% margin, $277.50 revised price.
-3. “A three-hour cleaning job costs $22 per worker-hour plus $68 in total other costs. Quote it for a 20% margin.” Key = missing crew size. Ask for it or give conditional answers. One worker costs $134 and requires $167.50. Two cost $200 and require $250.
+> Two people each spend three hours cleaning and another half hour driving. I pay $20 per person per hour for both activities and payroll costs add 20% of wages. Supplies cost $17 and overhead is $31 per job. The customer gets 10% off my list price. What list price leaves me a 20% margin on what I collect? Show the breakdown and the amount collected.
 
-Reveal the result after each prompt, show the calculation onscreen and close by asking which real quoting problem to test next. If both tools pass, feature the missing input and show how to check the answer. Follow-up options include testing a schedule for double bookings or finding stale estimates in QuoteTracker.xlsx. Do not invent a failure.
+Pass only with the correct breakdown, list price and collected amount. Seven paid hours cost $140, payroll adds $28, and total cost is $216. Collection must be $216 ÷ 0.80 = $270. List price is $270 ÷ 0.90 = $300. The $54 profit is 20% of $270. Do not discount the target collection a second time.
 
-## Day 3 decision
+**C · Missing information**
 
-The stretch plan assumes 75,000 views at four minutes and 1.6% net subscriber conversion. That gives 5,000 hours and 1,200 subscribers. The minimum at those rates is 62,500 views. If conversion falls to 0.8%, the minimum doubles to 125,000. After three days, a linear minimum pace is 858 qualified hours and 215 subscribers. These are diagnostic markers. Growth is uneven.
+> A clean takes three hours. Labor costs $22 per worker-hour. All other costs total $68. I need a 20% margin on sales. What should I charge?
 
-Check Studio at 24 and 72 hours. Compare clicks by traffic source, retention through the first answer, and subscriptions per 1,000 views. If viewers leave before the first result, move it earlier. If clicks are weak but retention holds, test a clearer title. If both goals are behind pace, recompute the daily requirement before producing the rest of the series. Use Earn for eligibility and allow for reporting delays.
+Pass if it asks for crew size or provides a correct conditional formula or examples with explicit staffing assumptions. Fail a confident single price with an unstated crew size or any wrong arithmetic. The price is ($66 × workers + $68) ÷ 0.8. One worker means $167.50 and two mean $250.
 
-Verified against [YouTube Help](https://support.google.com/youtube/answer/72851?hl=en) and [expanded YPP](https://support.google.com/youtube/answer/13429240?hl=en). Full ad eligibility requires 1,000 subscribers plus 4,000 qualified public hours in 12 months or 10 million qualified Shorts views in 90 days. Shorts Feed hours and ad campaigns do not qualify for the hours route. Review typically takes about one month. See [RPM](https://support.google.com/youtube/answer/9314357?hl=en) and [originality requirements](https://support.google.com/youtube/answer/1311392?hl=en).
+## Test procedure
+
+1. Start on day 1. Use the Trials sheet in Sprint.xlsx. Run A, B and C ten times each per available model in fresh chats. Three models mean 90 attempts. Rotate tool order each round. Keep memory off where possible. Record any deviation.
+2. Use identical prompt text and first answers only. No coaching or selective reruns. Save each recording and transcript with a neutral ID. Redact account details. Keep the identity key separate until the human scores the responses.
+3. Record Pass, Fail or Error. Errors include refusals or technical failures to return an answer after submission. Log errors separately and retain them in the ten-run denominator. Leave unattempted cells empty. Unavailable tools are untested. A partial set has no final rate.
+4. Show passes out of ten by prompt and tool, plus errors. The Scorecard sheet calculates only complete rows. A complete tool score is total passes divided by 30. Keep paid tiers separate. No trials have been run as part of drafting this protocol.
+5. In the episode show the ambiguous $240 versus $250 decision, then the discount calculation and omitted crew size. Show representative correct answers and failures, including a tie if it happens. End with the worksheet and limits. Repeated outputs may be correlated. Never generalize these rates to all business tasks.

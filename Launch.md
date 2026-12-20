@@ -1,98 +1,52 @@
-# The Estimate Desk | 14-day channel experiment
+# Applied AI for small businesses | Launch calendar
 
-Assumptions: new channel, English, US audience, no paid traffic, original screen recordings and narration. Working name only. Start the clock on first publication. Prepare three finished videos first. If production capacity is limited, prioritize days 1, 2, 3, 5, 8 and 14.
+Publish long-form videos only. Aim for 100,000 organic views in 14 days. The owner or a designated person runs every test and records original screen footage and narration. Never imply simulated savings were earned. No paid promotion.
 
-## Audience and economics
+## First 48 hours
 
-Serve the owner of a small cleaning company who quotes jobs, chases replies and wonders which jobs actually pay. Promise one usable tool and one worked example per episode. Show the result first. Expand to painters or landscapers only after the core audience responds.
+- Hours 0–6. Confirm presenter availability, country eligibility, two-step verification, advanced features and upload limits. Prepare fictional cases and a clean recording profile. Verify model access on screen. Keep private material out of frame.
+- Hours 6–24. Record one complete test. In [QuoteTracker.xlsx](QuoteTracker.xlsx), ask an available assistant to flag open jobs after at least three days of silence. Confirm Q1 and Q4 total $1,650. Mark Q1 won and expect $450. Reset Q1, move Q2 to three days and expect $2,300. Test a do-not-contact flag. Never send messages.
+- Hours 24–48. Check calculations and audio, add captions, publish the first episode and outline the next. Use “Which of These Five Quotes Should AI Follow Up Today?” Show the finished decision first. A tie or correct answer is a valid result. The three-video prerequisite is retired.
 
-|Candidate|Products advertisers could sell|Why viewers might stay or return|Biggest risk|
-|---|---|---|---|
-|Cleaning estimates and follow-up|Scheduling, CRM, payroll, invoicing|Follow one job from inquiry to profit|Narrow search pool, free tools may attract low spending viewers|
-|Generic AI agents|AI subscriptions and hosting|Live experiments|Rapid changes and similar demos|
-|QuickBooks invoice troubleshooting|Accounting and payment software|Urgent specific problems|One-off fixes, version differences, product access|
-|Consumer credit cards|Banking and financial products|Recurring deals|Trust, changing terms, financial accuracy|
-|General spreadsheet tips|Office software and courses|Wide range of tasks|Weak reason for the same person to watch the next video|
+## Daily choices
 
-These are qualitative hypotheses. Software buying intent supports testing the first niche. It cannot establish high RPM. RPM is creator revenue per 1,000 views, distinct from advertiser CPM or search ad cost per click. Geography, season, format and monetized playbacks matter. Compare long-form RPM in Studio after approval over comparable periods. Never project retroactive ad revenue from qualifying views.
+Day 1 starts at first publication. Target 8–18 minutes where justified. Each row is a production opportunity. Prioritize days 1, 2, 4, 5, 7, 9, 11 and 14 when time is scarce. A 4–6 hour daily budget is unconfirmed. Reserve time for the scored test before optional uploads.
 
-## Evidence and missing checks
+|Day|Viewer question or output|What to check|
+|---|---|---|
+|1|Which five quotes need action?|Show the tracker test. Begin logging day-4 runs.|
+|2|Can AI handle a day of cleaning paperwork?|Run a supervised fictional batch of bookings, payments and one cancellation. Reconcile the cash received. No autonomous 24-hour claim.|
+|3|Can a beginner turn a messy request into a usable job sheet?|Show missing inputs. Finish and independently score the day-4 trials. Defer a full course.|
+|4|What should a three-hour clean cost?|Use the [pricing protocol](Validation.md). Show pass rates and the most costly error, if any.|
+|5|What changes the leading result?|Repeat the most useful early test with one new constraint, such as travel time.|
+|6|Does a newly available feature improve scheduling?|Demonstrate it directly or test a double booking without a release hook.|
+|7|Free spreadsheet, paid software or AI for the same five jobs?|Use only tools actually tested. Compare fees and time to correct errors.|
+|8|Can a second assistant spot a duplicate invoice?|Use a known duplicate and a legitimate recurring invoice.|
+|9|Does a cancellation erase the day’s profit?|Compare booked revenue, collected cash and sunk labor.|
+|10|Can AI route three jobs around a fixed appointment?|Show travel buffers and check feasibility manually.|
+|11|Which overdue invoices still need reminders?|Reconcile partial payments and suppress paid invoices.|
+|12|What happens when a customer changes scope?|Compare the original and revised written quote. Check Studio Earn.|
+|13|Does the strongest test generalize to lawn care?|Use a new case with equipment costs. Skip if the audience wants more cleaning tests.|
+|14|Which AI decisions held up after two weeks?|Publish verified outcomes, corrections and the channel’s actual progress.|
 
-I searched 2,061 JSON files under workflows in [this public n8n collection](https://github.com/Zie619/n8n-workflows/tree/94007c1445d9258a7da116646b79473e7c7c3282/workflows). Among 1,059 unique lowercased, trimmed workflow names, 31 matched chatbot|chat bot, 21 ai agent, 14 (?<![a-z])leads?(?![a-z]), 7 invoic, 0 quote|estimate and 0 contractor|plumb|roofing|hvac|cleaning service. Categories overlap. Names can miss functionality. This is a convenience sample of templates, not a sample of YouTube videos or buyers. The only takeaway is a possible angle for an original demo. Zero mentions could also mean little demand.
+## Reading Sprint.xlsx
 
-Live YouTube results, Trends, policy pages and ad benchmarks were blocked. No measured competition, RPM ranking or breakout probability is available. Before committing the full schedule, use the Search audit tab. Run US English signed-out YouTube searches for the six phrases below. Log the first ten organic long-form results per query, flag duplicates, and note if the exact task is shown start to finish. Compare median views per day of recent relevant videos alongside age and channel size. Older lifetime averages can hide recent spikes. Compare US YouTube Search in Google Trends over 12 months and five years, using a common comparison term across batches. Missing data is inconclusive.
+Enter daily organic public long-form views, minutes and net subscriber changes in B–D. Column J takes cumulative qualified hours from Studio Earn. Enter zero when Studio reports zero. On rows without J the workbook estimates hours from minutes. The two gap columns always show both policies. Prefer Studio over estimates and record its reporting date in the notes. Count day 14 only through the end of the sprint. Exclude ad campaigns and nonqualifying watch time.
 
-- cleaning business estimate spreadsheet
-- how to price a house cleaning job
-- cleaning quote follow up
-- cleaning business CRM Google Sheets
-- QuickBooks overdue invoice reminder
-- n8n lead follow up
+|Scenario at 1% net conversion|Qualified hours required|Views for hours at 4.5 minutes|Views for both|
+|---|---:|---:|---:|
+|[Current entry](https://support.google.com/youtube/answer/72851?hl=en)|4,000 in 12 months|53,334|100,000|
+|[New creators from February 1, 2027](https://support.google.com/youtube/answer/12843009?hl=en)|8,000 in 365 days|106,667|106,667|
 
-Provisional test rule, not an industry benchmark: prefer a cluster with two different small channels (under 25k subscribers) each drawing 5k+ views on a relevant upload within 90 days of publication, and fewer than four complete current demos in the top ten for a specific follow-up query. Confirm recent views using videos no older than 90 days. If pricing has traction but follow-up is quiet, lead with pricing. If neither shows traction, test the invoice angle before producing a full series. Even 5k in 90 days is far below sprint pace.
+Both require 1,000 subscribers. At 100,000 views, 4.5 minutes yields 7,500 hours. At 4.8 minutes it yields 8,000. At 0.5% conversion the subscriber target requires 200,000 views. These are illustrative. Apply promptly when Studio allows it. Review is separate, and the transition rule for pending cases is unclear.
 
-## Full ad eligibility and pace
+|Checkpoint|Views|Subs|Estimated hours at 4.5 minutes|Decision|
+|---|---:|---:|---:|---|
+|Day 5|15,000|150|1,125|Give the strongest topic a second distinct test.|
+|Day 7|40,000|400|3,000|Recalculate each gap per remaining day. At this pace marker 60,000 more views are needed in seven days.|
+|Day 12|Check actuals|Check actuals|Check Earn|Apply if eligible. Reporting delays vary.|
+|Day 14|100,000|1,000|7,500|Record outcomes separately. Extend the timeline for unmet thresholds.|
 
-Planning baseline to recheck in Studio → Earn and [YPP Help](https://support.google.com/youtube/answer/72851?hl=en): 1,000 subscribers plus 4,000 valid public watch hours in 12 months OR 10 million valid public Shorts views in 90 days. The [expanded program](https://support.google.com/youtube/answer/13429240?hl=en) has a lower entry threshold in eligible regions for limited features. It does not unlock full watch-page ad sharing. Verify creator country, two-step verification, advanced features, strike status and AdSense for YouTube. Review takes additional time. Keep original source files and observe [monetization policies](https://support.google.com/youtube/answer/1311392?hl=en). No purchased engagement, recycled clips or mass-produced near-duplicates.
+Check each video at 24 and 72 hours. Compare impressions and clicks within traffic sources, retention through the first answer, watch hours and subscribers per thousand views. Change one packaging element if reach is adequate and clicks are weak. Move the result earlier when viewers leave before it. One low-reach upload is inconclusive.
 
-Long-form views required = larger of 240,000 / average minutes viewed and 1,000 / net subscribers per view, rounded up. Assumes all watch time qualifies and all subscriptions come from these views.
-
-|Minutes/view|Net sub rate|Views required|Main constraint|
-|---:|---:|---:|---|
-|3|1%|100,000|Subscribers|
-|4|2%|60,000|Both|
-|5|1.5%|66,667|Subscribers|
-|6|2.5%|40,000|Hours|
-
-At 4 minutes and 2%, aim above 60k. A 10% buffer gives 66k views, 4,400 hours and 1,320 subscribers. Ten uploads averaging 6,600 views each by day 14 is ambitious. One possible distribution is 30k + 15k + eight at 2,625. This is a target, not a forecast. A Shorts-only sprint would need about 714,286 valid views daily. Use Shorts for discovery only. Shorts Feed hours and paid campaign hours do not count toward 4,000.
-
-Enter daily channel-wide organic public long-form views and minutes and all net new subscribers in Sprint.xlsx, starting from zero. Enter cumulative valid hours in J when available. Studio Earn is authoritative and can lag. Checkpoints at the unbuffered pace:
-
-|Day|Views|Hours|Net subscribers|
-|---:|---:|---:|---:|
-|3|12,858|858|215|
-|7|30,000|2,000|500|
-|10|42,858|2,858|715|
-|14|60,000|4,000|1,000|
-
-## Publishing calendar
-
-Aim for 7–12 minutes when the demonstration warrants it. Each upload gets one specific promise, a visible test and an end screen leading to the next task. Use fictional records. Publish templates only after removing private metadata and testing a fresh copy.
-
-|Day|Title or activity|Thumbnail or action|
-|---:|---|---|
-|1|Which Cleaning Quotes Need a Follow-Up? Build This Free Tracker|$1,650 WAITING|
-|2|What Should You Charge for a 3-Hour Clean? Build a Price Calculator|3 HOURS × 2 PEOPLE|
-|3|I Tested 3 Cleaning Quotes Against the Same Costs|WHICH JOB PAYS?|
-|4|Clip the two-person labor mistake into a Short. Link day 2 as related video.|Review first 30 seconds and search terms|
-|5|Turn a Cleaning Request Form Into a Job List in Google Sheets|FORM → JOB LIST|
-|6|How to Follow Up on a Cleaning Estimate Without Chasing People|Show two drafts and when to stop|
-|7|Compare first 48 hours of each video. Answer a real question with a Short if available.|Update end screens and playlist|
-|8|Recurring vs One-Time Cleans: Which Pays More per Hour?|Include travel and setup|
-|9|Build a Weekly Cleaning Schedule That Catches Double Bookings|ONE CREW, TWO JOBS|
-|10|Cut a Short showing the conflict. Recalculate required daily pace.|Compare against day 7|
-|11|Find Overdue Cleaning Invoices Without Sending Duplicate Reminders|PAID ALREADY?|
-|12|Free Spreadsheet or Paid Cleaning CRM? Test the Same 5 Jobs|Only compare software actually tested|
-|13|Collect viewer questions and test the most requested change.|Link best two episodes both ways|
-|14|From First Call to Paid Invoice: Run a Cleaning Job With Me|One new case, including a cancellation|
-
-## First recording
-
-Opening: “Five estimates went out. Only two need a follow-up today. They're worth $1,650 combined. I'll show you how to find them and how to keep a closed job off the list.”
-
-1. Show QuoteTracker.xlsx with the sample rows. Explain that these are fictional open estimates, not recovered revenue. Import into Google Sheets or open in Excel. Verify H2 displays $1,650.
-2. Rebuild one row. Columns A–D are manual inputs. Update days since contact each review. Three days is an example business rule. Respect customer preferences.
-3. Explain E2 and F2. Filter E for Review today. Q1 and Q4 qualify. H2 sums all due rows regardless of the filter.
-4. Change Q1 to Won. Expected total $450. Reset it, then change Q2 to three days. Expected total $2,300. Show Do not contact suppressing a reminder. No messages are sent.
-5. Draft a personal follow-up for a customer who requested a quote. “Hi Sam, did the estimate cover the rooms you wanted included? Happy to revise it if I missed anything.” Review manually.
-6. Close: “Before you discount that quote, check what the job actually costs. In the next video we’ll price a three-hour clean with two people.” Link day 2 once live.
-
-Day 2 example: two workers × three hours × $22 fully loaded hourly cost = $132. Add $18 supplies, $20 travel and $30 allocated overhead = $200. A 20% illustrative operating margin requires $200 / 0.8 = $250. Adding 20% instead gives $240 and a 16.7% margin. State assumptions and replace with local costs. Day 3 compares $210, $240 and $250, then adds one unexpected worker-hour to test downside.
-
-## Decisions at 48 hours and day 7
-
-Compare similar traffic sources at the same upload age. Low impressions alone cannot diagnose a bad thumbnail. With meaningful impressions but weaker click-through than peers, change one title or thumbnail element. Good clicks and a sharp opening drop suggest showing the finished result earlier. Strong watch time but weak subscriptions calls for a more specific next episode and a visible series link. If one topic produces twice the watch hours of the median at equal age, replace the next unrecorded slot with a distinct follow-up. Avoid repeating the same template.
-
-Daily remaining views = max(hours left × 60 / observed minutes per view, subs left / observed net sub rate) / days left. If either rate is zero, diagnose before forecasting. At day 7 with 10k views, 4 minutes per view and 1% conversion, 90k more views are needed for subscribers alone, about 12,858/day. If results stay far below pace, extend the timeline and keep the strongest topic. Do not buy traffic to close the gap.
-
-Reference for later checks: [RPM and CPM](https://support.google.com/youtube/answer/9314357?hl=en) and [Google Trends](https://trends.google.com/trends/).
+For the next 90 days aim for two weekly long videos, one practical walkthrough and one tool comparison. Add a timely release test only when capacity allows. Review median results monthly. Verify affiliate terms, disclose links and track conversions separately from eligibility.
