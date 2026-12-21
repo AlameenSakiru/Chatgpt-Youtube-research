@@ -5,6 +5,8 @@ A. witness   who-was-asked searches: which people close to Hitler, or which comm
 B. durable   this year's top results for the format, to find testimony channels older than two months
 C. reread    a fourth reading of every new World War 2 channel counted so far
 D. niches    more searches in the six runner-up niches, and ten niches never tested, all with the "this week" filter
+E. fresh     twelve more World War 2 searches with the "this week" filter, to test title ideas on channels not seen before
+F. candidate nine possible first titles, each searched by relevance and by this month's views, to see who already made the video
 
 Then the /videos page of every channel in A, B and D. Needs network access to www.youtube.com. Output goes to COHORT_DIR
 (default: ./cohort_final). Reuses collect_pass1.py from the first study."""
@@ -41,15 +43,23 @@ D = {'Psychology explainers': ['psychology of people who live alone', 'signs of 
      'Health and the body': ['what happens to your body when', 'doctor explains symptoms', 'nutrition science explained'],
      'Cars and machines': ['classic cars forgotten', 'worst car engines', 'tractor history documentary'],
      'Cold War and espionage testimony': ['they asked kgb officer', 'defector interview cold war', 'cia officer revealed']}
+E = [(q, WEEK) for q in ['they asked Göring', 'they asked Speer', 'they asked hitler', 'they asked german general', 'what hitler was really like', 'german pows shocked by america',
+                         'ww2 color footage restored', 'entire history of ww2', 'why hitler never invaded', 'hitler documentary', 'luftwaffe documentary', 'nazi officer after the war']]
+
+F = [(q, sp) for q in ['They Asked Göring Why Germany Lost to America', 'They Asked Göring Why Germany Lost the War', 'They Asked Göring When He Knew the War Was Lost',
+                       'They Asked Göring What He Thought of America', "They Asked Hitler's Sister What He Was Like", 'They Asked Speer Why Germany Lost the War', 'They Asked Keitel What Hitler Was Like',
+                       'What Germans Really Thought When the First Americans Walked In', "They Asked Hitler's Doctors What Was Wrong With Him"] for sp in (ANY, MONTH)]
 
 def cid(url): return url.rsplit('/', 1)[1]
 def run(q, sp, part, sink):
     rows = cohort.search(q, sp); print(f'[search] {part} | {LABEL[sp]} | {q} -> {len(rows)}', flush=True); time.sleep(1.5)
     for r in rows:
         if r['channel_id'] and r['channel_id'] not in sink: sink.append(r['channel_id'])
-plan = {'witness': [], 'durable': [], 'reread': []}
+plan = {'witness': [], 'durable': [], 'reread': [], 'fresh': [], 'candidate': []}
 for q, sp in A: run(q, sp, 'witness', plan['witness'])
 for q, sp in B: run(q, sp, 'durable', plan['durable'])
+for q, sp in E: run(q, sp, 'fresh', plan['fresh'])
+for q, sp in F: run(q, sp, 'candidate', plan['candidate'])
 ww = [cid(r['channel_url']) for r in csv.DictReader(open(os.path.join(STUDY, 'history_new_channels.csv'))) if r['topic_group'] == 'World War 2 era']
 ww += [cid(r['channel_url']) for r in csv.DictReader(open(os.path.join(NOTES, 'Niche reconfirmation', 'third_sample_channels.csv'))) if r['world_war_2_channel'] == 'True']
 ww += [cid(r['channel_url']) for r in csv.DictReader(open(os.path.join(NOTES, 'WWII Casebook setup review', 'uploaded_today_new_channels.csv')))] if 'channel_url' in open(os.path.join(NOTES, 'WWII Casebook setup review', 'uploaded_today_new_channels.csv')).readline() else []
@@ -58,7 +68,7 @@ for niche, qs in D.items():
     plan['niche: ' + niche] = []
     for q in qs: run(q, WEEK, niche, plan['niche: ' + niche])
 json.dump(plan, open(cohort.BASE + '/plan.json', 'w'))
-ids = list(dict.fromkeys(c for k in ['reread', 'witness', 'durable'] + [k for k in plan if k.startswith('niche')] for c in plan[k]))
+ids = list(dict.fromkeys(c for k in ['reread', 'witness', 'durable', 'fresh', 'candidate'] + [k for k in plan if k.startswith('niche')] for c in plan[k]))
 print('[plan]', {k: len(v) for k, v in plan.items()}, 'unique', len(ids), flush=True)
 fails = 0
 for i, c in enumerate(ids, 1):
@@ -78,7 +88,7 @@ with open(os.path.join(OUT, 'channel_snapshots_final.jsonl'), 'w') as f:
                             'uploads': [{'views': r[0], 'age': r[1], 'length': r[2], 'title': r[3]} for r in d['rows']]}, ensure_ascii=False) + '\n')
 with open(os.path.join(OUT, 'search_results_final.csv'), 'w', newline='') as f:
     w = csv.writer(f); w.writerow(['part', 'filter', 'search_query', 'fetched_utc', 'position', 'video_title', 'channel', 'views', 'age_label', 'length', 'video_id', 'channel_id'])
-    for part, lst in [('witness', A), ('durable', B)] + [('niche: ' + n, [(q, WEEK) for q in qs]) for n, qs in D.items()]:
+    for part, lst in [('witness', A), ('durable', B), ('fresh', E), ('candidate', F)] + [('niche: ' + n, [(q, WEEK) for q in qs]) for n, qs in D.items()]:
         for q, sp in lst:
             d = json.load(open(f"{cohort.BASE}/search/{hashlib.md5((q + sp).encode()).hexdigest()[:12]}.json"))
             for i, r in enumerate(d['rows'], 1): w.writerow([part, LABEL[sp], q, d['fetched'], i, r['title'], r['channel'], r['views'], r['age'], r['length'], r['id'], r['channel_id']])

@@ -1,6 +1,6 @@
 # Evidence for the final niche decision and first title
 
-## Decision rule, written before any of this data was collected (21 December 2026, 22:10 UTC)
+## Decision rule, written before any of this data was collected (committed 21 December 2026, 23:41 UTC; the first page was fetched at 23:42)
 
 The question is whether to commit to World War 2 testimony as the channel. Six tests, each with its pass mark fixed in advance.
 
