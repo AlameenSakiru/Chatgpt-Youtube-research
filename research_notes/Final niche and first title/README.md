@@ -16,3 +16,11 @@ The question is whether to commit to World War 2 testimony as the channel. Six t
 - **Go** if tests 1, 2 and 3 pass and at least two of 4, 5 and 6 pass.
 - **No-go** if test 1 or test 3 fails.
 - **Go with a changed plan** in any other case.
+
+### Definitions fixed before any other-niche channel page was read (committed 21 December 2026, just after the searches began)
+
+- **Clear margin (test 1):** a pass rate at least 10 percentage points above the pooled testimony rate, on 10 or more new English channels. If the 95% ranges overlap, the report says so.
+- **Format (test 1):** a channel counts as using a format when 30% or more of its listed titles match it. The formats are the same for every niche and are listed in `scripts/analyze_final.py`: testimony, why or real reason, how, numbered list, then and now or what happened to, secret or truth, full documentary, comparison, speaking to "you". Channels are also split by typical length: under 8 minutes, 8 to 20, 20 to 60, over 60.
+- **Sampling (tests 1 and 2):** only channels found by "uploaded this week" or "uploaded today" searches count. Channels found in "top of the month" or "top of the year" results are already winners and would flatter the numbers.
+- **Older than two months (test 3):** the account was created more than 61 days before the reading, or the oldest listed upload is two months old or more. Channels found in top results and channels found in "this week" results are shown apart.
+- **Title rule:** `scripts/title_rule.py` was fixed in commit `49fde89`. It is tested only on channels that were not in any earlier file.
