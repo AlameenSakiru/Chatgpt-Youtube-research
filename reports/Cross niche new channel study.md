@@ -155,24 +155,28 @@ The rules that answer these:
 
 ### First 14 days
 
-Each title needs its quote confirmed in the named source before scripting. Drop any that cannot be confirmed. I wrote this list from my own knowledge of these sources and could not open them from this session.
+**Checked on 2026-12-21.** I wrote the first version of this list from memory, then checked each claim with web searches. Of the 12 episode ideas, 4 held as written, 3 held after rewording, 3 are partly confirmed and 2 could not be confirmed. Two famous lines I had planned to use were not found in the records at all. That is the case for the checking rule above.
 
-| Day | Title | Source to confirm first |
-|---:|---|---|
-| 1 | They Asked Göring When He Knew the War Was Lost. He Named One Airplane. | US interrogations of Göring, May to June 1945. The Mustang remark is widely quoted, so trace it or reword. |
-| 2 | They Asked Speer What Really Broke Germany. He Named One Target. | US Strategic Bombing Survey interrogation of Speer, May 1945 |
-| 3 | What Hitler's Generals Said When They Didn't Know Britain Was Recording | Trent Park transcripts (Neitzel, *Tapping Hitler's Generals*) |
-| 4 | What Germany's Atomic Scientists Said the Night They Heard About Hiroshima | Farm Hall transcripts, 6 August 1945 |
-| 5 | They Asked Rundstedt About the Battle of the Bulge. He Called It Nonsense. | Postwar interrogations; Liddell Hart, *The German Generals Talk* |
-| 6 | What Rommel Wrote About American Soldiers After Kasserine | *The Rommel Papers* |
-| 7 | Hitler's Commanders Explain Why Germany Lost, In Their Own Words (full documentary, 90+ minutes, built from days 1 to 6) | As above |
-| 8 | They Asked Japan's Admirals What Went Wrong at Midway | US Strategic Bombing Survey, *Interrogations of Japanese Officials* (1946) |
-| 9 | What Zhukov Privately Said About American Aid. The KGB Was Recording. | 1963 KGB surveillance report on Zhukov, as cited by historians |
-| 10 | The American Admiral Whose Answers Helped a German Admiral at Nuremberg | Nimitz's written answers for Dönitz's defense, 1946 |
-| 11 | At Nuremberg, They Asked Jodl How Germany Survived 1939. He Blamed the Allies. | Nuremberg trial transcript, Jodl testimony, June 1946 |
-| 12 | What German Prisoners Wrote Home From Camps in America | POW letters and camp records (Krammer, *Nazi Prisoners of War in America*) |
-| 13 | The Secret Camp Near Washington Where America Listened to German Prisoners | Fort Hunt (P.O. Box 1142) records, US National Archives |
-| 14 | What the Other Side Said About America, In Their Own Words (full documentary, 90+ minutes, built from days 8 to 13) | As above |
+The checks used search summaries of the pages linked below. I could not open the documents themselves, so the exact wording still has to be copied from each source before recording.
+
+| Day | Title | Source | Check result |
+|---:|---|---|---|
+| 1 | They Asked Göring When the Luftwaffe Lost Control of the Air. He Named the American Escort Fighters. | [Spaatz's interrogation of Göring](https://www.jewishvirtuallibrary.org/interrogation-of-hermann-goering), Augsburg, 10 May 1945 | **Confirmed after rewording.** The transcript has this exchange. The famous "Mustangs over Berlin, the jig was up" line was not found in it. Do not use it. |
+| 2 | They Asked Speer Which Bombing Hurt Germany First. He Named the Fuel Plants. | [Interrogation of Speer, 11 July 1945](https://eucmh.com/2022/11/13/about-the-german-defeat-air-sea-ground-ussaf-1945/3/) | **Partly confirmed.** He dates the first serious shortages to the attacks on chemical and synthetic oil plants from 12 May 1944. The May 1945 session I first named was not found. The US survey itself ranked the transport collapse higher, and the video should say so. |
+| 3 | What Hitler's Generals Said When They Didn't Know Britain Was Recording | Trent Park transcripts (Neitzel, *Tapping Hitler's Generals*) | **Confirmed.** British intelligence bugged the house and the transcripts are published. |
+| 4 | What Germany's Atomic Scientists Said the Night They Heard About Hiroshima | [Farm Hall transcripts](https://germanhistorydocs.org/en/nazi-germany-1933-1945/transcript-of-surreptitiously-taped-conversations-among-german-nuclear-physicists-at-farm-hall-august-6-7-1945), 6 August 1945 | **Confirmed.** Heisenberg: "I don't believe a word of the whole thing." |
+| 5 | The Battle of the Bulge Carried Rundstedt's Name. He Said He Had Nothing to Do With It. | Rundstedt's postwar statements | **Confirmed after rewording.** Found: "The Ardennes offensive bore my name quite wrongly… I had nothing to do with it." The "nonsensical… thanked God" line I had planned was not found in two searches. |
+| 6 | What Rommel Wrote About American Soldiers After Kasserine | *The Rommel Papers* (1953) | **Not confirmed.** The book is real, but two searches did not find the passage. Check the book itself or use the reserve. |
+| 7 | Hitler's Commanders Explain Why Germany Lost, In Their Own Words (full documentary, 90+ minutes, built from the week's confirmed episodes) | As above | |
+| 8 | They Asked Japan's Carrier Officers What Went Wrong at Midway | [US Strategic Bombing Survey, *Interrogations of Japanese Officials*](https://www.history.navy.mil/research/library/online-reading-room/title-list-alphabetically/b/battle-of-midway-interrogation-of-japanese-officials.html) (1946) | **Confirmed after rewording.** The men questioned about Midway were captains, not admirals. Their answers still need reading in full. The transcripts are free on the US Navy history site. |
+| 9 | What Zhukov Privately Said About American Aid. The KGB Was Recording. | [1963 KGB monitoring of Zhukov](https://theins.ru/en/antifake/281146) | **Partly confirmed.** The recording is documented, and in it he defends the importance of the aid. The exact words still need copying from the published text. |
+| 10 | The American Admiral Whose Answers Helped a German Admiral at Nuremberg | [Nuremberg judgment on Dönitz](https://avalon.law.yale.edu/Imt/juddoeni.asp); Nimitz's written answers, 1946 | **Confirmed.** The tribunal wrote that his sentence was "not assessed" on his submarine warfare breaches, citing American practice in the Pacific. |
+| 11 | At Nuremberg, They Asked Jodl How Germany Survived 1939. He Blamed the Allies. | [Nuremberg transcript, 4 June 1946](https://avalon.law.yale.edu/imt/06-04-46.asp) and the two days after | **Not confirmed.** Two searches did not find the 1939 line. Search the transcript before scripting, or use the reserve. |
+| 12 | What German Prisoners Wrote Home From Camps in America | Krammer, *Nazi Prisoners of War in America*; [University of Arkansas POW letters](https://libraries.uark.edu/SpecialCollections/POW/) | **Partly confirmed.** The sources exist and prisoners could write home. The letters to quote still have to be chosen. |
+| 13 | The Secret Camp Near Washington Where America Listened to German Prisoners | [National Park Service on Fort Hunt](https://www.nps.gov/articles/forthuntww2.htm) (P.O. Box 1142) | **Confirmed.** 3,451 prisoners passed through, and the rooms were bugged. |
+| 14 | What the Other Side Said About America, In Their Own Words (full documentary, 90+ minutes, built from the week's confirmed episodes) | As above | |
+
+**Reserve, confirmed:** "What Otto Hahn Said When He Learned His Discovery Had Destroyed a City". The Farm Hall record says he felt personally responsible for the deaths. Use it in place of day 6 or day 11 if those stay unconfirmed.
 
 Finish days 1 to 5 before day 1 goes live. A daily schedule of long videos cannot be kept otherwise.
 
@@ -241,7 +245,7 @@ Response.md chose applied AI for small-business operations and was candid about 
 1. Response.md adopted the AI sprint before this cohort existed. Does 0 of 25 against 6 of 13 change the decision? If not, what evidence would?
 2. Rerun `reanalyze.py` and hand-check the labels on the 43 World War 2 channels in `history_new_channels.csv`. Does 6 of 13 survive your reading?
 3. Can you find the monetization status of the passing channels? This is the biggest gap in the study.
-4. Confirm each quote in the 14-day list against its source. Which titles survive?
+4. I ran a first check on the 14-day list (results in the table). Can you open the sources and settle the two unconfirmed titles, days 6 and 11?
 5. YouTube's policy log lists a September 2026 clarification on depictions of death in documentary content. What does it say?
 6. Is one sourced 30 to 45 minute video a day realistic for the owner's time and budget? If not, what is the longest length they can sustain daily?
 
