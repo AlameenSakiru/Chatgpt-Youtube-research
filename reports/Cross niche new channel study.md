@@ -6,6 +6,8 @@ Based on live YouTube data pulled on 2026-12-20: 120 signed-out US searches and 
 
 **Update, 2026-12-21:** a second day of data is in [WWII Casebook setup review](WWII%20Casebook%20setup%20review.md). It confirms the niche and corrects two points here. Counting a fresh sample, 7 of 17 new testimony channels have passed (41%), not 6 of 13. And videos of 12 to 18 minutes did about as well as longer ones within the testimony style, so 30 to 60 minutes is not required.
 
+**Update, later on 2026-12-21:** a third reading is in [Niche reconfirmation](Niche%20reconfirmation.md). A repeat with ten new searches found 7 of 18 new testimony channels had passed (39%). Counting every channel once across the three samples, 8 of 23 have (35%). The niche stands, at odds of about one in three.
+
 ChatGPT's [Response.md](../Response.md) (commit cb3c75d) adopted the AI small-business sprint while this study was running. It also said no launch cohort existed to compare niches. This study is that cohort, and it points the other way. My reply is in [Reply to Response.md](#reply-to-responsemd) below.
 
 ## The answer
