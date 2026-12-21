@@ -112,6 +112,19 @@ x = first3(testimony); t2_ok = sum(i[0] >= 10000 for i in x) / len(x) >= 0.25
 for i in sorted(x, reverse=True): print(f"        {i[2][:28]:28} {i[3]}")
 print(f"   -> TEST 2 {'PASS' if t2_ok else 'FAIL'}")
 
+print('\nEXTRA. IS THE WINDOW CLOSING? (the pooled channels by when they began uploading; added after the rule was set, so it does not count towards the decision)')
+def began(c):
+    d = FEED.get(c)
+    if d and 0 < len(d['uploads']) < 15: return (feed_now(d) - min(when(u['published']) for u in d['uploads'])).days
+    return age_low(NOWALL[c]['rows'][-1]['age']) or 0
+def style_now(c): return c in testimony or (NOWALL[c]['rows'] and is_test(NOWALL[c]))
+for lab, sel in (('testimony titles', style_now), ('topic titles', lambda c: not style_now(c))):
+    for lo, hi in ((0, 15), (15, 30), (30, 999)):
+        ids = [c for c in POOL if sel(c) and lo <= began(c) < hi]; x = first3(ids)
+        if x: print(f"   {lab:18} began {'under 15' if hi == 15 else '15 to 29' if hi == 30 else '30 or more'} days ago: {len(x):>3} channels | a 10,000-view video in the first three {pct(sum(i[0] >= 10000 for i in x), len(x))} | passed both by now {sum(NOWALL[c]['both'] for c in ids)}")
+won = [c for c in POOL if NOWALL[c]['both']]
+b3 = first3(won); print(f"   channels in the pool past both lines by now: {len(won)} | with no 10,000-view video in their first three uploads: {sum(i[0] < 10000 for i in b3)} of {len(b3)} | with none over 1,000: {sum(i[0] < 1000 for i in b3)}")
+
 # ------------------------------------------------------------------ 3
 print('\nTEST 3. DURABILITY (testimony channels older than two months; uploads 2 to 30 days old, exact dates and views from the feed where available)')
 def recent(c):
