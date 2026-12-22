@@ -30,3 +30,12 @@ The last round failed World War 2 testimony because its older channels lose thei
 - **Long upload:** four minutes or more. A video counts once it is two days old. At least three are needed in the last 30 days.
 - **Join button:** shows YouTube has accepted the channel for payment. A missing button shows nothing.
 - Views and dates come from the channel page or the channel's public feed, whichever covers more of the last 30 days.
+
+## Added after stage 1, before any stage 2 page was read
+
+**The finalists.** By the lower end of the 95% range, among niches with at least eight older channels: AI news and model tests, space and science, animals and nature, medieval and royal history, archaeology and lost civilisations, and true crime. The last two tie for fifth place, so both go on. Health and the body ranked third and is left out: five of its six lasting channels are doctors on camera. Geopolitics had only seven older channels after the top-up, and most are Indian news channels or television pundits.
+
+**The top-up.** After the first pass, every niche with fewer than eight older channels got the same two extra searches (`scripts/topup.py`).
+
+**Test 1b, a stricter reading of test 1.** Stage 1 showed that some lasting channels belong to television networks, companies, or presenters and experts on camera. A new faceless channel cannot copy those. So a finalist must also reach 50% on test 1 counting only channels a faceless creator could match, with at least 10 of them. I sort the channels by name, titles, length and description, **without seeing views or subscribers**, and save the sorting before the numbers are joined.
+
