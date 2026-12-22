@@ -5,7 +5,7 @@ write title_quotes.csv with the volume, page and day of each.
     python3 check_title_quotes.py
 
 Needs www.gutenberg.org and avalon.law.yale.edu unless the pages are already in TRANSCRIPT_CACHE (default ./transcript_cache).
-A quotation passes only if it appears word for word once whitespace, dashes and quotation-mark styles are normalised. In the
+A quotation passes only if it appears word for word once whitespace, dashes, quotation-mark styles and ö/oe spellings are normalised. In the
 Avalon pages the page number stands at the foot of each printed page, so text after number N is on page N+1."""
 import csv, html, os, re, subprocess
 HERE = os.path.dirname(os.path.abspath(__file__)); DATA = os.path.dirname(HERE); CACHE = os.environ.get('TRANSCRIPT_CACHE', os.path.join(HERE, 'transcript_cache')); os.makedirs(CACHE, exist_ok=True)

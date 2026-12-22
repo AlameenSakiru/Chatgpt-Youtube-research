@@ -24,3 +24,29 @@ The question is whether to commit to World War 2 testimony as the channel. Six t
 - **Sampling (tests 1 and 2):** only channels found by "uploaded this week" or "uploaded today" searches count. Channels found in "top of the month" or "top of the year" results are already winners and would flatter the numbers.
 - **Older than two months (test 3):** the account was created more than 61 days before the reading, or the oldest listed upload is two months old or more. Channels found in top results and channels found in "this week" results are shown apart.
 - **Title rule:** `scripts/title_rule.py` was fixed in commit `49fde89`. It is tested only on channels that were not in any earlier file.
+
+## Result (added 22 December 2026, after the data was in)
+
+Tests 1, 2, 4 and 6 passed. Tests 3 and 5 failed. **By the rule above: no-go.** The [report](../../reports/Final%20niche%20and%20first%20title.md) explains it.
+
+### Changes made after seeing results
+
+- **Test 3, source of recent uploads.** The first version read each channel's feed first. A feed lists only the 15 latest uploads, Shorts included, so busy channels were judged on a few days. Each channel is now read from whichever source covers more of the 30 days. Before: 5 of 22 (23%). After: 8 of 23 (35%). Both fail.
+- **Test 5, channels checked.** The first run started before every page had loaded and missed 39 channels. The second run covers all 24 testimony channels with 1,000 to 100,000 subscribers. Both fail.
+- **Repeated questions.** Search ages such as "12d ago" were not being read, and an early figure ("3% of the later ones") left out each question's best video. The report uses posting order instead.
+- **Niche matching.** Earlier runner-up samples were joined to the wrong niches in a trial run. They are now matched by exact name.
+- Everything marked EXTRA in the script's output was added after the rule was set and does not count towards the decision.
+
+### Files
+
+| File | What it holds |
+|---|---|
+| `channel_snapshots_final.jsonl` | 1,773 channel pages: name, subscribers, listed long videos with views, age and length |
+| `channel_feeds.jsonl` | 518 channel feeds: account creation date, exact dates and views of the 15 latest uploads |
+| `search_results_final.csv` | Every result of 150 searches |
+| `membership_button_final.csv` | Join button check; read with the earlier file in `../Niche reconfirmation/` |
+| `title_quotes.csv` | 23 quotations found word for word in the trial record, with volume, page and link |
+| `money_and_ads.md`, `approval_risk.md`, `titles_and_launch.md`, `witnesses_on_hitler.md` | Research notes with sources |
+| `scripts/` | `collect_final.py`, `collect_feeds.py` and `check_membership_final.py` collect; `analyze_final.py` prints every number; `title_rule.py` and `repeats.py` support it; `check_title_quotes.py` checks the quotations |
+
+The notes in `titles_and_launch.md` and `witnesses_on_hitler.md` were written before the title rule was tested. Where they recommend a title pattern, the report replaces them.

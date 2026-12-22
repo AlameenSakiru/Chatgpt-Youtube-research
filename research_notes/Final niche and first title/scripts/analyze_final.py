@@ -48,6 +48,9 @@ print(f"\nPOOLED NEW WORLD WAR 2 CHANNELS from 'this week' or 'today' searches: 
 testimony = {c for c, v in POOL.items() if (hist[c]['title_style'].startswith('Testimony') if c in hist else is_test(v))}
 for lab, ids in (('testimony titles', testimony), ('topic titles', set(POOL) - testimony), ('any World War 2', set(POOL))):
     print(f"   {lab:18} passed both, as first measured: {pct(sum(POOL[c]['both'] for c in ids), len(ids))} | tonight's sample alone {sum(POOL[c]['both'] for c in ids if c in s4)} of {sum(c in s4 for c in ids)} | as last read: {sum(NOWALL[c]['both'] for c in ids)} of {len(ids)}")
+print('   EXTRA. the first study is where this style was first noticed, so its rate is flattered. Without it (added after the rule was set):')
+for lab, ids in (('testimony titles', testimony), ('topic titles', set(POOL) - testimony)):
+    x = [c for c in ids if c not in s1]; print(f"      {lab:18} first study {pct(sum(POOL[c]['both'] for c in ids if c in s1), sum(c in s1 for c in ids))} | the three later samples {pct(sum(POOL[c]['both'] for c in x), len(x))}")
 TEST_RATE = sum(POOL[c]['both'] for c in testimony) / len(testimony)
 
 # ------------------------------------------------------------------ 1
@@ -64,7 +67,7 @@ for part in dict.fromkeys(r['part'] for r in S if r['part'].startswith('niche: '
     n = part[7:]; ids = {r['channel_id'] for r in S if r['part'] == part and r['channel_id']}
     snap = {c: FINAL[c] for c in ids if c in FINAL and FINAL[c]['loaded']}
     for m, mids in SR.items():
-        if m.split()[0].lower() in n.lower() or n.split()[0].lower() in m.lower():
+        if m == n:
             for c in mids:
                 if c in RU and RU[c]['loaded'] and c not in snap: snap[c] = RU[c]
             ALIAS[n] = m
@@ -127,12 +130,13 @@ b3 = first3(won); print(f"   channels in the pool past both lines by now: {len(w
 
 # ------------------------------------------------------------------ 3
 print('\nTEST 3. DURABILITY (testimony channels older than two months; uploads 2 to 30 days old, exact dates and views from the feed where available)')
-def recent(c):
+# The feed gives exact dates and views but only the 15 latest uploads, Shorts included, so on a busy channel it covers a few days.
+# The channel page lists up to 30 long videos with rounded ages. Each channel is read from whichever source covers more of the 30 days.
+def by_feed(c):
     d = FEED.get(c)
-    if d:
-        v = [u['views'] for u in d['uploads'] if not u['short'] and 2 <= (feed_now(d) - when(u['published'])).total_seconds() / 86400 <= 30]
-        if v: return v
-    return [r['views'] for r in ups(NOWALL[c]) if 2 <= (age_low(r['age']) or 0) <= 30]
+    return [u['views'] for u in d['uploads'] if not u['short'] and 2 <= (feed_now(d) - when(u['published'])).total_seconds() / 86400 <= 30] if d else []
+def by_page(c): return [r['views'] for r in ups(NOWALL[c]) if 2 <= (age_low(r['age']) or 0) <= 30]
+def recent(c): f, g = by_feed(c), by_page(c); return f if len(f) >= len(g) else g
 weekly = {r['channel_id'] for r in S if r['filter'].startswith('uploaded this week')} | set(POOL)
 dur = []
 for c, v in NOWALL.items():
@@ -146,6 +150,20 @@ for lab, x in (('all', dur), ('under 100,000 subscribers', [r for r in dur if r[
     print(f"   {lab:32} typical recent video at 1,000+: {pct(sum(r[0] >= 1000 for r in x), len(x))}")
 t3_ok = bool(dur) and sum(r[0] >= 1000 for r in dur) / len(dur) >= 0.5
 print(f"   -> TEST 3 {'PASS' if t3_ok else 'FAIL'}")
+for lab, src in (('feed first, as the script was first written', lambda c: by_feed(c) or by_page(c)), ('channel page only', by_page)):
+    y = [med(src(r[6])) for r in dur if len(src(r[6])) >= 3]; print(f"   the same test read another way, {lab}: {pct(sum(i >= 1000 for i in y), len(y))}")
+up2 = [r for r in dur if r[4] >= 60]; print(f"   only channels that have themselves been uploading for two months or more: {pct(sum(r[0] >= 1000 for r in up2), len(up2))}")
+print('   EXTRA. older small English channels in the other niches, found by "this week" searches, channel page only (added after the rule was set):')
+def older(v): return v['english'] and v['subs'] < 100000 and v['rows'] and (age_low(v['rows'][-1]['age']) or 0) >= 60
+def pg(v): return [r['views'] for r in ups(v) if 2 <= (age_low(r['age']) or 0) <= 30]
+def dline(lab, vs): y = [med(pg(v)) for v in vs if len(pg(v)) >= 3]; print(f"      {lab:38} typical recent video at 1,000+: {pct(sum(i >= 1000 for i in y), len(y)):30} | median of medians {med(y) if y else 0:>7,}")
+every = {}
+for part in dict.fromkeys(r['part'] for r in S if r['part'].startswith('niche: ')):
+    x = {r['channel_id']: FINAL[r['channel_id']] for r in S if r['part'] == part and r['channel_id'] in FINAL and FINAL[r['channel_id']]['loaded']}
+    x = {c: v for c, v in x.items() if older(v) and not is_ww2(v)}; every.update(x); dline(part[7:], x.values())
+dline('all sixteen niches', every.values())
+dline('World War 2, "this week" searches', [FINAL[c] for c in {r['channel_id'] for r in S if r['part'] == 'fresh' and r['filter'].startswith('uploaded this week')} if c in FINAL and FINAL[c]['loaded'] and older(FINAL[c]) and is_ww2(FINAL[c])])
+dline('every older World War 2 channel read', [v for v in FINAL.values() if v['loaded'] and older(v) and is_ww2(v)])
 print('   the same measure by account age, all new and old World War 2 channels with a feed:')
 for lab, sel in (('testimony titles', is_test), ('topic titles', lambda c: is_ww2(c) and not is_test(c))):
     for lo, hi in ((0, 31), (31, 62), (62, 365), (365, 99999)):
@@ -240,9 +258,11 @@ for lab, rx in SEC:
     summ(lab, [i for i in allasked if (re.search(rx, i[3]['title'], re.I) if rx else (re.search(r"[.?!]\s+\S|\s-\s", i[3]['title']) and not re.search(SEC[0][1] + '|' + SEC[1][1], i[3]['title'], re.I)))])
 
 print('\nTITLES C2. HAS SOMEBODY ALREADY ASKED IT? (every "asked" video in tonight\'s searches, any channel, two days old or more; see repeats.py)')
+def sage(t):
+    m = re.search(r"(\d+)\s*(mo|[smhdwy])", t.lower()); return int(m.group(1)) * {'s': 0, 'm': 0, 'h': 0, 'd': 1, 'w': 7, 'mo': 30, 'y': 365}[m.group(2)] if m else 0
 sv = {}
 for r in S:
-    if r['video_id'] and r['length'] and (age_low(r['age_label']) or 0) >= 2: sv[r['video_id']] = r
+    if r['video_id'] and r['length'] and sage(r['age_label']) >= 2: sv[r['video_id']] = r
 G = group([(r['video_title'], r) for r in sv.values()])
 def sline(lab, v): print(f"      {lab:66} {'videos ' + str(len(v)):>11} | median {med(v):>7,} | 1,000+ {100 * sum(i >= 1000 for i in v) / max(len(v), 1):3.0f}% | 10,000+ {pct(sum(i >= 10000 for i in v), len(v))}")
 def vw(g): return sorted((num(i[1]['views']) for i in g['items']), reverse=True)
@@ -253,6 +273,9 @@ sline('...everything else', [vw(g)[0] for g in one if not (KNOWN.search(g['items
 for lo, hi in ((2, 3), (4, 999)):
     x = [g for g in G if lo <= len(g['items']) <= hi]; lab = f"asked {lo} to {hi} times" if hi < 999 else f"asked {lo} times or more"
     sline(lab + ': the best-viewed video of each question', [vw(g)[0] for g in x]); sline(lab + ': all the others', [i for g in x for i in vw(g)[1:]])
+    sline(lab + ': every video, best ones included', [i for g in x for i in vw(g)])
+    early = [i for g in x for i in g['items'] if sage(i[1]['age_label']) == max(sage(j[1]['age_label']) for j in g['items'])]; ids = {i[1]['video_id'] for i in early}
+    sline(lab + ': posted first (ties kept)', [num(i[1]['views']) for i in early]); sline(lab + ': posted later', [num(i[1]['views']) for g in x for i in g['items'] if i[1]['video_id'] not in ids])
 print('   the most repeated questions:')
 for g in sorted(G, key=lambda g: -len(g['items']))[:10]:
     b = max(g['items'], key=lambda i: num(i[1]['views'])); print(f"      asked {len(g['items'])} times | views {[f'{i:,}' for i in vw(g)][:7]} | {b[0][:80]}")
