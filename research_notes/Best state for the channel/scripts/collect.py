@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Collect one stage. COHORT_DIR=/some/cache python3 collect.py 1|2 [helper]
+"""Collect one stage. COHORT_DIR=/some/cache python3 collect.py 1|2|3 [helper]
 Needs www.youtube.com. Pages are cached. Writes stageN_channels.jsonl and stageN_searches.csv. 'helper' only fills the cache from the other end."""
 import csv, json, os, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -7,7 +7,8 @@ sys.dont_write_bytecode = True
 HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.dirname(HERE); NOTES = os.path.dirname(OUT); sys.path[:0] = [HERE, os.path.join(NOTES, 'Cross niche new channel study', 'scripts')]
 import collect_pass1 as cohort, states
 stage, helper = sys.argv[1], sys.argv[2:] == ['helper']
-if stage == '2': from finalists import SEARCHES
+if stage == '3': from step3 import SEARCHES
+elif stage == '2': from finalists import SEARCHES
 else: SEARCHES = states.SEARCHES
 LABEL = {states.MONTH: 'this month, 20+ minutes, newest first', states.YEAR: 'this year, 20+ minutes, by relevance', states.WEEK: 'this week, 20+ minutes, newest first'}
 jobs = [(s, q, sp) for s, l in SEARCHES.items() for q, sp in l]
