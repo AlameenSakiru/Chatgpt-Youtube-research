@@ -42,3 +42,45 @@ Each test needs at least 12 channels. K, P, S and F use channels found by newest
 The last round's smaller samples: police and court cases 26 of 108 new channels at 80% of the numbers, 14 of 26 older faceless channels at 1,000 or more views, 22 of 32 in the follow-up, Join on 8 of 18 faceless channels. World places: 5 of 53, 15 of 19, 12 of 21 and 5 of 15.
 
 Definitions of "began", "typical upload" and "Join button" are those of `Places niche reconfirmation/README.md`.
+
+## Result
+
+360 new searches, 3,685 channel pages, feeds for 1,920 channels, Join pages for 764 (5 did not load; the control channel showed its button). 1,140 channels sorted by hand. Printed in full in `results.txt`; the channels behind K, L and P are in `channels_behind_the_tests.txt`.
+
+| Option | K Keeps its views (50%) | L Lasts (40%) | P Gets paid (25%) | S Starts fast (20%) | F New uploads (25%) |
+|---|---|---|---|---|---|
+| World places | 41 of 82 (50%) pass | 35 of 85 (41%) pass | 13 of 60 (22%) fail | 20 of 218 (9%) fail | 123 of 424 (29%) pass |
+| One US state (this morning) | 27 of 53 (51%) pass | 19 of 55 (35%) fail | 5 of 37 (14%) fail | 41 of 306 (13%) fail | 152 of 485 (31%) pass |
+| Police and court cases | 55 of 127 (43%) fail | 53 of 139 (38%) fail | 20 of 84 (24%) fail | 27 of 149 (18%) fail | 292 of 1,074 (27%) pass |
+
+**Pick by the rule: world places.** Neither option passes K, L and P. World places passes two of them and police and court cases none, so it is the pick, and it is not proven.
+
+### How much the gaps mean (`scripts/extras.py`, descriptive)
+
+- Police and court cases against world places: K p = 0.39, L p = 0.67, P p = 0.84 (Fisher's exact test). These gaps could be chance. World places passes K with exactly half and L by one channel.
+- The fast start is different: in their second month 20 of 62 new police and court channels were at 80% of the numbers, against 10 of 107 for world places (p = 0.0003) and 32 of 175 for one US state.
+- Channels that took off (5,000 or more subscribers) and still typically get 1,000 or more views: world places 29 of 42, police and court cases 51 of 77, one US state 16 of 26.
+- The last round's small samples were too kind to both options. Police and court cases: lasts 22 of 32 then, 53 of 139 now; Join 8 of 18 then, 20 of 84 now. World places: keeps its views 15 of 19 then, 41 of 82 now. The new searches name a state or a place, so they reach further down into small channels.
+- Faceless channels on accounts made in the last 90 days: police and court cases 218 of 525, world places 184 of 379, one US state 276 of 566.
+- World places channels that keep their views: middle length 41 minutes, 22 uploads in 30 days. New channels at 80% of the numbers by length: 4 of 74 under 30 minutes, 8 of 119 at 30 to 60 minutes, 8 of 25 at 60 minutes or more.
+
+### Limits
+
+- A Join button is a weak sign of payment, and no option reached the mark.
+- For police and court cases, S rests on a random 150 of 612 new channels.
+- Sorting was from names and titles. No video was watched.
+- Everything was read on one day.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `searches.csv` | 360 searches |
+| `channels.jsonl` | 3,685 channel pages |
+| `feeds.jsonl` | Public feeds of 1,920 channels: account date and latest uploads |
+| `faceless_blind.csv`, `new_sample.csv` | 1,140 channels sorted as faceless or not before any number was joined, and the random sample of new police and court channels |
+| `join_button.csv` | Join button on 764 channels with 1,000 or more subscribers |
+| `results.txt`, `channels_behind_the_tests.txt` | Everything the scripts print |
+| `scripts/lanes.py` | Searches and words, fixed first |
+| `scripts/common.py`, `collect.py`, `blind.py`, `blind_police.py` | Reading, collection (needs the network) and the lists used for sorting |
+| `scripts/analyze.py`, `extras.py` | The tests, the pick and the descriptive checks |

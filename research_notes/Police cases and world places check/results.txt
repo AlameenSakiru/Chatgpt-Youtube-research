@@ -1,0 +1,98 @@
+# Printed by analyze.py
+## Police and court cases: in the option 1361 channels | found newest-first 1203, faceless 525 | follow-up 210 | with a feed 1413 | unsorted but needed 0
+   K keeps its views  55 of 127 (43%, 95% 35-52)         mark 50%  FAIL
+   L lasts            53 of 139 (38%, 95% 30-46)         mark 40%  FAIL
+   P gets paid        20 of 84 (24%, 95% 16-34)          mark 25%  FAIL
+   S starts fast      27 of 149 (18%, 95% 13-25)         mark 20%  FAIL
+   F new uploads      292 of 1074 (27%, 95% 25-30)       mark 25%  PASS
+      S second month only: 20 of 62 (32%, 95% 22-45) | full 1,000 and 4,000: 25 of 149 (17%, 95% 12-24)
+      K middle channel's typical video: 641
+      L stopped: 48, posting but under 1,000: 38 | took off (5,000+ subscribers): 51 of 77 (66%, 95% 55-76)
+      P any age, 1,000+ subscribers: 61 of 258 (24%, 95% 19-29)
+
+## World places: in the option 559 channels | found newest-first 497, faceless 379 | follow-up 94 | with a feed 591 | unsorted but needed 0
+   K keeps its views  41 of 82 (50%, 95% 39-61)          mark 50%  PASS
+   L lasts            35 of 85 (41%, 95% 31-52)          mark 40%  PASS
+   P gets paid        13 of 60 (22%, 95% 13-34)          mark 25%  FAIL
+   S starts fast      20 of 218 (9%, 95% 6-14)           mark 20%  FAIL
+   F new uploads      123 of 424 (29%, 95% 25-34)        mark 25%  PASS
+      S second month only: 10 of 107 (9%, 95% 5-16) | full 1,000 and 4,000: 17 of 218 (8%, 95% 5-12)
+      K middle channel's typical video: 974
+      L stopped: 29, posting but under 1,000: 21 | took off (5,000+ subscribers): 29 of 42 (69%, 95% 54-81)
+      P any age, 1,000+ subscribers: 16 of 120 (13%, 95% 8-21)
+
+## One US state (measured this morning)
+   K keeps its views  27 of 53 (51%, 95% 38-64)          mark 50%  PASS
+   L lasts            19 of 55 (35%, 95% 23-48)          mark 40%  FAIL
+   P gets paid        5 of 37 (14%, 95% 6-28)            mark 25%  FAIL
+   S starts fast      41 of 306 (13%, 95% 10-18)         mark 20%  FAIL
+   F new uploads      152 of 485 (31%, 95% 27-36)        mark 25%  PASS
+
+PICK BY THE RULE: World places (NEITHER passes K, L and P: this is the one that passes more of them, then lasts better. Not proven)
+
+pages that did not load: 5 | control: yes
+
+Police and court cases by style (descriptive): starts fast | keeps its views | lasts | Join
+   footage of arrests and patrols   4 of  16 | 6 of 19 | 12 of 28 | 4 of 16
+   interrogations                   4 of  25 | 8 of 13 | 13 of 22 | 1 of 11
+   courtroom                        1 of  11 | 11 of 25 | 7 of 18 | 3 of 13
+   told stories, cold cases         5 of  46 | 5 of 25 | 8 of 41 | 3 of 9
+   other                            13 of  51 | 25 of 45 | 13 of 30 | 9 of 35
+
+World places by style (descriptive): starts fast | keeps its views | lasts | Join
+   how people live                  13 of 179 | 23 of 51 | 20 of 52 | 9 of 35
+   scenery and other 4K films       7 of  39 | 18 of 31 | 15 of 33 | 4 of 25
+
+How old the accounts are, faceless channels found newest-first with a feed: channels | typical upload at 1,000+ | Join among 1,000+ subscribers
+   Police and court cases
+      last 90 days            218 | 57 of 215 (27%, 95% 21-33)       | 7 of 77
+      91 days to 12 months    117 | 29 of 116 (25%, 95% 18-34)       | 8 of 52
+      1 to 5 years            121 | 50 of 117 (43%, 95% 34-52)       | 23 of 80
+      over 5 years             69 | 38 of 69 (55%, 95% 43-66)        | 23 of 49
+   World places
+      last 90 days            184 | 40 of 174 (23%, 95% 17-30)       | 1 of 20
+      91 days to 12 months     94 | 47 of 90 (52%, 95% 42-62)        | 5 of 52
+      1 to 5 years             62 | 27 of 61 (44%, 95% 33-57)        | 8 of 30
+      over 5 years             39 | 9 of 38 (24%, 95% 13-39)         | 2 of 18
+
+# Printed by extras.py
+1. Second month, at 80% of the numbers: police 20 of 62, world 10 of 107, Fisher p = 0.0003; one US state this morning 32 of 175
+   keeps its views: police 55 of 127 against world 41 of 82, Fisher p = 0.39
+   lasts: police 53 of 139 against world 35 of 85, Fisher p = 0.67
+   gets paid: police 20 of 84 against world 13 of 60, Fisher p = 0.84
+
+2. Small samples of the last round against the full count now (same options)
+   police and court cases: keeps its views 14 of 26 then, 55 of 127 now | lasts 22 of 32 then, 53 of 139 now | Join 8 of 18 then, 20 of 84 now | starts fast 26 of 108 then, 27 of 149 now
+   world places:           keeps its views 15 of 19 then, 41 of 82 now  | lasts 12 of 21 then, 35 of 85 now  | Join 5 of 15 then, 13 of 60 now | starts fast 5 of 53 then, 20 of 218 now
+
+3. World places, what the channels that keep their views do (faceless, 4 to 36 months old)
+   keep their views   41 channels | middle length 41 min | middle uploads in 30 days 22 | middle subscribers 23,600
+   do not             41 channels | middle length 29 min | middle uploads in 30 days 15 | middle subscribers 1,060
+   by length, keeps its views: under 30 min 8 of 29 | 30 to 60 min 26 of 43 | 60 min or more 7 of 10
+   by length, new channels at 80%: under 30 min 4 of 74 | 30 to 60 min 8 of 119 | 60 min or more 8 of 25
+
+4. World places: new channels at 80% of the numbers
+   Wild Meridian                3,900 subs |   173,498 h | 10 videos |  141 min | best   306,000 MADAGASCAR — The Island That Evolved Alone | 4K Nature Documentary
+   Global Life Documentary      8,670 subs |   106,018 h | 20 videos |   37 min | best 1,100,000 This is life in Iceland | The Strange Laws of the World’s Most Peacefu
+   كنز | وثائقيات وسفر          1,840 subs |    82,765 h | 27 videos |   72 min | best   225,000 العيش في منغوليا | أربعون درجة تحت الصفر… فكيف يعيش الناس في خيمة من ا
+   Lands Apart                  4,030 subs |    63,802 h |  8 videos |   40 min | best   609,000 TANZANIA | The Most Dangerous and Wild Country in Africa |Travel Docum
+   Real Life Uncovered          1,680 subs |    52,348 h | 28 videos |   22 min | best   272,000 Real Life in Dharavi: 24 Hours Inside India's Biggest and Most Intense
+   Geography Uncensored         2,800 subs |    49,809 h | 13 videos |   22 min | best   536,000 This Is Real Life in POLAND: 1.2 Million More Women & Rent Eats Half Y
+   Planet Wonders TV            2,180 subs |    41,312 h | 20 videos |   55 min | best   458,000 How People Live on Tutuila | The America Americans Never See | 4K Trav
+   Notes From Afar              2,040 subs |    35,607 h |  9 videos |   36 min | best   268,000 Finland : How People Endure Long and Harsh Winters | 4K Documentary
+   Life Uncovered               1,330 subs |    34,632 h | 13 videos |   32 min | best   187,000 This Is Life in Tanzania | Strange Maasai Laws, Where Warriors Drink B
+   Breezy Places                2,480 subs |    27,408 h |  9 videos |   37 min | best   395,000 RUSSIA | The Largest and Most Dangerous Country on Earth | 4K Document
+   APEX WILD - Animal Documen   3,110 subs |    24,094 h |  5 videos |   67 min | best   131,000 FORBIDDEN BORNEO: The Headhunter Tribes Living Among the Deadliest Ani
+   Veiled Earth TV                911 subs |    21,012 h |  8 videos |   36 min | best   192,000 Living in North Korea: How 26 Million People Really Live   4K Travel D
+   Real Life On Earth           1,250 subs |    19,719 h | 24 videos |   34 min | best   141,000 Real Life in CHINA: $348 Billion in Trade and Africans Living Like "Gu
+   TRAVEL SECRETS                 917 subs |    19,548 h | 17 videos |   25 min | best   184,000 Living in HAWAII: How Filipinos Built a Life on America's Most Expensi
+   Travel Lives 99              2,200 subs |    13,112 h | 16 videos |   75 min | best    74,000 Living in TUTUILA: The American Island Where Villages Make the Rules |
+   Unexplored Earth               856 subs |    11,834 h |  7 videos |   62 min | best   124,000 Real life in Scotland | How Scottish Families Live in Remote Highland 
+   Hidden Voylora               1,060 subs |    11,610 h | 17 videos |  162 min | best    56,000 INSIDE NAMIBIA | How People Live in One of the World's Driest Countrie
+   Travel Hidden Horizons       1,210 subs |     9,831 h | 15 videos |   65 min | best    44,000 LOST WORLD | 30 Impossible Places Few Humans Have Ever Seen | 4K Trave
+   Terra Vistara                1,280 subs |     8,232 h |  7 videos |   60 min | best   111,000 AUSTRALIA: How People Live on the World's Most Isolated and MYSTERIOUS
+   Farstead                     1,020 subs |     6,596 h |  8 videos |   26 min | best   147,000 How People Live in Vatican City | Why 880 People Live in a Country Whe
+
+5. Share of faceless channels on accounts made in the last 90 days: Police and court cases 218 of 525 | World places 184 of 379 | one US state 276 of 566
+
+6. Join on accounts made in the last 90 days, 1,000+ subscribers: Police and court cases 7 of 77 | World places 1 of 20

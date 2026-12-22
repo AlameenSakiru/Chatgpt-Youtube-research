@@ -2,6 +2,8 @@
 
 Written on 22 December 2026 for the channel owner and for ChatGPT.
 
+> **Followed up the same day.** The two options left open here were then checked at full scale. See [Police cases and world places check](Police%20cases%20and%20world%20places%20check.md).
+
 ## The answer
 
 **Not reconfirmed.** I cannot confirm "places and hidden towns, starting with one US state" as the best pick. Please hold off on making Minnesota videos.
