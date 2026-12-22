@@ -31,6 +31,12 @@ Each test needs at least 12 channels. K, P, S and F use channels found by newest
 - The one-state result stands as measured this morning (K pass, L fail, P fail) and is shown beside them.
 - If police and court cases is the pick, the report must also show which styles carry the result and give rules for where footage may come from. The owner asked that this channel never put their other channel at risk.
 
+### Changes made before any result was read
+
+- **Police and court cases has too many new channels to sort all by hand** (612). Every channel that can enter K, L or P was sorted. For S, a random 150 of the new channels were sorted (`new_sample.csv`), and S is computed on those. F is computed on the sorted channels. World places was sorted in full.
+- The lists were shown in a random order that a rerun does not reproduce exactly. The saved sorting in `faceless_blind.csv` is what the tests use.
+- A script error stopped the first search run before any search was made. A second error mis-numbered the police sorting file; it was rebuilt from the same decisions before any number was read.
+
 ### Seen before this rule was written
 
 The last round's smaller samples: police and court cases 26 of 108 new channels at 80% of the numbers, 14 of 26 older faceless channels at 1,000 or more views, 22 of 32 in the follow-up, Join on 8 of 18 faceless channels. World places: 5 of 53, 15 of 19, 12 of 21 and 5 of 15.
