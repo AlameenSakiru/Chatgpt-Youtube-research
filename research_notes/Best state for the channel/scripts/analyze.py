@@ -21,11 +21,12 @@ def read(stage):
         v['share'] = {s: sum(states.state(r['title']) == s for r in v['rows']) / len(v['rows']) for s in v['by']}
         if v['by']: C[c] = v
     return C
-def before():
-    s = set()
+def before(stage):
+    """Channels read before this stage: every earlier round, plus this comparison's earlier stages."""
+    s = set(); later = {f'stage{i}_channels.jsonl' for i in range(int(stage), 9)}
     for root, _, fs in os.walk(NOTES):
         for f in fs:
-            if f.endswith('.jsonl') and 'channel' in f and f != 'stage2_channels.jsonl' or root.endswith('Niche that lasts') and f == 'stage2_channels.jsonl': s |= {json.loads(l).get('channel_id') for l in open(os.path.join(root, f))}
+            if f.endswith('.jsonl') and 'channel' in f and not (os.path.abspath(root) == OUT and f in later): s |= {json.loads(l).get('channel_id') for l in open(os.path.join(root, f))}
     return s
 def score(C, names):
     R = {}
@@ -53,5 +54,5 @@ if __name__ == '__main__':
     C = read(sys.argv[1]); names = states.STATES
     if sys.argv[1] == '2':
         from finalists import SEARCHES
-        names = list(SEARCHES); old = before(); n = len(C); C = {c: v for c, v in C.items() if c not in old}; print(f'{n - len(C)} channels read before and left out')
+        names = list(SEARCHES); old = before('2'); n = len(C); C = {c: v for c, v in C.items() if c not in old}; print(f'{n - len(C)} channels read before and left out')
     print(f"channels with a video that counts: {len(C)} | videos {sum(len(l) for v in C.values() for l in v['by'].values()):,}\n"); R, ok = score(C, names); table(R, ok)

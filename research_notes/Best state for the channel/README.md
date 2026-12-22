@@ -32,3 +32,39 @@ By the rule above, **Missouri** wins (stage 2: Missouri 1.33, Michigan 2.0, Iowa
 - **Main measure:** share whose typical video has 1,000 or more views, all found channels together, ranked by the lower end of the 95% range.
 - **Check:** the channels found only in step 3, on their own, must reach at least the average of all ten states on step 3's new channels. A state with fewer than 4 such channels has not been checked and is reported that way.
 - **Second measure, for ties within 3 points:** new channels at 800 subscribers and 3,200 estimated hours.
+
+## Result
+
+- **Stage 1 (50 states):** Louisiana, Missouri, Iowa, Michigan and Nebraska came out first. Splitting the channels into two random halves, a state's Odds in one half does not predict its Odds in the other (middle correlation -0.11), so this ranking is mostly luck.
+- **Stage 2:** Missouri won by the rule, on 15 small channels.
+- **Step 3 (one-state channels, ten states):** Minnesota has the highest lower end, 55 against 44 for Illinois, more than the 3-point tie margin.
+
+| State | Typically at 1,000+ views | New ones at 800 subscribers and 3,200 hours | Middle channel's typical video |
+|---|---|---|---|
+| **Minnesota** | 10 of 12 (83%) | 3 of 7 | 4,350 |
+| Illinois | 11 of 16 (69%) | 3 of 9 | 1,546 |
+| Mississippi | 8 of 11 (73%) | 0 of 7 | 1,900 |
+| Louisiana | 12 of 19 (63%) | 2 of 14 | 1,900 |
+| Iowa | 6 of 9 (67%) | 1 of 6 | 6,400 |
+| Wisconsin | 10 of 18 (56%) | 2 of 9 | 1,274 |
+| Oregon | 6 of 10 (60%) | 1 of 6 | 4,475 |
+| Alabama | 5 of 8 (62%) | 0 of 3 | 1,800 |
+| Arizona | 7 of 14 (50%) | 1 of 5 | 992 |
+| Missouri | 6 of 14 (43%) | 0 of 9 | 795 |
+
+**The check could not be done.** The 100 new searches turned up only 15 one-state channels I had not seen, none of them in Minnesota. So these are close to all of the active ones, but there is no fresh group to confirm the winner on.
+
+**How solid the lead is:** Minnesota against the other nine together is 10 of 12 against 71 of 119 (Fisher p = 0.13), and 3 of 7 against 10 of 68 on new channels (p = 0.10). Across all states, one-state channels differ a little more than chance (permutation p about 0.045).
+
+`results.txt` holds everything the scripts print. A first version of step 3 printed no new channels because the script counted the new pages as already read. That is fixed.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `stage1_*`, `stage2_*`, `stage3_*` | Channel pages and searches: 200, 50 and 100 searches |
+| `one_state_blind.csv` | Which one-state channels a faceless creator could match, sorted before views were read |
+| `scripts/states.py`, `finalists.py`, `step3.py` | Words and searches, each fixed before its collection |
+| `scripts/collect.py` | Collection. Needs the network |
+| `scripts/analyze.py`, `analyze_step3.py` | The scoring |
+| `scripts/one_state.py`, `topics.py`, `series.py`, `luck.py` | Checks added along the way, descriptive only |

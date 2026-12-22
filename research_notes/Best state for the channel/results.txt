@@ -1,0 +1,526 @@
+# Printed by analyze.py 1
+channels with a video that counts: 1107 | videos 8,883
+
+state           score | odds: small channels typically at 1,000+   | hits: any at 10,000+               |  pull (channels) | mostly this state: channels, of them at 1,000+ | middle small channel
+Louisiana       2.667 | 18 of 39 (46%, 95% 32-61)                  | 14 of 39 (36%, 95% 23-52)          |  1.26 (24)       |  15,  9 |     689
+Missouri          3.0 | 18 of 39 (46%, 95% 32-61)                  | 14 of 39 (36%, 95% 23-52)          |  1.27 (25)       |  17,  6 |     632
+Iowa            4.667 | 11 of 22 (50%, 95% 31-69)                  | 8 of 22 (36%, 95% 20-57)           |  1.70 (15)       |   9,  5 |   1,020
+Michigan         12.0 | 26 of 77 (34%, 95% 24-45)                  | 20 of 77 (26%, 95% 17-37)          |  1.40 (61)       |  22,  7 |     374
+Nebraska        12.33 | 10 of 22 (45%, 95% 27-65)                  | 7 of 22 (32%, 95% 16-53)           |  1.09 (18)       |   5,  3 |     503
+Mississippi     12.67 | 11 of 31 (35%, 95% 21-53)                  | 10 of 31 (32%, 95% 19-50)          |  1.42 (25)       |  10,  8 |     589
+Arizona          13.0 | 25 of 68 (37%, 95% 26-49)                  | 16 of 68 (24%, 95% 15-35)          |  1.16 (58)       |  13,  7 |     600
+Oregon           14.0 | 20 of 45 (44%, 95% 31-59)                  | 14 of 45 (31%, 95% 20-46)          |  1.00 (39)       |  11,  7 |     881
+Wisconsin        14.0 | 20 of 49 (41%, 95% 28-55)                  | 18 of 49 (37%, 95% 25-51)          |  1.00 (29)       |  19, 11 |     437
+Florida         14.67 | 31 of 90 (34%, 95% 25-45)                  | 26 of 90 (29%, 95% 21-39)          |  1.00 (74)       |  23,  8 |     469
+Indiana         16.33 | 15 of 44 (34%, 95% 22-49)                  | 13 of 44 (30%, 95% 18-44)          |  1.06 (42)       |  12,  7 |     527
+New Mexico       17.0 | 15 of 35 (43%, 95% 28-59)                  | 8 of 35 (23%, 95% 12-39)           |  1.02 (34)       |   9,  4 |     684
+Washington      17.33 | 14 of 35 (40%, 95% 26-56)                  | 12 of 35 (34%, 95% 21-51)          |  1.00 (29)       |  12,  6 |     698
+Illinois        17.67 | 16 of 40 (40%, 95% 26-55)                  | 14 of 40 (35%, 95% 22-50)          |  0.97 (30)       |  14,  9 |     541
+New York        19.33 | 27 of 73 (37%, 95% 27-48)                  | 22 of 73 (30%, 95% 21-41)          |  0.93 (58)       |  14,  7 |     426
+North Carolina  19.33 | 15 of 47 (32%, 95% 20-46)                  | 12 of 47 (26%, 95% 15-40)          |  1.09 (37)       |  10,  6 |     411
+Connecticut      20.0 | 12 of 30 (40%, 95% 25-58)                  | 7 of 30 (23%, 95% 12-41)           |  1.02 (26)       |   4,  2 |     808
+Minnesota        20.0 | 18 of 43 (42%, 95% 28-57)                  | 14 of 43 (33%, 95% 20-47)          |  0.84 (31)       |  15, 12 |     490
+California      20.33 | 27 of 90 (30%, 95% 22-40)                  | 23 of 90 (26%, 95% 18-35)          |  1.00 (78)       |  23,  8 |     382
+Ohio             21.0 | 23 of 71 (32%, 95% 23-44)                  | 19 of 71 (27%, 95% 18-38)          |  1.00 (56)       |  24,  8 |     410
+Arkansas        21.33 | 10 of 28 (36%, 95% 21-54)                  | 7 of 28 (25%, 95% 13-43)           |  1.06 (22)       |   5,  3 |     662
+West Virginia   21.33 | 19 of 54 (35%, 95% 24-49)                  | 9 of 54 (17%, 95% 9-29)            |  1.26 (46)       |  11,  4 |     432
+South Carolina  22.67 | 14 of 35 (40%, 95% 26-56)                  | 11 of 35 (31%, 95% 19-48)          |  0.92 (26)       |  10,  5 |     438
+Massachusetts   25.67 | 10 of 33 (30%, 95% 17-47)                  | 9 of 33 (27%, 95% 15-44)           |  1.00 (32)       |   4,  2 |     409
+Georgia         26.67 | 19 of 54 (35%, 95% 24-49)                  | 13 of 54 (24%, 95% 15-37)          |  0.97 (45)       |  17,  7 |     462
+Tennessee       26.67 | 18 of 65 (28%, 95% 18-40)                  | 13 of 65 (20%, 95% 12-31)          |  1.00 (54)       |  16,  7 |     416
+Texas           27.33 | 25 of 94 (27%, 95% 19-36)                  | 23 of 94 (24%, 95% 17-34)          |  1.00 (73)       |  27, 10 |     320
+Alaska           28.0 | 31 of 91 (34%, 95% 25-44)                  | 5 of 91 (5%, 95% 2-12)             |  1.00 (56)       |   3,  0 |     486
+New Jersey       29.0 | 9 of 37 (24%, 95% 13-40)                   | 7 of 37 (19%, 95% 9-34)            |  1.14 (21)       |   9,  3 |     331
+Oklahoma         29.0 | 17 of 55 (31%, 95% 20-44)                  | 11 of 55 (20%, 95% 12-32)          |  1.00 (38)       |  18,  5 |     328
+Pennsylvania    31.33 | 20 of 84 (24%, 95% 16-34)                  | 17 of 84 (20%, 95% 13-30)          |  1.00 (63)       |  26, 10 |     256
+Utah            31.33 | 14 of 38 (37%, 95% 23-53)                  | 6 of 38 (16%, 95% 7-30)            |  1.00 (33)       |  11,  4 |     392
+Hawaii          31.67 | 15 of 42 (36%, 95% 23-51)                  | 8 of 42 (19%, 95% 10-33)           |  0.94 (28)       |   5,  3 |     478
+Nevada          32.67 | 13 of 42 (31%, 95% 19-46)                  | 7 of 42 (17%, 95% 8-31)            |  1.00 (35)       |   6,  5 |     389
+Kentucky        33.33 | 18 of 60 (30%, 95% 20-43)                  | 14 of 60 (23%, 95% 14-35)          |  0.85 (60)       |  15,  7 |     332
+Montana         33.33 | 14 of 43 (33%, 95% 20-47)                  | 3 of 43 (7%, 95% 2-19)             |  1.00 (39)       |   7,  1 |     270
+Idaho           33.67 | 8 of 35 (23%, 95% 12-39)                   | 7 of 35 (20%, 95% 10-36)           |  1.00 (33)       |   7,  1 |     626
+New Hampshire   34.33 | 6 of 20 (30%, 95% 15-52)                   | 2 of 20 (10%, 95% 3-30)            |  1.05 (16)       |   4,  1 |     311
+Vermont          35.0 | 5 of 25 (20%, 95% 9-39)                    | 4 of 25 (16%, 95% 6-35)            |  1.02 (18)       |   4,  2 |     297
+Wyoming         35.67 | 12 of 35 (34%, 95% 21-51)                  | 3 of 35 (9%, 95% 3-22)             |  1.00 (33)       |   3,  2 |     460
+Rhode Island     36.0 | 6 of 26 (23%, 95% 11-42)                   | 3 of 26 (12%, 95% 4-29)            |  1.00 (24)       |   6,  2 |     386
+North Dakota    36.33 | 3 of 15 (20%, 95% 7-45)                    | 1 of 15 (7%, 95% 1-30)             |  1.13 ( 9)       |   5,  0 |     207
+South Dakota    36.33 | 7 of 24 (29%, 95% 15-49)                   | 5 of 24 (21%, 95% 9-40)            |  1.00 (21)       |   4,  1 |     243
+Delaware        37.67 | 6 of 16 (38%, 95% 18-61)                   | 4 of 16 (25%, 95% 10-49)           |  0.83 (11)       |   7,  4 |     312
+Maine           37.67 | 10 of 37 (27%, 95% 15-43)                  | 7 of 37 (19%, 95% 9-34)            |  0.98 (30)       |   5,  1 |     301
+Colorado        38.33 | 15 of 53 (28%, 95% 18-42)                  | 10 of 53 (19%, 95% 11-31)          |  0.76 (40)       |  12,  5 |     298
+Alabama          39.0 | 11 of 38 (29%, 95% 17-45)                  | 7 of 38 (18%, 95% 9-33)            |  0.94 (33)       |   8,  6 |     274
+Virginia        40.33 | 8 of 38 (21%, 95% 11-36)                   | 7 of 38 (18%, 95% 9-33)            |  0.99 (37)       |   7,  2 |     200
+Kansas          44.33 | 9 of 30 (30%, 95% 17-48)                   | 3 of 30 (10%, 95% 3-26)            |  0.71 (25)       |   8,  4 |     335
+Maryland        47.67 | 5 of 27 (19%, 95% 8-37)                    | 2 of 27 (7%, 95% 2-23)             |  0.90 (22)       |   7,  2 |     301
+
+# Printed by analyze.py 2
+138 channels read before and left out
+channels with a video that counts: 111 | videos 392
+
+state           score | odds: small channels typically at 1,000+   | hits: any at 10,000+               |  pull (channels) | mostly this state: channels, of them at 1,000+ | middle small channel
+Missouri        1.333 | 5 of 15 (33%, 95% 15-58)                   | 2 of 15 (13%, 95% 4-38)            |  1.06 ( 8)       |   2,  1 |     397
+Michigan          2.0 | 3 of 24 (12%, 95% 4-31)                    | 3 of 24 (12%, 95% 4-31)            |  0.88 (10)       |   9,  2 |     242
+Iowa            2.667 | 2 of 11 (18%, 95% 5-48)                    | 1 of 11 (9%, 95% 2-38)             |  0.73 ( 4)       |   4,  2 |     258
+Louisiana           - | 2 of 9 (22%, 95% 6-55)                     | 2 of 9 (22%, 95% 6-55)             |  0.48 ( 2)       |   6,  2 |     238
+Nebraska            - | 0 of 2 (0%, 95% 0-66)                      | 0 of 2 (0%, 95% 0-66)              |  0.92 ( 2)       |   0,  0 |     247
+
+# Printed by one_state.py 
+state | one-state channels typically at 1,000+ | new ones at 800 subs and 3,200 hours | of those in their second month | middle channel
+Alaska          | 13 of 17 (76%, 95% 53-90)      |  1 of  5 | 1 of  1 | 105,000
+Minnesota       | 11 of 14 (79%, 95% 52-92)      |  4 of  9 | 4 of  7 |   4,350
+Mississippi     | 8 of 10 (80%, 95% 49-94)       |  0 of  7 | 0 of  5 |   1,925
+Alabama         | 6 of 7 (86%, 95% 49-97)        |  0 of  3 | 0 of  2 |   2,300
+Nevada          | 5 of 6 (83%, 95% 44-97)        |  0 of  2 | 0 of  0 |   2,850
+Oregon          | 7 of 10 (70%, 95% 40-89)       |  1 of  5 | 1 of  2 |   4,475
+Arizona         | 8 of 12 (67%, 95% 39-86)       |  1 of  4 | 1 of  2 |   1,975
+Illinois        | 9 of 14 (64%, 95% 39-84)       |  2 of  8 | 2 of  7 |   1,546
+Wisconsin       | 11 of 18 (61%, 95% 39-80)      |  2 of  7 | 1 of  4 |   1,574
+Louisiana       | 12 of 21 (57%, 95% 37-76)      |  2 of 16 | 1 of  9 |   1,450
+New York        | 10 of 17 (59%, 95% 36-78)      |  2 of  8 | 2 of  7 |   1,350
+Indiana         | 7 of 12 (58%, 95% 32-81)       |  0 of  5 | 0 of  3 |   2,950
+South Carolina  | 6 of 10 (60%, 95% 31-83)       |  0 of  1 | 0 of  0 |   1,227
+North Carolina  | 6 of 10 (60%, 95% 31-83)       |  0 of  4 | 0 of  2 |   1,500
+Iowa            | 6 of 10 (60%, 95% 31-83)       |  1 of  7 | 1 of  5 |   6,150
+Pennsylvania    | 12 of 26 (46%, 95% 29-65)      |  2 of 15 | 1 of  9 |     656
+Washington      | 6 of 11 (55%, 95% 28-79)       |  1 of  5 | 1 of  3 |   1,400
+California      | 11 of 24 (46%, 95% 28-65)      |  2 of 10 | 0 of  4 |     867
+Kansas          | 5 of 9 (56%, 95% 27-81)        |  0 of  5 | 0 of  3 |   1,300
+Texas           | 12 of 29 (41%, 95% 26-59)      |  5 of 16 | 4 of 10 |     524
+Kentucky        | 8 of 18 (44%, 95% 25-66)       |  1 of 11 | 0 of  5 |     332
+Florida         | 10 of 25 (40%, 95% 23-59)      |  0 of  9 | 0 of  6 |     494
+Colorado        | 6 of 13 (46%, 95% 23-71)       |  0 of  4 | 0 of  2 |     684
+Nebraska        | 3 of 5 (60%, 95% 23-88)        |  0 of  2 | 0 of  1 |   1,600
+Massachusetts   | 3 of 5 (60%, 95% 23-88)        |  0 of  1 | 0 of  0 |   1,100
+Arkansas        | 3 of 5 (60%, 95% 23-88)        |  0 of  1 | 0 of  1 |   1,100
+Tennessee       | 7 of 17 (41%, 95% 22-64)       |  0 of  9 | 0 of  7 |     704
+Georgia         | 7 of 17 (41%, 95% 22-64)       |  2 of  8 | 2 of  7 |     666
+New Mexico      | 4 of 9 (44%, 95% 19-73)        |  2 of  8 | 2 of  6 |     825
+Delaware        | 3 of 6 (50%, 95% 19-81)        |  0 of  1 | 0 of  1 |   1,034
+West Virginia   | 5 of 13 (38%, 95% 18-64)       |  1 of  9 | 1 of  5 |     778
+Oklahoma        | 6 of 18 (33%, 95% 16-56)       |  0 of 12 | 0 of  5 |     395
+Missouri        | 6 of 18 (33%, 95% 16-56)       |  0 of 12 | 0 of  9 |     540
+Michigan        | 9 of 31 (29%, 95% 16-47)       |  0 of 19 | 0 of  9 |     273
+Ohio            | 8 of 27 (30%, 95% 16-48)       |  2 of 15 | 2 of  8 |     297
+Utah            | 4 of 11 (36%, 95% 15-65)       |  2 of  5 | 1 of  2 |     438
+New Jersey      | 3 of 8 (38%, 95% 14-69)        |  0 of  3 | 0 of  1 |     612
+Virginia        | 2 of 7 (29%, 95% 8-64)         |  0 of  4 | 0 of  1 |     180
+Maryland        | 2 of 7 (29%, 95% 8-64)         |  1 of  5 | 1 of  1 |     650
+Maine           | 1 of 5 (20%, 95% 4-62)         |  0 of  2 | 0 of  0 |     185
+Idaho           | 1 of 6 (17%, 95% 3-56)         |  0 of  2 | 0 of  1 |     738
+Montana         | 1 of 7 (14%, 95% 3-51)         |  0 of  6 | 0 of  1 |     252
+North Dakota    | 0 of 5 (0%, 95% 0-43)          |  0 of  4 | 0 of  1 |     358
+all states      | 285 of 596 (48%, 95% 44-52)    | 42 of 308 | 33 of 175
+
+Pull with both stages together: how often a channel's video on this state beats its own middle video
+   Missouri        26 of 36 (72%, 95% 56-84)        middle ratio 1.19
+   Michigan        46 of 77 (60%, 95% 49-70)        middle ratio 1.25
+   West Virginia   32 of 53 (60%, 95% 47-72)        middle ratio 1.19
+   Arizona         37 of 63 (59%, 95% 46-70)        middle ratio 1.10
+   Connecticut     14 of 21 (67%, 95% 45-83)        middle ratio 1.04
+   Florida         47 of 86 (55%, 95% 44-65)        middle ratio 1.00
+   Texas           44 of 87 (51%, 95% 40-61)        middle ratio 1.00
+   California      48 of 96 (50%, 95% 40-60)        middle ratio 1.00
+   Georgia         28 of 53 (53%, 95% 40-66)        middle ratio 1.00
+   Tennessee       33 of 64 (52%, 95% 40-63)        middle ratio 1.00
+   Ohio            35 of 69 (51%, 95% 39-62)        middle ratio 1.00
+   Louisiana       17 of 30 (57%, 95% 39-73)        middle ratio 1.05
+
+one-state channels about four months old or more: 96
+   Alaska         Passenger Paramvir         2,960,000 subs | typical 2,100,000 | oldest listed 179d | newest 1 day ago
+   Alaska         Homesteady                  475,000 subs | typical 1,089,500 | oldest listed 209d | newest 1 day ago
+   Alaska         North To Alaska             299,000 subs | typical 4,856,000 | oldest listed 269d | newest 9 hours ago
+   Alaska         Flat Tire Farm - Homestead  110,000 subs | typical 175,000 | oldest listed 239d | newest 3 days ago
+   Florida        Explorcation                 97,400 subs | typical  64,000 | oldest listed 299d | newest 9 days ago
+   Florida        Follow Me Away               95,900 subs | typical  41,000 | oldest listed 729d | newest 8 days ago
+   New York       ethan barber • new york ci   80,800 subs | typical 395,000 | oldest listed 179d | newest 4 days ago
+   Alaska         Home To Alaska               59,900 subs | typical 526,000 | oldest listed 729d | newest 2 days ago
+   Alaska         Alaskan Nomads               42,000 subs | typical 661,500 | oldest listed 729d | newest 2 days ago
+   Alaska         A Wild Alaska Life           33,300 subs | typical 118,500 | oldest listed 329d | newest 6 days ago
+   New York       Tisha Shrestha               33,300 subs | typical  33,000 | oldest listed 329d | newest 1 day ago
+   New Jersey     New Jersey Uncovered         32,500 subs | typical  70,000 | oldest listed 179d | newest 2 weeks ago
+   Alaska         Life With Lexx               30,500 subs | typical  16,500 | oldest listed 729d | newest 5 days ago
+   California     The Yankee Life              27,500 subs | typical   5,500 | oldest listed 119d | newest 3 weeks ago
+   Alaska         Choosing Alaska              21,100 subs | typical 105,000 | oldest listed 119d | newest 3 days ago
+   Alaska         The Alaskan Gypsy Life       20,100 subs | typical  12,000 | oldest listed 179d | newest 3 days ago
+   Tennessee      Living in Johnson City Ten   11,100 subs | typical  11,000 | oldest listed 729d | newest 3 days ago
+   Pennsylvania   Pennsylvanian Grandpa Char   10,600 subs | typical  28,000 | oldest listed 209d | newest 4 weeks ago
+   Colorado       CountryComesToTown            9,750 subs | typical   7,800 | oldest listed 119d | newest 1 day ago
+   Missouri       Missouri Uncovered            9,720 subs | typical  16,500 | oldest listed 119d | newest 8 days ago
+   Indiana        Houses for Nothing            8,820 subs | typical  14,000 | oldest listed 119d | newest 7 days ago
+   Wisconsin      Hidden Hometowns              7,540 subs | typical  12,000 | oldest listed 119d | newest 3 weeks ago
+   Wisconsin      Hidden Hometowns              7,540 subs | typical  12,000 | oldest listed 119d | newest 3 weeks ago
+   Ohio           Ohio Secrets                  7,110 subs | typical   8,950 | oldest listed 119d | newest 4 days ago
+   Texas          Backroad Estates              6,300 subs | typical  10,000 | oldest listed 149d | newest 6 days ago
+   Florida        Housing Files                 5,870 subs | typical   2,850 | oldest listed 119d | newest 3 days ago
+   Alabama        Everything Alabama            5,660 subs | typical  29,500 | oldest listed 119d | newest 12 hours ago
+   New York       The Other New York            5,160 subs | typical  25,000 | oldest listed 239d | newest 2 days ago
+   West Virginia  Hidden West Virginia          4,300 subs | typical  15,000 | oldest listed 7299d | newest 8 days ago
+   Michigan       Lost Michigan                 4,010 subs | typical   8,600 | oldest listed 209d | newest 2 weeks ago
+   Missouri       Across America                3,660 subs | typical   2,400 | oldest listed 269d | newest 1 month ago
+   Michigan       Adventures with a Retired     3,610 subs | typical   4,600 | oldest listed 119d | newest 2 days ago
+   Rhode Island   The Story of Rhode Island     3,480 subs | typical   2,100 | oldest listed 729d | newest 3 weeks ago
+   Delaware       Delaware Living W/ Brandon    3,330 subs | typical   4,900 | oldest listed 729d | newest 4 days ago
+   Washington     Andrea Wolenhaupt             2,920 subs | typical  14,850 | oldest listed 119d | newest 1 day ago
+   Pennsylvania   Beyond the Interstate         2,630 subs | typical   1,078 | oldest listed 239d | newest 4 months ago
+   North Carolina Relocation Nation             2,450 subs | typical  30,000 | oldest listed 179d | newest 3 days ago
+   Alaska         Alaska Farmhouse Pearl        2,430 subs | typical  16,000 | oldest listed 149d | newest 4 days ago
+   Iowa           Iowa Backstory                2,370 subs | typical  25,000 | oldest listed 119d | newest 4 weeks ago
+   Oklahoma       Uncharted Oklahoma            2,150 subs | typical   6,200 | oldest listed 299d | newest 4 days ago
+   California     Goal To Global                1,860 subs | typical     452 | oldest listed 179d | newest 1 day ago
+   Louisiana      Louisiana Secrets             1,730 subs | typical   5,250 | oldest listed 6934d | newest 6 days ago
+   Florida        Florida Report                1,580 subs | typical     420 | oldest listed 119d | newest 4 days ago
+   Wisconsin      Wisconsin Points of Intere    1,390 subs | typical     603 | oldest listed 359d | newest 2 days ago
+   New York       Explore with Alex             1,340 subs | typical   1,850 | oldest listed 179d | newest 3 days ago
+   Georgia        Georgia Secrets               1,180 subs | typical     666 | oldest listed 119d | newest 2 weeks ago
+   New Hampshire  Grounded in Granite podcas    1,130 subs | typical     468 | oldest listed 179d | newest 17 hours ago
+   Pennsylvania   Hello Pennsylvania            1,110 subs | typical   2,050 | oldest listed 6569d | newest 2 weeks ago
+   Delaware       Live Love Beach to Bay - C    1,050 subs | typical   1,100 | oldest listed 119d | newest 4 days ago
+   California     California Unfiltered         1,020 subs | typical     668 | oldest listed 149d | newest 2 days ago
+   New Jersey     Living In New Jersey          1,020 subs | typical     873 | oldest listed 729d | newest 4 days ago
+   Georgia        Living in Georgia - Cody D      764 subs | typical     364 | oldest listed 119d | newest 5 days ago
+   Michigan       Cities Unfolded                 743 subs | typical  66,000 | oldest listed 179d | newest 1 day ago
+   Pennsylvania   Disturbing Pennsylvania         657 subs | typical   1,800 | oldest listed 269d | newest 12 hours ago
+   Colorado       Moving to Colorado - Taylo      651 subs | typical     611 | oldest listed 119d | newest 1 day ago
+   California     Disturbing California           586 subs | typical   3,200 | oldest listed 269d | newest 12 hours ago
+   Florida        Raw Florida                     580 subs | typical     682 | oldest listed 179d | newest 11 hours ago
+   Utah           Living Utah | Jenny Brown       577 subs | typical     255 | oldest listed 729d | newest 4 days ago
+   South Carolina Raw South Carolina              558 subs | typical   1,900 | oldest listed 209d | newest 4 days ago
+   Massachusetts  Massachusetts Off The Map       553 subs | typical     834 | oldest listed 179d | newest 11 hours ago
+   Ohio           Haunted Ohio                    538 subs | typical   3,800 | oldest listed 179d | newest 12 hours ago
+   Texas          Haunted Texas                   434 subs | typical   2,400 | oldest listed 149d | newest 12 hours ago
+   Illinois       EDAN ILLINOIS                   374 subs | typical   1,000 | oldest listed 6569d | newest 2 days ago
+   Nevada         Babbitt & Hawthorne NV & N      357 subs | typical  65,000 | oldest listed 729d | newest 6 months ago
+   Colorado       Living in Boulder Colorado      349 subs | typical     684 | oldest listed 209d | newest 3 days ago
+   South Carolina SC Off the Map                  281 subs | typical   1,054 | oldest listed 209d | newest 11 hours ago
+   Delaware       State of Unseen                 255 subs | typical     967 | oldest listed 239d | newest 1 month ago
+   Tennessee      Disturbing Tennessee            237 subs | typical   1,800 | oldest listed 329d | newest 12 hours ago
+   Maine          Maine, Town by Town             228 subs | typical     944 | oldest listed 119d | newest 2 weeks ago
+   Florida        Bryten Roddy                    218 subs | typical     494 | oldest listed 239d | newest 4 days ago
+   Ohio           Ohio Explorer                   213 subs | typical     412 | oldest listed 119d | newest 2 days ago
+   Ohio           Ohio Living                     192 subs | typical   1,100 | oldest listed 119d | newest 1 month ago
+   Georgia        Georgia Uncovered               180 subs | typical     395 | oldest listed 119d | newest 2 days ago
+   California     edition wrap                    170 subs | typical     468 | oldest listed 209d | newest 2 months ago
+   Ohio           Ohio Uncovered                  143 subs | typical     297 | oldest listed 2189d | newest 2 days ago
+   Michigan       Michigan Off the Record         132 subs | typical     726 | oldest listed 209d | newest 11 hours ago
+   Florida        นิเวศน์ บุญเอนก                 131 subs | typical   1,500 | oldest listed 269d | newest 3 weeks ago
+   Utah           Hello Utah                      118 subs | typical      32 | oldest listed 1824d | newest 2 weeks ago
+   Hawaii         Lifestyle In Hawaii             112 subs | typical     370 | oldest listed 209d | newest 2 days ago
+   Colorado       REal Talk Colorado              104 subs | typical     192 | oldest listed 209d | newest 5 hours ago
+   Indiana        Stovepipe Pictures              100 subs | typical     631 | oldest listed 2189d | newest 2 weeks ago
+   Missouri       Quiet Cities | Walk, Drive       94 subs | typical     196 | oldest listed 149d | newest 2 days ago
+   Texas          Texas Off The Record             89 subs | typical     324 | oldest listed 269d | newest 11 hours ago
+   Utah           Chad Thomas Explores             64 subs | typical     144 | oldest listed 209d | newest 1 day ago
+   Oklahoma       Moving To Lawton Oklahoma        61 subs | typical     260 | oldest listed 209d | newest 2 days ago
+   New York       Burnett Wilcox                   49 subs | typical   1,350 | oldest listed 179d | newest 3 weeks ago
+   Kentucky       Top Down Small Towns             48 subs | typical      64 | oldest listed 239d | newest 1 day ago
+   Utah           Reflections Along the Way        45 subs | typical     438 | oldest listed 119d | newest 2 days ago
+   Maine          Every Town In Maine              28 subs | typical     185 | oldest listed 119d | newest 10 days ago
+   Michigan       The Michigan Insider             27 subs | typical     191 | oldest listed 6569d | newest 15 hours ago
+   Utah           Wings and Roots of Utah          24 subs | typical      38 | oldest listed 209d | newest 5 days ago
+   Georgia        Georgia Unwritten                21 subs | typical     192 | oldest listed 329d | newest 2 weeks ago
+   Nebraska       Nebraska Now                     16 subs | typical     208 | oldest listed 239d | newest 3 weeks ago
+   Georgia        Georgia Fade                      9 subs | typical      49 | oldest listed 119d | newest 3 weeks ago
+   Texas          Hometown Vault                    3 subs | typical      46 | oldest listed 119d | newest 13 days ago
+   Ohio           Ohio By Marcus                    2 subs | typical      80 | oldest listed 119d | newest 2 weeks ago
+
+# Printed by analyze_step3.py list Minnesota Illinois Mississippi Louisiana Iowa
+channels found only in step 3: 15, average of the ten states 27%
+
+state | typically at 1,000+, all found | found only in step 3 | new at 800 subs and 3,200 hours | second month | any video at 10,000+ | middle channel
+Minnesota    | 10 of 12 (83%, 95% 55-95)       | 0 of 0 not checked   |  3 of  7 | 3 of  6 |  9 |   4,350
+Illinois     | 11 of 16 (69%, 95% 44-86)       | 2 of 3 not checked   |  3 of  9 | 3 of  8 | 11 |   1,546
+Mississippi  | 8 of 11 (73%, 95% 43-90)        | 0 of 1 not checked   |  0 of  7 | 0 of  5 |  8 |   1,900
+Louisiana    | 12 of 19 (63%, 95% 41-81)       | 1 of 1 not checked   |  2 of 14 | 1 of  8 | 12 |   1,900
+Iowa         | 6 of 9 (67%, 95% 35-88)         | 1 of 1 not checked   |  1 of  6 | 1 of  5 |  6 |   6,400
+Wisconsin    | 10 of 18 (56%, 95% 34-75)       | 0 of 2 not checked   |  2 of  9 | 1 of  4 | 12 |   1,274
+Oregon       | 6 of 10 (60%, 95% 31-83)        | 0 of 1 not checked   |  1 of  6 | 1 of  3 |  8 |   4,475
+Alabama      | 5 of 8 (62%, 95% 31-86)         | 0 of 3 not checked   |  0 of  3 | 0 of  3 |  6 |   1,800
+Arizona      | 7 of 14 (50%, 95% 27-73)        | 0 of 3 not checked   |  1 of  5 | 1 of  2 |  8 |     992
+Missouri     | 6 of 14 (43%, 95% 21-67)        | 0 of 0 not checked   |  0 of  9 | 0 of  7 | 11 |     795
+
+## Minnesota
+   25,000 |  6,360 subs |   59d | 30 vids |  24m | Minnesota Hometowns      | 72,000 12 Strange Places in Minnesota No One Wants to Show You / 48,000 15 Haunted Minnesota Roads Locals Avoid Once the Sun Goes Down
+*  23,000 |    933 subs |   59d | 17 vids |  21m | Vanished Minnesota       | 47,000 10 Places in Northern Minnesota With a Dark Past (And What Happened Ther / 39,000 No One Wants to Live in These 15 Southeast Minnesota River Towns Anymore
+   21,000 |  1,340 subs |   89d | 20 vids |  19m | Small Town Retiree       | 78,000 12 Best Places to Live in Minnesota if You Hate Crowds / 66,000 12 Minnesota Towns Giving Away Free Houses (Locals Know Why Nobody Takes
+   12,500 |  2,500 subs |   89d | 30 vids |  25m | The Cabin Ledger         | 53,000 10 Legendary Small-Town Minnesota Eateries Worth Driving Hours For / 51,000 Minnesota’s Most Redneck Towns (Yes, They Exist)
+    8,900 |  1,510 subs |   89d | 22 vids |  24m | Minnesota Secrets        | 26,000 10 Oldest Towns in Minnesota That Still Exist / 25,000 EMPTY MINNESOTA — Its Houses Cost $19,000 But NOBODY Wants Them
+    6,300 |    603 subs |   59d | 17 vids |  21m | Minnesota Back Roads     | 45,000 12 Most HATED Towns in Minnesota — #2 Will Genuinely Shock You! / 22,000 12 Minnesota Stores Only Locals Over 50 Remember!
+    2,400 |    552 subs |   59d | 12 vids |  21m | Pure Minnesota           | 113,000 12 Most Dangerous Towns in Minnesota (Locals Warn You Not to Visit After / 11,000 The 12 SNOBBIEST Towns in Minnesota (#1 Is TOO RICH for the Census)
+    2,108 |     84 subs |   59d | 12 vids |  18m | Inside Minnesota         | 4,600 8 Best Old-School Italian Restaurants in Minnesota Locals Drive Hours Fo / 4,600 8 Best Amish Restaurants in Minnesota (#3 Sells Out Before 8 AM)
+*   1,600 |  1,000 subs |   59d | 28 vids |  27m | Adam Minnesota           | 109,000 15 Northern Minnesota Towns That Are Slowly Dying (And Why) / 17,000 9 Haunting Places in Northern Minnesota With Dark Histories
+*   1,200 |  1,160 subs |   59d | 18 vids |  29m | Minnesota Uncovered!!    | 25,000 The Most Impossible Rise of a City Ever: Rochester, Minnesota / 21,000 Minnesota's Most Redneck Towns Yes, They Exist
+      105 |      7 subs |   20d | 13 vids |  27m | Mike Minnesota           | 997 15 North Minnesota Towns That Are Slowly Dying (And Why) / 494 15 East Minnesota Towns That Are Dying (And Why)
+       13 |      2 subs |   89d | 15 vids |  20m | Hello Minnesota          | 67 Minnesota's Most Redneck Towns (Yes, They Exist) / 53 Minnesota's Insane Megaprojects That Will Transform These Towns by 2030
+
+## Illinois
+*  23,000 |  2,250 subs |   59d | 18 vids |  32m | Last Census              | 52,000 11 Western Illinois Farm Towns That Are Quietly Dying / 48,000 11 Illinois Factory Towns That Died When the Plant Closed
+*  19,000 |  3,000 subs |   59d | 15 vids |  23m | Illinois Unfiltered      | 121,000 10 Places in Southern Illinois the Gangsters Used to Control / 19,000 The WORST Town to Live In Every Southern Illinois County
+   16,000 |  1,570 subs |   59d | 30 vids |  23m | Untold Illinois          | 51,000 12 Illinois Towns That Look Like a Hallmark Christmas Movie / 50,000 12 Snobbiest Towns in Illinois, and 5 Too Rich for the Census
+   13,500 |  6,250 subs |   59d | 30 vids |  26m | Midwest Back Roads       | 50,000 12 Weird Illinois Foods Only Locals Understand (#1 Scares Tourists) / 48,000 12 Old Illinois Sayings Only Locals Understand
+   12,000 |  2,070 subs |   89d | 26 vids |  27m | FADING ILLINOIS          | 96,000 8 Most REDNECK Towns in Illinois - City Folks Wouldn't Last a Week / 62,000 17 Creepiest Towns in Illinois You Should NEVER Stop In — #1 Glowed in t
+    4,900 |    399 subs |   59d | 12 vids |  22m | Everything Illinois      | 23,000 8 Legendary Illinois Diners That Still Feel Like Old Illinois / 14,000 The 9 Best Buffets You'll Find in Illinois (#1 Was Named the State's Bes
+*   2,500 |    961 subs |   34d | 12 vids |  14m | Illinois Revealed        | 115,000 12 Most HATED Towns in Illinois — #2 Will Genuinely Shock You / 2,600 13 Illinois Towns Frozen in the 1960s That Never Moved On
+    1,550 |    180 subs |   59d | 17 vids |  25m | Illinois Uncovered       | 18,000 12 Illinois Towns Growing So FAST It's Spiraling Out of Control / 16,000 12 Illinois Towns So DANGEROUS Even Locals Avoid Them After Dark
+    1,542 |     76 subs |   59d | 30 vids |  26m | Windy City Ledger        | 5,300 13 Strangest Small Towns in Illinois You've Never Heard Of / 4,600 13 Weirdest and Most Isolated Towns in Illinois
+    1,300 |    104 subs |   89d | 17 vids |  21m | Hello Illinois           | 7,300 Illinois's Most Redneck Towns (Yes, They Exist) / 6,000 10 EMPTY ILLINOIS — Its Houses Cost $19,000 But NOBODY Wants Them
+    1,000 |    374 subs | 6569d | 16 vids |  25m | EDAN ILLINOIS            | 27,000 The Worst Town in Every Central Illinois County (No One Want To Live Her / 24,000 10 Illinois Towns Where Property Taxes Are Out of Control
+      448 |    178 subs |   59d | 30 vids |  30m | FlyMile ILLINOIS         | 1,200 Illinois Forgot These 16 Counties, So They Made Their Own State / 940 The Worst Places to Live in Illinois Aren't Where You Think
+      156 |  1,240 subs |   59d | 10 vids |  26m | The Illinois Rambler     | 2,600 12 Legendary Small-Town Illinois Restaurants Worth Driving Hours For / 211 The Rise and Fall of the $29 Million Mansion Nobody in Illinois Wanted: 
+       76 |      4 subs |   59d | 16 vids |  20m | Mandra Moorthy           | 414 Illinois's Lake Forest Mansions That Old Money Could Not Keep / 180 Illinois's Gold Coast Mansions That Were Torn Down for Towers
+       14 |      3 subs |   12d | 10 vids |  21m | Illinois Audit           | 624 Nobody Shops in Illinois Anymore — 10 MEGA MALLS Are Turning Into GHOST  / 139 Hundreds of Illinoisans Are Living as Van Dwellers — Illinois's Homeless
+        8 |      1 subs |   59d | 18 vids |  27m | Downstate Illinois       | 27 10 FORGOTTEN Coal Towns in Illinois | The DEADLY History Beneath Their S / 22 10 Forgotten Illinois Towns That Once Had EVERYTHING — What Happened?!
+
+## Mississippi
+  136,000 |    530 subs |   59d |  9 vids |  20m | Deep South Atlas         | 149,000 12 Forgotten Places on Highway 90 Before Katrina:  The Lost Mississippi  / 136,000 12 Mississippi Towns Everyone Tells You to Avoid
+    7,850 |    287 subs |   59d | 12 vids |  25m | Beyond the Map           | 28,000 Why Nobody in Mississippi Will Go Near These 11 Places / 21,000 What Killed 15 Mississippi Towns? (One Has 116 People Left)
+    4,500 |    586 subs |   27d | 19 vids |  24m | Mississippi Hidden Table | 36,000 7 Small-Town Mississippi Steakhouses Locals Drive 3 Hours For (#1 Isn't  / 21,000 8 Old Mississippi Catfish Houses & Fish Camps Locals Drive 3 Hours For (
+    4,300 |     55 subs |   34d |  5 vids |  27m | Finding Mississippi      | 8,200 10 Mississippi Towns Where Locals Warn You: “Don’t Even Stop for Gas" / 4,500 12 Legendary Small-Town Mississippi Restaurants Locals Drive Hours For
+    1,950 |  1,250 subs |   89d | 30 vids |  27m | Mississippi Uncovered    | 44,000 Mississippi's Most Redneck Towns (Yes, They Exist) / 14,000 10 Places in Mississippi the Moonshiners Used to Control
+    1,900 |     43 subs |   59d |  6 vids |  21m | Classic Mississippi      | 13,000 12 Small Town Mississippi Soul Food Joints Locals Drive 3 Hours For / 2,400 12 Small Town Mississippi Catfish Houses Locals Drive 3 Hours For
+    1,300 |    688 subs |   27d | 13 vids |  26m | Mississippi Unfiltered   | 11,000 The WORST Town in Every Northeast Mississippi County / 5,300 The Worst Town in Every Mississippi Delta County
+    1,200 |    283 subs |   89d | 18 vids |  20m | Hello Mississippi        | 29,000 No One Wants to Live in These 12 Mississippi Towns Anymore / 7,200 10 Things Only Mississippi Has, and the Strange Reasons Why
+      456 |    173 subs |   59d | 30 vids |  20m | Abandon America          | 20,000 12 Mississippi Towns That Lost the Plant That Built Them (#1 Lost 1,200  / 2,000 The Poorest Towns in North Mississippi You've Never Heard Of ($15,263 a 
+      170 |      5 subs |   89d | 11 vids |  15m | Mississippi Front Porch  | 493 12 Hidden Places in Mississippi Even Locals Can't Believe Exist / 482 12 Small Town Mississippi Steakhouses Locals Drive 3 Hours For
+        6 |      0 subs |   59d | 11 vids |  21m | Vanishing Mississippi    | 22 10 Mississippi Delta Towns That Lost Almost Everything / 15 10 Mississippi Towns Where Houses Are Cheap — But Buyers Still Stay Away
+
+## Louisiana
+   69,000 |  2,190 subs |   89d | 11 vids |  26m | Discovering Louisiana    | 97,000 10 Places In Louisiana The Mafia Used To Control / 92,000 Most HATED Towns in Louisiana — #2 Will Genuinely Shock You
+   61,500 |  2,590 subs |   89d |  7 vids |  27m | Finding Louisiana        | 172,000 12 Small Town Louisiana Seafood Shacks Locals Drive 3 Hours For / 154,000 10 Legendary Small Town Louisiana Eateries Worth Driving Hours For
+   39,000 | 10,200 subs |   89d | 30 vids |  34m | Louisiana Uncovered      | 148,000 10 Places in Louisiana The Mafia Used to Control / 143,000 Why Nobody Talks About This Major Louisiana City
+*  35,000 |  1,760 subs |   20d | 15 vids |  29m | Louisiana Off the Map    | 55,000 Top 12 Snobbiest Towns in Louisiana – One Is in a Class of Its Own / 50,000 17 FORBIDDEN Places in Louisiana You're Not Allowed To Visit
+    7,800 |    314 subs |   27d |  8 vids |  28m | Louisiana Towns          | 27,000 10 Best Steakhouses in Louisiana. #1 Isn’t in New Orleans! / 14,000 Louisiana's Most REDNECK Towns (Yes, They Exist)
+    5,250 |  1,730 subs | 6934d | 17 vids |  29m | Louisiana Secrets        | 245,000 12 Louisiana Towns So Dangerous Even Locals Avoid Them After Dark / 53,000 10 Louisiana Towns About to Boom Because of These Megaprojects
+*   3,200 |  1,490 subs |   59d | 22 vids |  25m | Louisiana Almanac        | 64,000 Why Nobody Remembers the Pirate Kingdom Hidden in Louisiana's Bayous / 47,000 13 Weirdest and Most Isolated Places in Louisiana
+    2,300 |    121 subs |   59d |  9 vids |  25m | Louisiana Untold         | 8,000 12 Most HATED Towns in Louisiana — #2 Will Genuinely Shock You / 3,100 EMPTY LOUISIANA — Homes Cost $77,000 But Nobody Wants Them
+    2,200 |    424 subs |   27d | 19 vids |  19m | Back Road Louisiana      | 18,000 10 Weird Fish Only Louisiana Locals Eat (#1 Scares fishermen) / 9,100 10 Best Old-School Steakhouses in Louisiana (#1 Isn't Where You'd Expect
+    1,900 |    722 subs |   59d | 19 vids |  22m | THE LOUISIANA ARCHIVE    | 38,000 Why Nobody Wants to Visit Shreveport, Louisiana / 2,400 10 Hidden Louisiana Towns Everyone Should Know About
+    1,450 |    248 subs |   59d | 15 vids |  20m | Inside Louisiana         | 12,000 10 Legendary Louisiana Restaurants Tourists Drive Right Past / 5,100 8 Best Old-School Italian Restaurants in Louisiana Locals Drive Hours Fo
+    1,056 |    465 subs |   59d | 27 vids |  25m | Louisiana Hidden Tables  | 26,000 10 Weird Louisiana Foods Only Locals Understand (#1 Scares Tourists) / 12,000 Top 10 Snobbiest Towns in Louisiana – #1 Isn't Even a Town!
+      527 |    105 subs |   27d | 16 vids |  25m | LOUISIANA UNFILTERED     | 7,400 20 Forgotten Louisiana Dishes Your Grandparents Ate Every Week / 6,100 17 Hidden Cajun Food Restaurants in Louisiana That Locals Drive Hours to
+      431 |    101 subs |   89d | 18 vids |  22m | Hello Louisiana          | 14,000 12 Most HATED Towns in Louisiana — #2 Will Genuinely Shock You / 4,200 10 Louisiana Towns Where Retirees Actually Thrive
+      229 |     32 subs |   59d | 10 vids |  25m | Discover Louisiana       | 3,400 10 Forbidden Places In Louisiana You’d Never Be Allowed to Enter / 479 12 Creepiest Louisiana Towns You Should Never Stop In While Driving
+      212 |     11 subs |   59d | 11 vids |  19m | Alabama Untapped         | 363 10 Places in Louisiana The Mob Used to Control / 241 8 Ghost Towns of Louisiana — The People Left and Never Came Back
+      182 |      7 subs |   59d |  3 vids |  27m | Daniel Divine            | 815 10 Hidden Louisiana towns that feel like the Caribbean, but are way chea / 182 Beneath New Orleans (Louisiana) , They Found an Underground City Bigger 
+       62 |      6 subs |   27d |  9 vids |  25m | Cypress And Ruin         | 178 18 Legendary Places in Louisiana You Can No Longer Find on a Map / 76 10 Louisiana Towns Chemical Companies Bought and Erased (Where Everyone 
+       43 |      2 subs |   12d |  3 vids |  23m | LOUISIANA CHRONICLES     | 283 10 LOUISIANA TOWNS SLOWLY DYING - THE LAST ONE WILL SHOCK YOU / 43 10 Louisiana Ghost Towns, and Why They Were Abandoned.
+
+## Iowa
+*  34,500 |  2,470 subs |   59d | 10 vids |  24m | Iowa Views               | 168,000 12 Small-Town Iowa Steakhouses Locals Drive 3 Hours For / 114,000 10 Most Hated Iowa Towns — #3 Will Genuinely Shock You
+   25,000 |  2,370 subs |  119d | 17 vids |  22m | Iowa Backstory           | 78,000 10 Legendary Small-Town Iowa Eateries Worth Driving Hours For / 52,000 The Most Famous Person From Every Iowa County
+   19,000 |    727 subs |   59d | 12 vids |  21m | Everything Iowa          | 49,000 Iowa's 13 Most Forbidden Places You Can Never Enter / 27,000 9 Legendary Iowa Buffets (One of Them Was Named the State's Best)
+    7,300 |    841 subs |   89d | 17 vids |  22m | Hello Iowa               | 33,000 Top 12 Snobbiest Towns in Iowa – One Is TOO RICH for the Census! / 31,000 12 Places in Iowa The Mob Used to Control
+    6,400 |    245 subs | 7299d | 15 vids |  29m | Iowa Locals              | 47,000 17 FORBIDDEN Places in Iowa You're Not Allowed To Visit / 22,000 12 Small Town Iowa Pizza Joints Locals Drive 3 Hours For
+    5,000 |    701 subs |   59d | 18 vids |  24m | Iowa Left Behind         | 41,000 12 Southern Iowa Towns Locals Say Are Dying, And Why Nobody’s Saving The / 18,000 11 Northwest Iowa Towns Slowly Dying, And the 3 Things They All Share
+      400 |     12 subs |   20d |  7 vids |  20m | Iowa Files               | 5,000 10 Most Hated Iowa Towns — #3 Is Hard to Believe! / 574 12 Small-Town Iowa Steakhouses Locals Will Drive 3 Hours Just to Visit!
+      318 |     79 subs |   59d | 26 vids |  24m | Fading IA                | 5,600 The Smallest Town in Every Iowa County (The Smallest Has 11 People) / 2,100 20 Iowa Towns Slowly Dying (One Lost 93% of Its People)
+      140 |      6 subs |   59d |  8 vids |  21m | Iowa Unmapped            | 228 10 Oldest Towns in Iowa That Still Exist — #1 Began as an Illegal Mining / 192 10 Iowa Towns That Are Quietly Booming...Locals Know What's Coming
+
+# Printed by topics.py 
+Minnesota against the other nine, typically at 1,000+: 10 of 12 against 71 of 119, Fisher p = 0.13
+new channels at 800 subs and 3,200 hours: 3 of 7 against 10 of 68, Fisher p = 0.10
+
+one-state channels found in all 50 states: 695 | first listed long video under two months old: 334 (48%)
+   about 3 weeks or less   96 channels | typically at 1,000+ 19 of 96 (20%, 95% 13-29)
+   3 weeks to 2 months    314 channels | typically at 1,000+ 142 of 314 (45%, 95% 40-51)
+   2 to 4 months          177 channels | typically at 1,000+ 97 of 177 (55%, 95% 47-62)
+   over 4 months           88 channels | typically at 1,000+ 50 of 88 (57%, 95% 46-67)
+
+topics: how often a video beats its own channel's middle video (each channel counted once per topic; videos 7+ days old, channels with 6+ videos)
+   snobbiest or redneck towns                   middle lift 3.08x | beats it on 105 of 128 (82%, 95% 74-88)      | channels with one at 10,000+ 72 of 129
+   worst, hated or dangerous towns              middle lift 1.31x | beats it on 136 of 221 (62%, 95% 55-68)      | channels with one at 10,000+ 106 of 228
+   forbidden or sealed places                   middle lift 1.18x | beats it on 41 of 70 (59%, 95% 47-69)        | channels with one at 10,000+ 27 of 75
+   local food (steakhouses, eateries, diners)   middle lift 1.12x | beats it on 99 of 167 (59%, 95% 52-66)       | channels with one at 10,000+ 91 of 173
+   dying, empty or ghost towns                  middle lift 1.11x | beats it on 132 of 247 (53%, 95% 47-60)      | channels with one at 10,000+ 102 of 255
+   shops, chains and things that disappeared    middle lift 1.04x | beats it on 86 of 165 (52%, 95% 45-60)       | channels with one at 10,000+ 62 of 171
+   mob, outlaws and gangsters                   middle lift 1.00x | beats it on 60 of 118 (51%, 95% 42-60)       | channels with one at 10,000+ 50 of 122
+   haunted or creepy places                     middle lift 1.00x | beats it on 30 of 65 (46%, 95% 35-58)        | channels with one at 10,000+ 24 of 72
+   cheap or best towns to retire                middle lift 1.00x | beats it on 68 of 145 (47%, 95% 39-55)       | channels with one at 10,000+ 53 of 158
+   land laws and rules                          middle lift 0.61x | beats it on 9 of 24 (38%, 95% 21-57)         | channels with one at 10,000+ 4 of 24
+   history of one place or event                middle lift 0.45x | beats it on 19 of 67 (28%, 95% 19-40)        | channels with one at 10,000+ 16 of 68
+
+Minnesota, best videos on one-state channels
+    113,000 | Pure Minnesota            552 subs | 12 Most Dangerous Towns in Minnesota (Locals Warn You Not to Visit After Dark)
+    109,000 | Adam Minnesota          1,000 subs | 15 Northern Minnesota Towns That Are Slowly Dying (And Why)
+     78,000 | Small Town Retiree      1,340 subs | 12 Best Places to Live in Minnesota if You Hate Crowds
+     72,000 | Minnesota Hometowns     6,360 subs | 12 Strange Places in Minnesota No One Wants to Show You
+     66,000 | Small Town Retiree      1,340 subs | 12 Minnesota Towns Giving Away Free Houses (Locals Know Why Nobody Takes Them)
+     53,000 | The Cabin Ledger        2,500 subs | 10 Legendary Small-Town Minnesota Eateries Worth Driving Hours For
+     51,000 | The Cabin Ledger        2,500 subs | Minnesota’s Most Redneck Towns (Yes, They Exist)
+     48,000 | Minnesota Hometowns     6,360 subs | 15 Haunted Minnesota Roads Locals Avoid Once the Sun Goes Down
+     47,000 | Vanished Minnesota        933 subs | 10 Places in Northern Minnesota With a Dark Past (And What Happened There)
+     45,000 | Minnesota Back Roads      603 subs | 12 Most HATED Towns in Minnesota — #2 Will Genuinely Shock You!
+     41,000 | Minnesota Hometowns     6,360 subs | 12 Legendary Small Town Minnesota Eateries Worth Driving Hours For (None Near the Twin Cities)
+     41,000 | Small Town Retiree      1,340 subs | 10 Minnesota Towns Where Houses Sell for $1 And Nobody Wants Them
+     40,000 | The Cabin Ledger        2,500 subs | 10 Places in Minnesota the Mob Used to Control
+     39,000 | Vanished Minnesota        933 subs | No One Wants to Live in These 15 Southeast Minnesota River Towns Anymore (Here's Why)
+     37,000 | The Cabin Ledger        2,500 subs | The Most Famous Person From Every Minnesota County
+     33,000 | Vanished Minnesota        933 subs | No One Wants to Live in These 15 Southwest Minnesota Towns Anymore (Here's Why)
+
+# Printed by series.py 
+
+hello <state>: 48 channels, middle 562
+   Indiana         typical  41,000 |  5,850 subs | 30 vids | oldest 59d | newest 14 hours ago
+   Idaho           typical  18,000 |  1,500 subs | 30 vids | oldest 89d | newest 14 hours ago
+   Michigan        typical  15,000 |  3,110 subs | 30 vids | oldest 59d | newest 14 hours ago
+   Iowa            typical   7,300 |    841 subs | 17 vids | oldest 89d | newest 14 hours ago
+   Oregon          typical   6,850 |    645 subs | 10 vids | oldest 89d | newest 13 days ago
+   Wyoming         typical   5,600 |  2,130 subs | 30 vids | oldest 59d | newest 3 days ago
+   Maine           typical   3,800 |    709 subs | 19 vids | oldest 89d | newest 1 day ago
+   Montana         typical   2,200 |    120 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   Wyoming         typical   2,200 |    311 subs | 18 vids | oldest 89d | newest 13 days ago
+   Pennsylvania    typical   2,050 |  1,110 subs | 29 vids | oldest 6569d | newest 2 weeks ago
+   Nebraska        typical   1,600 |  1,000 subs | 19 vids | oldest 89d | newest 2 weeks ago
+   Kansas          typical   1,500 |    256 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   California      typical   1,400 |    226 subs | 9 vids | oldest 20d | newest 14 hours ago
+   Arkansas        typical   1,300 |    112 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Illinois        typical   1,300 |    104 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   Mississippi     typical   1,200 |    283 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Vermont         typical   1,100 |    145 subs | 18 vids | oldest 89d | newest 13 days ago
+   Hawaii          typical   1,050 |    599 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Idaho           typical     865 |    647 subs | 21 vids | oldest 89d | newest 1 day ago
+   Alabama         typical     842 |     88 subs | 18 vids | oldest 89d | newest 13 days ago
+   West Virginia   typical     778 |    277 subs | 18 vids | oldest 89d | newest 13 days ago
+   New Mexico      typical     684 |     74 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   Maryland        typical     650 |    135 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Nevada          typical     570 |     64 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   North Dakota    typical     553 |     79 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Washington      typical     488 |     90 subs | 18 vids | oldest 89d | newest 13 days ago
+   Tennessee       typical     438 |     76 subs | 9 vids | oldest 59d | newest 3 weeks ago
+   Louisiana       typical     431 |    101 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Missouri        typical     414 |    131 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   Arizona         typical     402 |     39 subs | 18 vids | oldest 89d | newest 13 days ago
+   Indiana         typical     394 |    351 subs | 15 vids | oldest 89d | newest 3 weeks ago
+   New Jersey      typical     352 |    115 subs | 16 vids | oldest 89d | newest 2 weeks ago
+   Rhode Island    typical     303 |     52 subs | 14 vids | oldest 89d | newest 4 weeks ago
+   Kentucky        typical     302 |    108 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Wisconsin       typical     233 |    109 subs | 17 vids | oldest 89d | newest 13 days ago
+   Pennsylvania    typical     232 |    238 subs | 18 vids | oldest 89d | newest 13 days ago
+   Virginia        typical     230 |     41 subs | 15 vids | oldest 59d | newest 7 days ago
+   Virginia        typical     180 |     93 subs | 18 vids | oldest 89d | newest 13 days ago
+   New Hampshire   typical     179 |     12 subs | 14 vids | oldest 89d | newest 4 weeks ago
+   New York        typical     168 |    174 subs | 17 vids | oldest 89d | newest 2 weeks ago
+   Ohio            typical     133 |    144 subs | 18 vids | oldest 89d | newest 2 weeks ago
+   Connecticut     typical      68 |     24 subs | 15 vids | oldest 89d | newest 3 weeks ago
+   California      typical      61 |     15 subs | 18 vids | oldest 89d | newest 13 days ago
+   Utah            typical      32 |    118 subs | 30 vids | oldest 1824d | newest 2 weeks ago
+   Oklahoma        typical      27 |     90 subs | 12 vids | oldest 89d | newest 2 weeks ago
+   Delaware        typical      17 |      2 subs | 16 vids | oldest 89d | newest 2 weeks ago
+   Minnesota       typical      13 |      2 subs | 15 vids | oldest 89d | newest 3 weeks ago
+   Michigan        typical      10 |      1 subs | 15 vids | oldest 89d | newest 3 weeks ago
+
+<state> uncovered: 27 channels, middle 1,100
+   New Jersey      typical  70,000 | 32,500 subs | 30 vids | oldest 179d | newest 2 weeks ago
+   South Carolina  typical  41,000 | 23,900 subs | 30 vids | oldest 89d | newest 4 weeks ago
+   Louisiana       typical  39,000 | 10,200 subs | 30 vids | oldest 89d | newest 4 weeks ago
+   Indiana         typical  25,000 |  2,350 subs | 23 vids | oldest 89d | newest 13 hours ago
+   Ohio            typical  21,000 | 19,600 subs | 30 vids | oldest 89d | newest 4 weeks ago
+   Missouri        typical  16,500 |  9,720 subs | 30 vids | oldest 119d | newest 8 days ago
+   Connecticut     typical  14,000 |  2,170 subs | 25 vids | oldest 59d | newest 1 day ago
+   Michigan        typical   7,100 |  3,200 subs | 23 vids | oldest 89d | newest 1 month ago
+   Nevada          typical   4,400 |    844 subs | 18 vids | oldest 89d | newest 4 weeks ago
+   Mississippi     typical   1,950 |  1,250 subs | 30 vids | oldest 89d | newest 14 hours ago
+   Arizona         typical   1,800 |  2,670 subs | 30 vids | oldest 59d | newest 1 day ago
+   Illinois        typical   1,550 |    180 subs | 17 vids | oldest 59d | newest 8 hours ago
+   Minnesota       typical   1,200 |  1,160 subs | 18 vids | oldest 59d | newest 2 days ago
+   Massachusetts   typical   1,100 |  1,980 subs | 30 vids | oldest 59d | newest 1 day ago
+   Vermont         typical     994 |    207 subs | 19 vids | oldest 59d | newest 1 day ago
+   New Mexico      typical     825 |     10 subs | 4 vids | oldest 59d | newest 3 weeks ago
+   North Dakota    typical     658 |     49 subs | 14 vids | oldest 59d | newest 9 days ago
+   California      typical     486 |  1,550 subs | 30 vids | oldest 59d | newest 8 days ago
+   Georgia         typical     395 |    180 subs | 28 vids | oldest 119d | newest 2 days ago
+   Texas           typical     356 |      3 subs | 8 vids | oldest 13d | newest 9 hours ago
+   Georgia         typical     348 |    532 subs | 18 vids | oldest 59d | newest 15 hours ago
+   Ohio            typical     297 |    143 subs | 30 vids | oldest 2189d | newest 2 days ago
+   Arizona         typical     290 |     44 subs | 30 vids | oldest 59d | newest 14 hours ago
+   Arizona         typical     197 |      6 subs | 7 vids | oldest 9d | newest 2 days ago
+   Montana         typical     178 |      2 subs | 5 vids | oldest 10d | newest 6 days ago
+   Nebraska        typical      28 |      2 subs | 4 vids | oldest 20d | newest 2 days ago
+   Pennsylvania    typical       9 |    113 subs | 3 vids | oldest 8d | newest 1 day ago
+
+<state> secrets: 12 channels, middle 930
+   Ohio            typical   8,950 |  7,110 subs | 30 vids | oldest 119d | newest 4 days ago
+   Minnesota       typical   8,900 |  1,510 subs | 22 vids | oldest 89d | newest 9 hours ago
+   Louisiana       typical   5,250 |  1,730 subs | 17 vids | oldest 6934d | newest 6 days ago
+   Kentucky        typical   3,700 |  2,320 subs | 30 vids | oldest 89d | newest 9 days ago
+   Indiana         typical   2,100 |  1,090 subs | 25 vids | oldest 89d | newest 10 hours ago
+   West Virginia   typical     963 |  1,030 subs | 30 vids | oldest 89d | newest 3 weeks ago
+   Tennessee       typical     896 |  1,070 subs | 20 vids | oldest 89d | newest 15 hours ago
+   Georgia         typical     666 |  1,180 subs | 28 vids | oldest 119d | newest 2 weeks ago
+   Texas           typical     224 |     87 subs | 23 vids | oldest 89d | newest 3 days ago
+   South Carolina  typical     147 |     84 subs | 25 vids | oldest 89d | newest 1 day ago
+   Wisconsin       typical     104 |      4 subs | 16 vids | oldest 27d | newest 3 days ago
+   Idaho           typical      33 |     17 subs | 24 vids | oldest 89d | newest 1 day ago
+
+<state> revealed: 13 channels, middle 4,600
+   Wisconsin       typical  34,000 |  9,580 subs | 30 vids | oldest 89d | newest 4 weeks ago
+   Arizona         typical  29,500 |  5,250 subs | 18 vids | oldest 89d | newest 4 weeks ago
+   Massachusetts   typical  27,500 |  3,480 subs | 19 vids | oldest 89d | newest 4 weeks ago
+   Alabama         typical  18,500 |  6,780 subs | 30 vids | oldest 89d | newest 4 weeks ago
+   Colorado        typical   9,900 |  4,700 subs | 30 vids | oldest 89d | newest 2 days ago
+   Rhode Island    typical   5,900 |    674 subs | 23 vids | oldest 59d | newest 1 day ago
+   Indiana         typical   4,600 |  1,340 subs | 7 vids | oldest 34d | newest 7 days ago
+   Illinois        typical   2,500 |    961 subs | 12 vids | oldest 34d | newest 9 days ago
+   Nevada          typical   1,327 |    271 subs | 11 vids | oldest 27d | newest 13 hours ago
+   Kansas          typical   1,300 |     15 subs | 5 vids | oldest 34d | newest 13 days ago
+   Kentucky        typical     340 |     13 subs | 4 vids | oldest 34d | newest 3 weeks ago
+   Missouri        typical     231 |  1,690 subs | 18 vids | oldest 59d | newest 13 hours ago
+   Indiana         typical     146 |     11 subs | 6 vids | oldest 11d | newest 12 hours ago
+
+<state> living: 9 channels, middle 1,400
+   Georgia         typical  16,000 |  1,430 subs | 18 vids | oldest 59d | newest 16 hours ago
+   North Carolina  typical   5,800 |  6,480 subs | 30 vids | oldest 89d | newest 9 days ago
+   Texas           typical   3,350 |  1,210 subs | 25 vids | oldest 59d | newest 1 day ago
+   New Jersey      typical   1,600 | 13,400 subs | 30 vids | oldest 269d | newest 12 days ago
+   Washington      typical   1,400 |  1,350 subs | 19 vids | oldest 89d | newest 3 days ago
+   Ohio            typical   1,100 |    192 subs | 10 vids | oldest 119d | newest 1 month ago
+   Tennessee       typical     704 |  1,470 subs | 30 vids | oldest 89d | newest 1 day ago
+   Pennsylvania    typical     680 |  3,190 subs | 30 vids | oldest 119d | newest 3 weeks ago
+   Delaware        typical     262 |    218 subs | 22 vids | oldest 59d | newest 2 weeks ago
+
+<state> unfiltered: 8 channels, middle 598
+   Ohio            typical  68,000 | 11,900 subs | 30 vids | oldest 59d | newest 1 day ago
+   Illinois        typical  19,000 |  3,000 subs | 15 vids | oldest 59d | newest 5 days ago
+   Mississippi     typical   1,300 |    688 subs | 13 vids | oldest 27d | newest 14 hours ago
+   California      typical     668 |  1,020 subs | 30 vids | oldest 149d | newest 2 days ago
+   Louisiana       typical     527 |    105 subs | 16 vids | oldest 27d | newest 11 hours ago
+   Texas           typical     524 |    116 subs | 13 vids | oldest 59d | newest 2 days ago
+   Wisconsin       typical      10 |      1 subs | 4 vids | oldest 27d | newest 10 days ago
+   Tennessee       typical       4 |      0 subs | 3 vids | oldest 10d | newest 2 days ago
+
+<state> untold: 7 channels, middle 746
+   Tennessee       typical  19,000 |    567 subs | 9 vids | oldest 59d | newest 2 days ago
+   Louisiana       typical   2,300 |    121 subs | 9 vids | oldest 59d | newest 5 days ago
+   Mississippi     typical   1,900 |    315 subs | 5 vids | oldest 20d | newest 2 days ago
+   North Carolina  typical     746 |     90 subs | 6 vids | oldest 59d | newest 5 days ago
+   Pennsylvania    typical     684 |      5 subs | 8 vids | oldest 11d | newest 9 hours ago
+   Texas           typical     149 |     23 subs | 13 vids | oldest 59d | newest 3 days ago
+   Maryland        typical     118 |    168 subs | 13 vids | oldest 27d | newest 1 day ago
+
+hidden <state>: 7 channels, middle 3,100
+   West Virginia   typical  15,000 |  4,300 subs | 28 vids | oldest 7299d | newest 8 days ago
+   Ohio            typical   9,100 |  2,890 subs | 30 vids | oldest 59d | newest 13 hours ago
+   Utah            typical   6,800 |  1,650 subs | 17 vids | oldest 59d | newest 2 days ago
+   Kentucky        typical   3,100 |    852 subs | 30 vids | oldest 59d | newest 1 day ago
+   Wisconsin       typical      78 |      5 subs | 8 vids | oldest 59d | newest 4 weeks ago
+   Florida         typical      44 |      1 subs | 6 vids | oldest 89d | newest 4 weeks ago
+   Missouri        typical      36 |      3 subs | 4 vids | oldest 34d | newest 3 weeks ago
+
+edan <state>: 6 channels, middle 1,000
+   Vermont         typical   2,700 |  1,050 subs | 30 vids | oldest 59d | newest 16 hours ago
+   Texas           typical   2,200 |  3,240 subs | 30 vids | oldest 59d | newest 1 day ago
+   Illinois        typical   1,000 |    374 subs | 16 vids | oldest 6569d | newest 2 days ago
+   Tennessee       typical   1,000 |    320 subs | 12 vids | oldest 89d | newest 1 day ago
+   Montana         typical     222 |     20 subs | 9 vids | oldest 20d | newest 1 day ago
+   Pennsylvania    typical     117 |     35 subs | 13 vids | oldest 59d | newest 8 hours ago
+
+inside <state>: 6 channels, middle 1,779
+   New Mexico      typical  29,000 |    610 subs | 6 vids | oldest 59d | newest 8 days ago
+   Georgia         typical   4,150 |    195 subs | 13 vids | oldest 59d | newest 13 hours ago
+   Minnesota       typical   2,108 |     84 subs | 12 vids | oldest 59d | newest 13 hours ago
+   Louisiana       typical   1,450 |    248 subs | 15 vids | oldest 59d | newest 13 hours ago
+   Washington      typical     564 |     26 subs | 11 vids | oldest 59d | newest 1 day ago
+   Georgia         typical     275 |  2,070 subs | 30 vids | oldest 59d | newest 1 day ago
+
+# Printed by luck.py
+Odds, 50 states, two random halves, 200 splits: middle correlation -0.11
+one-state channels: 553 channels, permutation p = 0.054

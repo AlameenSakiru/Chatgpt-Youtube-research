@@ -76,7 +76,7 @@ Real examples, all under two months old:
 
 ## Next steps
 
-1. Pick the state. I would compare demand and copycats state by state before choosing.
+1. Pick the state. Done: [Minnesota](Best%20state%20for%20the%20channel.md).
 2. Plan ten videos, with titles checked against live YouTube.
 3. Make ten before judging. If none reaches 1,000 views, change the state or the angle.
 

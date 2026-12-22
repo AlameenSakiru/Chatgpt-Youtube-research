@@ -5,7 +5,7 @@ sys.dont_write_bytecode = True; sys.path.insert(0, os.path.dirname(os.path.abspa
 import analyze as z, one_state as o
 from step3 import SEARCHES
 from analyze_stage import wilson, pct
-med, goal = o.med, o.goal; A = z.read('3'); C = {**o.C, **{c: v for c, v in A.items() if c not in o.C}}; fresh = set(A) - set(o.C) - z.before()
+med, goal = o.med, o.goal; A = z.read('3'); C = {**o.C, **{c: v for c, v in A.items() if c not in o.C}}; fresh = set(A) - set(o.C) - z.before('3')
 P = os.path.join(z.OUT, 'one_state_blind.csv'); mk = {r['channel_id']: r['makeable'] for r in csv.DictReader(open(P))} if os.path.exists(P) else {}
 G = {s: [v for v in C.values() if v['share'].get(s, 0) >= 0.4 and len(v['by'][s]) >= 3 and not v['prior']] for s in SEARCHES}
 if __name__ == '__main__':
