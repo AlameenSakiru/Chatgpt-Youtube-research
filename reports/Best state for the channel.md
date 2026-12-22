@@ -37,7 +37,7 @@ The biggest states are the most crowded. In a rougher count, 12 of 29 Texas chan
 
 ## The warning
 
-**This is turning into a rush.** Of the 695 one-state channels I found, 48% are under two months old. One series, "Hello Iowa", "Hello Oregon" and so on, has 48 channels posting nearly the same videos. Its middle channel typically gets 562 views, and "Hello Minnesota" gets 13.
+**This is turning into a rush.** Of the 695 one-state channels I found, 48% are under two months old. I found 48 channels named "Hello Iowa", "Hello Oregon" and so on, many with nearly the same titles. The middle one typically gets 562 views, and "Hello Minnesota" gets 13.
 
 Two things follow:
 

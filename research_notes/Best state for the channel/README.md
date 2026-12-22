@@ -54,7 +54,7 @@ By the rule above, **Missouri** wins (stage 2: Missouri 1.33, Michigan 2.0, Iowa
 
 **The check could not be done.** The 100 new searches turned up only 15 one-state channels I had not seen, none of them in Minnesota. So these are close to all of the active ones, but there is no fresh group to confirm the winner on.
 
-**How solid the lead is:** Minnesota against the other nine together is 10 of 12 against 71 of 119 (Fisher p = 0.13), and 3 of 7 against 10 of 68 on new channels (p = 0.10). Across all states, one-state channels differ a little more than chance (permutation p about 0.045).
+**How solid the lead is:** Minnesota against the other nine together is 10 of 12 against 71 of 119 (Fisher p = 0.13), and 3 of 7 against 10 of 68 on new channels (p = 0.10). Across all states, one-state channels differ only slightly more than chance would give (permutation p about 0.05).
 
 `results.txt` holds everything the scripts print. A first version of step 3 printed no new channels because the script counted the new pages as already read. That is fixed.
 
