@@ -49,3 +49,7 @@ This is a pattern, not proof that length causes it.
 The first pass left most goals short of 12 channels. Goal 1 is required, so I read that one alone, for all eight. Everyday life in the past (0 of 50), survival and disasters (0 of 33), archaeology (0 of 22), medieval and royal history (2 of 32) and trains (1 of 19) stop there. The other three get 36 extra searches each (`TOPUP3` in `scripts/stage3.py`), written before goals 2 to 5 were read for anyone. After that I stop, whatever the numbers say.
 
 YouTube's public feed service was returning errors during this collection, so the exact account dates and upload dates used in the last round are missing for most channels. Ages and views come from the channel page instead.
+
+## Head to head with animals and nature, written before its pages were read
+
+After the top-up, places and hidden towns came out first with four of five goals, missing goal 1. To compare it fairly with the last round's pick, animals and nature gets the same number and kind of searches (36 newest first, 20 by relevance, 20 minutes or more) and the same marks.
