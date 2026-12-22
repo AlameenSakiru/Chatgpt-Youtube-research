@@ -18,7 +18,10 @@ from niches import NEW, OLD, FICTION
 WEEK, YEAR = 'CAISBAgDEAE=', 'EgQIBRAB'   # uploaded this week, newest first; uploaded this year, by relevance
 LABEL = {WEEK: 'uploaded this week', YEAR: 'uploaded this year, by relevance'}
 stage = sys.argv[1]
-if stage == '1': PLAN = {n: [(q, WEEK) for q in qs] for n, (qs, rx) in NEW.items()}
+if stage == '1':
+    from topup import TOPUP
+    PLAN = {n: [(q, WEEK) for q in qs] for n, (qs, rx) in NEW.items()}
+    for n, qs in TOPUP.items(): PLAN.setdefault(n, []).extend((q, WEEK) for q in qs)
 else:
     from stage2 import SEARCHES
     PLAN = {n: [(q, WEEK) for q in s['week']] + [(q, YEAR) for q in s['year']] for n, s in SEARCHES.items()}
