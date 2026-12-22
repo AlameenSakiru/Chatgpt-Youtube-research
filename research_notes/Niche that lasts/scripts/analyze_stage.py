@@ -61,6 +61,29 @@ if __name__ == '__main__':
     print(f"channels {len(C)} | in a niche, English, not fiction {sum(v['usable'] for v in C.values())} | older {len(lasting(C.values()))} | new {len(starters(C.values()))}\n")
     names = sorted({n for v in C.values() for n in v['niches']}); rows = table(C, names)
     allv = list(C.values()); l = lasting(allv); print(f"{'all together':40} {pct(sum(v['typical'] >= 1000 for v in l), len(l)):36} {sum(v['typical'] >= 10000 for v in l):>10} {med([v['typical'] for v in l]):>9,} | {pct(sum(v['both'] for v in starters(allv)), len(starters(allv)))}")
+    if stage == '2':
+        rev = os.path.join(DATA, 'makeable_blind.csv'); mk = {r['channel_id']: r['makeable'] for r in csv.DictReader(open(rev))} if os.path.exists(rev) else {}
+        print('\nTEST 1b. ONLY CHANNELS A FACELESS CREATOR COULD MATCH (sorted without seeing views)')
+        for lo, n, x, l, st1, k in rows:
+            y = [v for v in l if mk.get(v['id']) == 'yes']; print(f"   {n:38} {pct(sum(v['typical'] >= 1000 for v in y), len(y)):32} | 10,000+ {sum(v['typical'] >= 10000 for v in y):>2} | typical {med([v['typical'] for v in y]):>7,} | not matchable {sum(mk.get(v['id']) == 'no' for v in l)}, unsorted {sum(v['id'] not in mk for v in l)}")
+        print('\nTEST 2. FOLLOW-UP (channels under three years old behind a video posted 4 to 12 months ago; "stopped" means no long upload in the last 30 days)')
+        old = {}
+        for r in csv.DictReader(open(os.path.join(DATA, 'stage2_searches.csv'))):
+            m = re.search(r'(\d+)\s*mo', r['age_label'])
+            if r['filter'].startswith('uploaded this year') and m and 4 <= int(m.group(1)) <= 12: old.setdefault(r['niche'], set()).add(r['channel_id'])
+        for n in names:
+            y = [C[c] for c in old.get(n, ()) if c in C and C[c]['english'] and not C[c]['fiction'] and n in C[c]['niches'] and C[c]['start'] <= 1095]
+            ok = [v for v in y if v['recent'] and med(v['recent']) >= 1000]; z = [v for v in y if mk.get(v['id']) == 'yes']
+            print(f"   {n:38} still uploading and at 1,000+: {pct(len(ok), len(y)):32} | stopped {sum(not v['recent'] for v in y)} | under 1,000 {sum(bool(v['recent']) and med(v['recent']) < 1000 for v in y)}")
+        jb = os.path.join(DATA, 'join_button.csv')
+        if os.path.exists(jb):
+            J = {r['channel_id']: r['join_button_shown'] for r in csv.DictReader(open(jb))}; print('\nTEST 3. PAYMENT (Join button on older channels with 1,000+ subscribers)')
+            for lo, n, x, l, st1, k in rows:
+                y = [v for v in l if v['subs'] >= 1000 and v['id'] in J]; z = [v for v in y if mk.get(v['id']) == 'yes']
+                print(f"   {n:38} {pct(sum(J[v['id']] == 'yes' for v in y), len(y)):32} | matchable channels only {pct(sum(J[v['id']] == 'yes' for v in z), len(z))}")
+        first = read('1'); print('\nTEST 5. START (new channels past 1,000 subscribers and 4,000 estimated hours, both stages)')
+        for lo, n, x, l, st1, k in rows:
+            y = {v['id']: v for v in starters([v for v in list(first.values()) + list(C.values()) if n in v['niches']])}.values(); print(f"   {n:38} {pct(sum(v['both'] for v in y), len(y)):32} | with a 10,000-view video {sum(v['best'] >= 10000 for v in y)}")
     if len(sys.argv) > 2:
         for n in sys.argv[2:]:
             for lo, m, x, l, s, k in rows:

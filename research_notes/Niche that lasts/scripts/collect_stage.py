@@ -62,7 +62,7 @@ def one(c):
     if not d: return c, None, None
     return c, d, feed(c) if fits(d, members[c]) else None
 n = 0
-with ThreadPoolExecutor(4) as ex, open(os.path.join(OUT, f'stage{stage}_channels.jsonl'), 'w') as f:
+with ThreadPoolExecutor(5) as ex, open(os.path.join(OUT, f'stage{stage}_channels.jsonl'), 'w') as f:
     for c, d, fd in ex.map(one, sorted(members, key=lambda c: c in old_pages)):
         n += 1
         f.write(json.dumps({'channel_id': c, 'niches': sorted(members[c]), 'loaded': bool(d), 'channel': d and d['channel'], 'subscribers': d and d['subs'], 'videos': d and d['videos'], 'fetched_utc': d and d['fetched'],
