@@ -39,3 +39,7 @@ The last round failed World War 2 testimony because its older channels lose thei
 
 **Test 1b, a stricter reading of test 1.** Stage 1 showed that some lasting channels belong to television networks, companies, or presenters and experts on camera. A new faceless channel cannot copy those. So a finalist must also reach 50% on test 1 counting only channels a faceless creator could match, with at least 10 of them. I sort the channels by name, titles, length and description, **without seeing views or subscribers**, and save the sorting before the numbers are joined.
 
+## Stage 2 top-up, written before its pages were read
+
+The first stage 2 pass left most niches short of 15 channels on the follow-up test. Space and science had already failed test 1 on 28 fresh channels (39%), so it stops there. Every other finalist and the control get the same 13 extra searches (`TOPUP2` in `scripts/stage2.py`). After that I stop, whatever the numbers say.
+

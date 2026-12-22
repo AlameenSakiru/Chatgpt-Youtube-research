@@ -22,3 +22,14 @@ SEARCHES = {
   'week': ['ww2 tank battle', 'ww2 soldiers stories', 'nazi germany documentary', 'battle of the bulge', 'ww2 pilots', 'japan ww2 history', 'eastern front documentary', 'ww2 secrets', 'holocaust history documentary', 'ww2 navy battle'],
   'year': ['ww2 documentary', 'german soldiers ww2', 'pacific war documentary', 'nazi generals documentary', 'ww2 stories']},
 }
+# Top-up, written after the first stage 2 pass left most niches short of 15 channels on the follow-up test. Space and science had
+# already failed test 1 on 28 channels, so it gets none. Every other finalist and the control get the same number: ten and three.
+TOPUP2 = {
+ 'AI news and model tests': (['how ai works explained', 'agi explained', 'ai robots explained', 'ai agents explained', 'new ai model test', 'ai video generator', 'ai takeover documentary', 'openai story', 'nvidia ai explained', 'ai bubble explained'], ['deepmind breakthrough', 'humanoid robots news', 'open source ai model']),
+ 'Animals and nature': (['ice age animals', 'megalodon documentary', 'ocean creatures explained', 'evolution documentary', 'animals facts explained', 'extinct giant animals', 'wolves documentary', 'jurassic period explained', 'strangest animals on earth', 'animal documentary for sleep'], ['ice age animals', 'birds of prey documentary', 'permian extinction']),
+ 'Medieval and royal history': (['anne boleyn', 'medieval punishments', 'victorian era life', 'medieval history for sleep', 'queen elizabeth i documentary', 'worst kings in history', 'medieval knights', 'royal family history explained', 'habsburg family', 'plague documentary'], ['anne boleyn', 'victorian era life', 'crusades history']),
+ 'Archaeology and lost civilisations': (['gobekli tepe explained', 'pyramids documentary', 'maya civilization', 'ancient rome engineering', 'human origins', 'bronze age collapse', 'ancient technology explained', 'sunken cities', 'neanderthals documentary', 'ancient history for sleep'], ['neanderthals', 'bronze age collapse', 'inca empire history']),
+ 'True crime': (['serial killer documentary', 'police interrogation analysis', 'missing persons case solved', 'dna solves murder', 'crime stories to sleep', 'murder case explained', 'killer caught on camera', 'unsolved murders', 'family murder case', 'crime documentary full'], ['dna solves cold case', 'murder trial explained', 'kidnapping survivor story']),
+ 'World War 2 (control)': (['ww2 tanks explained', 'eastern front', 'd day documentary', 'hitler documentary', 'japan ww2', 'ww2 aircraft story', 'ww2 prisoners of war', 'nuremberg trials', 'battle of stalingrad', 'ww2 history for sleep'], ['ww2 submarines', 'd day story', 'ww2 generals']),
+}
+for n, (year, week) in TOPUP2.items(): SEARCHES[n]['year'] = SEARCHES[n]['year'] + year; SEARCHES[n]['week'] = SEARCHES[n]['week'] + week
