@@ -43,3 +43,49 @@ The last round failed World War 2 testimony because its older channels lose thei
 
 The first stage 2 pass left most niches short of 15 channels on the follow-up test. Space and science had already failed test 1 on 28 fresh channels (39%), so it stops there. Every other finalist and the control get the same 13 extra searches (`TOPUP2` in `scripts/stage2.py`). After that I stop, whatever the numbers say.
 
+
+## Result
+
+Printed in full in `results.txt`. All numbers are stage 2, except test 5, which uses both stages as the rule says.
+
+| Niche | 1 Lasting | 1b Lasting, channels a faceless creator could match | 2 Follow-up | 3 Join button | 5 Start | Verdict by the rule |
+|---|---|---|---|---|---|---|
+| **Animals and nature** | 32 of 55 (58%) | 21 of 37 (57%) | 19 of 46 (41%) | 14 of 43 (33%) | 10 of 111 (9%) | **Go** |
+| Medieval and royal history | 14 of 22 (64%) | 10 of 18 (56%) | 10 of 25 (40%) | 7 of 16 (44%) | 6 of 37 (16%) | Go, second |
+| AI news and model tests | 48 of 56 (86%) | 24 of 31 (77%) | 7 of 11 (64%) | 19 of 50 (38%) | 6 of 38 (16%) | Unproven: 11 channels on test 2, 15 needed |
+| Archaeology and lost civilisations | 19 of 25 (76%) | 16 of 19 (84%) | 10 of 20 (50%) | 5 of 22 (23%) | 4 of 34 (12%) | Unproven: fails test 3 by one channel |
+| True crime | 40 of 54 (74%) | 21 of 29 (72%) | 23 of 33 (70%) | 9 of 48 (19%) | 5 of 59 (8%) | Unproven: fails test 3 |
+| Space and science | 11 of 28 (39%) | 10 of 25 (40%) | 7 of 12 | 3 of 18 (17%) | 4 of 64 (6%) | No-go: fails test 1 |
+| World War 2 (control) | 14 of 22 (64%) | 12 of 19 (63%) | 13 of 45 (29%) | 3 of 19 (16%) | 12 of 66 (18%) | No-go: fails test 2 |
+
+Test 4 passes for every niche on the sorting: each has at least five lasting channels marked matchable. The sorting used names, titles, lengths and descriptions. No video was watched.
+
+Two niches pass. Animals and nature wins on the rule's tie-break, the lower end of test 1: 45% against 43%.
+
+### How close it was
+
+- Animals and nature passes test 2 by one channel. Without the television, company and children's channels in that list, it is 15 of 38 (39%), one channel short.
+- Medieval and royal history sits exactly on the 40% mark.
+- One "new" animal channel past both lines, Mr Motive, is a crime channel that matched on the word "predator". Without it, test 5 is 9 of 110 (8%).
+- All seven AI channels that pass test 2 are presenters, interview shows or people building things on camera. No faceless one passes it.
+
+### Looked at after the results, so descriptive only
+
+- **Once a channel takes off, does it last?** Follow-up channels with 5,000 or more subscribers today that still upload and typically get 1,000 or more views: animals 19 of 25 (2 stopped), archaeology 10 of 13, true crime 20 of 27, medieval and royal 9 of 15 (6 stopped), World War 2 12 of 29 (13 stopped). Fisher's exact test, animals against World War 2: p = 0.014, not corrected for having looked at seven niches.
+- **Lanes inside animals.** Of the new channels, 2 of 47 that are mostly about extinct animals pass both lines, against 8 of 64 for the rest (7 of 63 without Mr Motive).
+- **Small channels.** Matchable animal channels with under 10,000 subscribers: 4 of 19 typically reach 1,000 views. Archaeology: 5 of 8.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `stage1_channels.jsonl`, `stage1_searches.csv` | The screen: 3,006 channels |
+| `stage2_channels.jsonl`, `stage2_searches.csv` | The confirmation: 2,520 channels, of which 458 had been read before and are left out |
+| `makeable_blind.csv` | Which older channels a faceless creator could match, sorted before views were joined |
+| `join_button.csv` | Join button check on 328 older channels |
+| `results.txt` | Everything the scripts print |
+| `scripts/niches.py`, `topup.py`, `stage2.py` | Search words, fixed before each collection |
+| `scripts/collect_stage.py`, `check_join.py` | Collection. These need the network |
+| `scripts/analyze_stage.py` | The tests |
+| `scripts/list_blind.py` | The list used for the blind sorting |
+| `scripts/followup_list.py`, `practical.py`, `lanes.py`, `breakouts.py` | The descriptive checks |

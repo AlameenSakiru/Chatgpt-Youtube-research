@@ -1,0 +1,217 @@
+# Printed by analyze_stage.py 1
+channels 3006 | in a niche, English, not fiction 1683 | older 324 | new 616
+
+niche                                    older channels typically at 1,000+   at 10,000+   typical | new channels past both lines
+AI news and model tests                  21 of 23 (91%, 95% 73-98)                    17    30,000 | 0 of 8 (0%, 95% 0-32)
+Geopolitics                              7 of 7 (100%, 95% 65-100)                     6    22,000 | 1 of 9 (11%, 95% 2-44)
+Space and science                        10 of 15 (67%, 95% 42-85)                     6     3,700 | 3 of 25 (12%, 95% 4-30)
+Health and the body                      6 of 8 (75%, 95% 41-93)                       4    18,050 | 1 of 12 (8%, 95% 1-35)
+Animals and nature                       7 of 10 (70%, 95% 40-89)                      5    19,050 | 3 of 14 (21%, 95% 8-48)
+Medieval and royal history               7 of 10 (70%, 95% 40-89)                      6    14,500 | 2 of 5 (40%, 95% 12-77)
+Abandoned places and failed projects     4 of 5 (80%, 95% 38-96)                       0     3,400 | 0 of 7 (0%, 95% 0-35)
+Business documentaries                   5 of 7 (71%, 95% 36-92)                       4    29,500 | 1 of 22 (5%, 95% 1-22)
+Archaeology and lost civilisations       6 of 9 (67%, 95% 35-88)                       3     2,250 | 1 of 11 (9%, 95% 2-38)
+True crime                               7 of 11 (64%, 95% 35-85)                      4     7,099 | 1 of 31 (3%, 95% 1-16)
+Trains and railways                      2 of 2 (100%, 95% 34-100)                     2    37,250 | 2 of 16 (12%, 95% 3-36)
+Music history                            8 of 14 (57%, 95% 33-79)                      2     1,825 | 1 of 6 (17%, 95% 3-56)
+Personal finance                         7 of 12 (58%, 95% 32-81)                      4     2,425 | 0 of 23 (0%, 95% 0-14)
+Aviation and air disasters               6 of 10 (60%, 95% 31-83)                      4     8,300 | 1 of 9 (11%, 95% 2-44)
+Court and police cases                   4 of 6 (67%, 95% 30-90)                       2     6,800 | 4 of 17 (24%, 95% 10-47)
+Stoicism and philosophy                  5 of 9 (56%, 95% 27-81)                       0     1,900 | 0 of 4 (0%, 95% 0-49)
+Survival and mountain disasters          5 of 9 (56%, 95% 27-81)                       5    19,000 | 3 of 11 (27%, 95% 10-57)
+Old Hollywood and celebrity              9 of 20 (45%, 95% 26-66)                      2       715 | 2 of 25 (8%, 95% 2-25)
+World War 2 (control)                    4 of 7 (57%, 95% 25-84)                       2     1,700 | 7 of 30 (23%, 95% 12-41)
+Cars and machines                        5 of 10 (50%, 95% 24-76)                      2     1,546 | 0 of 15 (0%, 95% -0-20)
+American nostalgia                       3 of 5 (60%, 95% 23-88)                       1     1,100 | 4 of 33 (12%, 95% 5-27)
+Scams and fraud                          3 of 5 (60%, 95% 23-88)                       1     3,950 | 0 of 24 (0%, 95% 0-14)
+American history and the Old West        2 of 3 (67%, 95% 21-94)                       2    34,000 | 1 of 21 (5%, 95% 1-23)
+Geography and maps                       1 of 1 (100%, 95% 21-100)                     0     1,600 | 1 of 21 (5%, 95% 1-23)
+Industrial and nuclear accidents         1 of 1 (100%, 95% 21-100)                     1   399,000 | 0 of 7 (0%, 95% 0-35)
+Bible and Christianity                   5 of 12 (42%, 95% 19-68)                      2       404 | 0 of 7 (0%, 95% 0-35)
+Unsolved mysteries and cults             4 of 9 (44%, 95% 19-73)                       2       835 | 4 of 14 (29%, 95% 12-55)
+Mafia and organised crime                3 of 6 (50%, 95% 19-81)                       3     7,572 | 2 of 11 (18%, 95% 5-48)
+Engineering and megaprojects             3 of 7 (43%, 95% 16-75)                       1       414 | 0 of 13 (0%, 95% 0-23)
+Food history                             3 of 8 (38%, 95% 14-69)                       1       279 | 0 of 6 (0%, 95% 0-39)
+Retirement and Social Security           3 of 9 (33%, 95% 12-65)                       2        41 | 1 of 10 (10%, 95% 2-40)
+Sleep history                            3 of 9 (33%, 95% 12-65)                       2       110 | 0 of 13 (0%, 95% 0-23)
+Pioneer and farm life                    2 of 7 (29%, 95% 8-64)                        1       144 | 0 of 11 (0%, 95% 0-26)
+Sports stories                           2 of 9 (22%, 95% 6-55)                        0       373 | 1 of 22 (5%, 95% 1-22)
+Ancient Rome and Greece                  1 of 3 (33%, 95% 6-79)                        1       174 | 0 of 17 (0%, 95% 0-18)
+Medical cases and history                1 of 5 (20%, 95% 4-62)                        0        11 | 0 of 4 (0%, 95% 0-49)
+Modern military                          1 of 5 (20%, 95% 4-62)                        1        58 | 1 of 22 (5%, 95% 1-22)
+Psychology explainers                    1 of 16 (6%, 95% 1-28)                        0        83 | 0 of 23 (0%, 95% 0-14)
+Cold War and espionage testimony         0 of 1 (0%, 95% 0-79)                         0         4 | 1 of 23 (4%, 95% 1-21)
+Ships and sea disasters                  0 of 0                                        0         0 | 3 of 25 (12%, 95% 4-30)
+all together                             176 of 324 (54%, 95% 49-60)                 100     1,975 | 51 of 616 (8%, 95% 6-11)
+
+# Printed by analyze_stage.py 2
+read before and left out: 458
+channels 2061 | in a niche, English, not fiction 1067 | older 260 | new 285
+
+niche                                    older channels typically at 1,000+   at 10,000+   typical | new channels past both lines
+AI news and model tests                  48 of 56 (86%, 95% 74-93)                    26     9,225 | 6 of 30 (20%, 95% 10-37)
+True crime                               40 of 54 (74%, 95% 61-84)                    24     8,550 | 4 of 28 (14%, 95% 6-31)
+Archaeology and lost civilisations       19 of 25 (76%, 95% 57-89)                    10     5,200 | 3 of 23 (13%, 95% 5-32)
+Animals and nature                       32 of 55 (58%, 95% 45-70)                    17     1,950 | 7 of 97 (7%, 95% 4-14)
+Medieval and royal history               14 of 22 (64%, 95% 43-80)                     7     3,984 | 4 of 32 (12%, 95% 5-28)
+World War 2 (control)                    14 of 22 (64%, 95% 43-80)                     6     2,536 | 5 of 36 (14%, 95% 6-29)
+Space and science                        11 of 28 (39%, 95% 24-58)                     9       676 | 1 of 39 (3%, 95% 0-13)
+all together                             177 of 260 (68%, 95% 62-73)                  98     5,200 | 30 of 285 (11%, 95% 7-15)
+
+TEST 1b. ONLY CHANNELS A FACELESS CREATOR COULD MATCH (sorted without seeing views)
+   AI news and model tests                24 of 31 (77%, 95% 60-89)        | 10,000+ 10 | typical   6,200 | not matchable 25, unsorted 0
+   True crime                             21 of 29 (72%, 95% 54-85)        | 10,000+ 12 | typical   7,600 | not matchable 25, unsorted 0
+   Archaeology and lost civilisations     16 of 19 (84%, 95% 62-94)        | 10,000+  8 | typical   5,300 | not matchable 6, unsorted 0
+   Animals and nature                     21 of 37 (57%, 95% 41-71)        | 10,000+ 14 | typical   3,000 | not matchable 18, unsorted 0
+   Medieval and royal history             10 of 18 (56%, 95% 34-75)        | 10,000+  4 | typical   2,484 | not matchable 4, unsorted 0
+   World War 2 (control)                  12 of 19 (63%, 95% 41-81)        | 10,000+  4 | typical   2,373 | not matchable 3, unsorted 0
+   Space and science                      10 of 25 (40%, 95% 23-59)        | 10,000+  9 | typical     625 | not matchable 3, unsorted 0
+
+TEST 2. FOLLOW-UP (channels under three years old behind a video posted 4 to 12 months ago; "stopped" means no long upload in the last 30 days)
+   AI news and model tests                still uploading and at 1,000+: 7 of 11 (64%, 95% 35-85)         | stopped 0 | under 1,000 4
+   Animals and nature                     still uploading and at 1,000+: 19 of 46 (41%, 95% 28-56)        | stopped 15 | under 1,000 12
+   Archaeology and lost civilisations     still uploading and at 1,000+: 10 of 20 (50%, 95% 30-70)        | stopped 7 | under 1,000 3
+   Medieval and royal history             still uploading and at 1,000+: 10 of 25 (40%, 95% 23-59)        | stopped 14 | under 1,000 1
+   Space and science                      still uploading and at 1,000+: 7 of 12 (58%, 95% 32-81)         | stopped 1 | under 1,000 4
+   True crime                             still uploading and at 1,000+: 23 of 33 (70%, 95% 53-83)        | stopped 6 | under 1,000 4
+   World War 2 (control)                  still uploading and at 1,000+: 13 of 45 (29%, 95% 18-43)        | stopped 24 | under 1,000 8
+
+TEST 3. PAYMENT (Join button on older channels with 1,000+ subscribers)
+   AI news and model tests                19 of 50 (38%, 95% 26-52)        | matchable channels only 11 of 27 (41%, 95% 25-59)
+   True crime                             9 of 48 (19%, 95% 10-32)         | matchable channels only 2 of 24 (8%, 95% 2-26)
+   Archaeology and lost civilisations     5 of 22 (23%, 95% 10-43)         | matchable channels only 3 of 17 (18%, 95% 6-41)
+   Animals and nature                     14 of 43 (33%, 95% 20-47)        | matchable channels only 10 of 28 (36%, 95% 21-54)
+   Medieval and royal history             7 of 16 (44%, 95% 23-67)         | matchable channels only 6 of 12 (50%, 95% 25-75)
+   World War 2 (control)                  3 of 19 (16%, 95% 6-38)          | matchable channels only 2 of 16 (12%, 95% 3-36)
+   Space and science                      3 of 18 (17%, 95% 6-39)          | matchable channels only 3 of 16 (19%, 95% 7-43)
+
+TEST 5. START (new channels past 1,000 subscribers and 4,000 estimated hours, both stages)
+   AI news and model tests                6 of 38 (16%, 95% 7-30)          | with a 10,000-view video 14
+   True crime                             5 of 59 (8%, 95% 4-18)           | with a 10,000-view video 20
+   Archaeology and lost civilisations     4 of 34 (12%, 95% 5-27)          | with a 10,000-view video 9
+   Animals and nature                     10 of 111 (9%, 95% 5-16)         | with a 10,000-view video 23
+   Medieval and royal history             6 of 37 (16%, 95% 8-31)          | with a 10,000-view video 11
+   World War 2 (control)                  12 of 66 (18%, 95% 11-29)        | with a 10,000-view video 28
+   Space and science                      4 of 64 (6%, 95% 2-15)           | with a 10,000-view video 7
+
+# Printed by followup_list.py
+Follow-up split by size today. "Took off" means 5,000 or more subscribers. Drawn after the results were in, so descriptive only.
+niche | all | took off: still at 1,000+ | took off, stopped | smaller: still at 1,000+ | smaller, stopped
+AI news and model tests              |  7 of 11 |  7 of  8 |  0 | 0 of  3 | 0
+Animals and nature                   | 19 of 46 | 19 of 25 |  2 | 0 of 21 | 13
+Archaeology and lost civilisations   | 10 of 20 | 10 of 13 |  2 | 0 of  7 | 5
+Medieval and royal history           | 10 of 25 |  9 of 15 |  6 | 1 of 10 | 8
+Space and science                    |  7 of 12 |  7 of 12 |  1 | 0 of  0 | 0
+True crime                           | 23 of 33 | 20 of 27 |  5 | 3 of  6 | 1
+World War 2 (control)                | 13 of 45 | 12 of 29 | 13 | 1 of 16 | 11
+
+# Printed by practical.py
+niche | matchable older | uploads in 30 days (all / lasting) | minutes (lasting) | under 10,000 subs at 1,000+ | under 50,000 subs at 1,000+ | start: under a year old at 1,000+
+AI news and model tests              | 31 | 20 / 21 | 10 | 5 of 12 (42%) | 14 of 21 (67%) | 9 of 14 (64%)
+Space and science                    | 25 | 16 / 17 | 134 | 1 of 13 (8%) | 3 of 18 (17%) | 5 of 18 (28%)
+Animals and nature                   | 37 | 11 / 16 | 22 | 4 of 19 (21%) | 11 of 27 (41%) | 11 of 25 (44%)
+Medieval and royal history           | 18 | 15 / 19 | 32 | 2 of 9 (22%) | 6 of 14 (43%) | 6 of 11 (55%)
+Archaeology and lost civilisations   | 19 | 16 / 18 | 27 | 5 of 8 (62%) | 11 of 14 (79%) | 10 of 13 (77%)
+True crime                           | 29 | 16 / 16 | 45 | 4 of 12 (33%) | 11 of 19 (58%) | 13 of 19 (68%)
+World War 2 (control)                | 19 | 13 / 11 | 44 | 5 of 9 (56%) | 9 of 16 (56%) | 7 of 13 (54%)
+
+# Printed by lanes.py
+extinct and prehistoric  older, not marked unmatchable, at 1,000+: 8 of 10 (80%, 95% 49-94)       | under a year 4 of 6 | Join 4 of 9 | new past both 2 of 43
+      an hour or longer  1 of 1
+      under an hour      7 of 9
+ocean                    older, not marked unmatchable, at 1,000+: 6 of 11 (55%, 95% 28-79)       | under a year 4 of 9 | Join 2 of 10 | new past both 2 of 31
+      an hour or longer  3 of 6
+      under an hour      3 of 5
+land wildlife            older, not marked unmatchable, at 1,000+: 5 of 6 (83%, 95% 44-97)        | under a year 3 of 4 | Join 1 of 5 | new past both 3 of 16
+      an hour or longer  3 of 3
+      under an hour      2 of 3
+mixed                    older, not marked unmatchable, at 1,000+: 9 of 20 (45%, 95% 26-66)       | under a year 4 of 13 | Join 5 of 11 | new past both 3 of 21
+      an hour or longer  2 of 3
+      under an hour      7 of 17
+
+new channels past both lines:
+   APEX WILD - Animal Documentary | land wildlife | 3,110 subs | 66 min | 5 videos | about 14 days | FORBIDDEN SUMATRA: The Tattooed Tribes Living Among Tigers in Asia's Wildest Jun
+   Dr. Extinction | extinct and prehistoric | 1,950 subs | 11 min | 22 videos | about 30 days | I Sent a Hippo 370 Million Years Into the Past
+   Unreal Beasts | extinct and prehistoric | 2,160 subs | 9 min | 12 videos | about 21 days | If These 10 Extinct Animals Came Back, Humanity Would Be F*cked (#1 Had 7-Inch T
+   Nature Alive | land wildlife | 1,600 subs | 62 min | 15 videos | about 30 days | World's Deadliest of Lion | Only the Strongest Survive | FULL EPISODE | Wildlife
+   Animal Frontier | ocean | 1,920 subs | 100 min | 18 videos | about 30 days | WILD PACIFIC | Orcas, Great Whites & Giant Whales — The Ocean's Deadliest Predat
+   Depth Theory | ocean | 48,400 subs | 17 min | 20 videos | about 30 days | Why The Polar Bear You Knew Is Already Gone
+   Get.nature | mixed | 39,100 subs | 51 min | 29 videos | about 30 days | They Went Swimming With Great White Sharks. Then Something Surprising Happened.
+   Mr Motive | land wildlife | 14,200 subs | 29 min | 6 videos | about 21 days | Predator Cop Realizes He Was Texting An Undercover Cop
+   I'm Foxxy | mixed | 3,630 subs | 10 min | 7 videos | about 21 days | 10 Bizarre Creatures Hiding Deep in the Amazon Rainforest (#1 Is Terrifying)
+   Wild Meridian | mixed | 3,850 subs | 140 min | 10 videos | about 30 days | AUSTRALIA — The Wild North That Lives by the Rain | 4K Nature Documentary
+new channels, mostly extinct animals: 47 | best video at 1,000+ 10 | at 10,000+ 7 | past both lines 2
+new channels, the rest: 64 | best video at 1,000+ 25 | at 10,000+ 16 | past both lines 8
+
+# Printed by breakouts.py
+channels 263 | long videos 3933 | breakouts 236 on 75 channels
+
+10,000,000 |     19x |  48,400 subs |   10 min |  1 month ago | Depth Theory | Why You'd Never Want To Meet A Sperm Whale
+ 3,500,000 |     97x |  32,100 subs |    8 min | 4 months ago | Dr. Dead Dino | Extinct Animals That Are RETURNING!
+ 3,300,000 |     49x |  24,200 subs |    9 min | 9 months ago | Myths-creature | 7 EXTINCT Animals That Might Still Be ALIVE
+ 1,700,000 |     52x |  12,500 subs |   29 min |  1 month ago | Natural Wildlife | APEX GUARDIAN of the Amazon River | Amazon Wildlife Documentary
+ 1,700,000 |     25x |  24,200 subs |   10 min | 9 months ago | Myths-creature | 7 Extinct Animals That Might Still Be Alive in the Amazon
+ 1,600,000 |     50x |  13,700 subs |   30 min |  2 weeks ago | Fauna Tether | WILD GORONGOSA | What Can Beat an Animal That Fears Nothing | Wildlife Documentary
+ 1,600,000 |    302x |   7,360 subs |   16 min |  13 days ago | Wolf — WILD | The Deadliest Piranha Attacks Ever Caught On Camera | Wild Animals
+ 1,400,000 |     39x |  32,100 subs |   11 min |  4 weeks ago | Dr. Dead Dino | These EXTINCT Animals Could Return SOONER Than You Think...
+ 1,400,000 |     21x |  24,200 subs |    7 min |   1 year ago | Myths-creature | 5 Mythical Creatures that really EXISTED in the World.
+ 1,300,000 |  2,554x |   4,510 subs |   14 min |   1 year ago | 4K ANIMAL FILM | Giants of the Blue World 8K | Marine Wildlife Documentary 60FPS Ultra HD
+ 1,000,000 |     28x |  32,100 subs |   11 min |  2 weeks ago | Dr. Dead Dino | The First 100 Years After the Woolly Mammoth Returns
+ 1,000,000 |     30x |  12,500 subs |   30 min |  2 weeks ago | Natural Wildlife | The HARSH REALITY of Survival | Wildlife Documentary
+ 1,000,000 |     30x |  12,500 subs |   35 min |  1 month ago | Natural Wildlife | Wild Pantanal: APEX PREDATORS of the Wetlands | Amazon Wildlife Documentary
+   999,000 |     28x |  32,100 subs |    9 min | 2 months ago | Dr. Dead Dino | Scientists Are Bringing the Dodo Back to Life!
+   962,000 |     30x |  13,700 subs |   30 min |  1 month ago | Fauna Tether | WILD TAÏ | Why the Forest's Smartest Ape Is Helpless Against a Python Alone | Wildlife Documentary
+   955,000 |     18x |  28,300 subs |   41 min | 3 months ago | Before It Happened | 20 of the Strangest and Rarest Creatures in the World That You Can Only See If You’re Very Lucky!
+   950,000 |     79x |  39,100 subs |   56 min |  1 month ago | Get.nature | Lost Kings of Bioko: Africa's Rare and Powerful Monkeys | Full Documentary
+   928,000 |     36x |   8,510 subs |   15 min | 2 months ago | Jurassiko | How Long Would Prehistoric Predators Survive in Today's World
+   833,000 |     10x |   9,900 subs |   18 min | 2 months ago | Red Creatures | T. rex’s Real Color Is Much Different Than You Think
+   784,000 |     65x |   5,240 subs |   29 min | 2 months ago | Rare Kind | 15 Rarest and Most Beautiful Cat Breeds in the World You Won't Believe Are Real
+   780,000 |     88x |  17,700 subs |   16 min | 8 months ago | Wildlife Professor | Every Invasive Animal Destroying the Planet
+   720,000 |     13x |  28,300 subs |   28 min | 3 months ago | Before It Happened | 20 Rarest and Most Beautiful Flowers in the World You Won’t Believe Exist
+   706,000 |     86x |   2,160 subs |    8 min |  3 weeks ago | Unreal Beasts | 10 Prehistoric Animals With UNREAL Superpowers (#1 Is STILL ALIVE Today)
+   694,000 |     66x |   3,350 subs |  221 min | 2 months ago | Earth Origins | PLANET OCEAN | A Journey Through Earth’s Living Blue World
+   686,000 |     18x |   3,630 subs |    9 min |   5 days ago | I'm Foxxy | 10 'Vegetarian' Animals That Secretly Eat Meat (#1 Eats Its Own Predator)
+   669,000 |      8x |   9,900 subs |   21 min |  1 month ago | Red Creatures | The Real Spinosaurus Was More Disturbing Than the Movies
+   655,000 |    114x |   9,190 subs |   24 min | 3 months ago | PlanetGeo | 300 Million Years Ago: When INSECTS Were Bigger Than Us
+   651,000 |    203x |   3,800 subs |   12 min | 2 months ago | World Long Gone | The Terrifying Monsters Neanderthals Lived With
+   639,000 |     38x |  19,300 subs |   10 min | 2 months ago | Tillow | Every EXTINCT Snake That Once Ruled Earth Explained
+   637,000 |    277x |  29,200 subs |   85 min | 3 months ago | Paleora | A Billion Years of Earth's History Are Missing | Full Documentary
+   594,000 |     11x |  28,300 subs |   32 min | 3 months ago | Before It Happened | 15 Strangest Birds on the Planet – Nature Is Truly Incredible
+   582,000 |     58x |   6,850 subs |   63 min |  2 weeks ago | Wild Extreme TV | ORCA vs POLAR BEAR | How the Bear Survived the Chase? | PART 2 | FULL EPISODE | Wildlife Documentary
+   578,000 |      9x |  24,200 subs |   37 min | 3 months ago | Myths-creature | 26 Mythical Creatures That Really Existed! FULL SERIES  
+   556,000 |      7x |   9,900 subs |   21 min | 10 months ago | Red Creatures | Scientists Found the Impossible in T. Rex Fossils — Bigger Than We Thought
+   552,000 |     15x |  32,100 subs |    8 min |  1 month ago | Dr. Dead Dino | Woolly Mammoth Resurrection UPDATE... This Just Got REAL
+   528,000 |     10x |  28,300 subs |   44 min | 2 months ago | Before It Happened | 20 Most Amazing Nests in the World You Won't Believe Exist
+   500,000 |     13x |   3,630 subs |   10 min |  3 weeks ago | I'm Foxxy | 10 Animals With the WORST Parents (#1 Is Insane)
+   495,000 |     15x |  13,700 subs |   30 min |  10 days ago | Fauna Tether | WILD AMBOSELI | Why This Lioness Picked the Wrong Family to Corner at a Den | Wildlife Documentary
+   486,000 |     15x |  12,500 subs |   31 min |  1 month ago | Natural Wildlife | Wild Africa: Why Can NO Predator Truly Defeat a Honey Badger? | Wildlife Documentary
+   474,000 |     58x |  13,500 subs |   31 min |  1 month ago | Discovery Shade | 10 Terrifying Ice Age Creatures Found Frozen In Siberia's Permafrost
+   452,000 |     27x |  19,300 subs |    8 min | 2 months ago | Tillow | Every Dangerous Cattle in the World Explained
+   444,000 |    129x |  20,700 subs |   29 min | 2 months ago | Science Revealed | Why Melting Ice In Antarctica Is Revealing A Nightmare Deep Sea World
+   432,000 |     43x |   6,850 subs |   65 min |  3 weeks ago | Wild Extreme TV | ORCA vs POLAR BEAR | When Two Apex Predators Face Off | MEGA EPISODE | Wildlife Documentary
+   421,000 |     73x |   9,190 subs |   42 min | 2 months ago | PlanetGeo | The Complete History of Earth’s First Plants | Full Documentary
+   419,000 |     14x |   1,920 subs |   47 min |  1 month ago | Animal Frontier | The Only Animals Orcas Dare Not Challenge — Even the Ocean's Deadliest Hunters Run Away
+   419,000 |      6x |  24,200 subs |   22 min | 11 months ago | Myths-creature | 12 Terrifying Sea Creatures That Actually Existed!
+   412,000 |     14x |   1,920 subs |  106 min |  4 weeks ago | Animal Frontier | The Only Animals That Can Outsmart Orcas – Even the Ocean's Deadliest Hunters Retreat
+   408,000 |     10x |   3,630 subs |   10 min |   7 days ago | I'm Foxxy | 10 Animals With the BEST Parents (#1 Is Insane)
+   407,000 |     37x |   3,670 subs |   16 min | 2 months ago | CarnoAsada | Megalodon Was Never The Biggest Shark... This Was
+   406,000 |     11x |  32,100 subs |    8 min | 4 months ago | Dr. Dead Dino | Scientists Actually Brought These Extinct Animals Back
+   401,000 |     61x |     534 subs |   11 min | 2 months ago | The Lost Era | 10 Biggest Dinosaurs Ever Discovered - T-Rex Is Not Number 1
+   400,000 |     45x |  17,700 subs |   15 min | 7 months ago | Wildlife Professor | The Most Deformed Dog Breeds Explained
+   398,000 |     11x |  32,100 subs |    8 min |  1 month ago | Dr. Dead Dino | Saber-Toothed Tiger RETURN! Explained
+   344,000 |     11x |   1,920 subs |   52 min |  1 month ago | Animal Frontier | Great White Sharks vs. Orcas — Why the Ocean's Deadliest Predator Always Wins
+   342,000 |     34x |   6,850 subs |   62 min |  3 weeks ago | Wild Extreme TV | WORLD’S MOST TOXIC ANIMALS | Nature’s Deadliest Poisons | FULL EPISODE | Wildlife Documentary
+   341,000 |    107x |   3,800 subs |   13 min | 2 months ago | World Long Gone | The Most Terrifying Land Predators Since the Dinosaurs
+   339,000 |     14x |   1,600 subs |   64 min |   4 days ago | Nature Alive | African Savannah | Greatest Fights In The Animal Kingdom | MEGA EPISODE | Nature Animal Documentary
+   329,000 |     58x |   3,240 subs |   57 min | 2 months ago | Inside Prehistory | What If the Dinosaur Asteroid Had Missed Earth?
+   326,000 |     10x |  13,700 subs |   30 min |  2 weeks ago | Fauna Tether | WILD FONGOLI | Why a Chimpanzee Cannot Take a Cave From an Old Baboon | Wildlife Documentary
+   323,000 |     13x |   1,600 subs |   63 min |  13 days ago | Nature Alive | Deadliest Lion: No Mercy in the Wild | FULL EPISODE | Wildlife Documentary
+
+share of long videos with 20,000+ views, by title pattern (each channel counted once per pattern: its best such video)
+   extinct or prehistoric animal        channels 178 | best such video at 20,000+:  26 (15%)
+   starts "Every" or has "explained"    channels  33 | best such video at 20,000+:   6 (18%)
+   starts "Why" or "How"                channels 129 | best such video at 20,000+:  15 (12%)
+   starts with a number                 channels  82 | best such video at 20,000+:  20 (24%)
+   "Nothing about … is normal"          channels   7 | best such video at 20,000+:   1 (14%)
+   you                                  channels 127 | best such video at 20,000+:  14 (11%)
+   sleep                                channels  22 | best such video at 20,000+:   1 (5%)

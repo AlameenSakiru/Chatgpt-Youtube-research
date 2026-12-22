@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Test 3: does the channel show a Join button? It appears only on channels YouTube has accepted for payment, and an accepted
-channel can leave it off. Reads stage 2's older channels with 1,000 or more subscribers in the niches named on the command line.
+channel can leave it off. Reads the older channels of both stages with 1,000 or more subscribers in the niches named on the command line.
 
     COHORT_DIR=/some/cache python3 check_join.py "Niche one" "Niche two"
 
