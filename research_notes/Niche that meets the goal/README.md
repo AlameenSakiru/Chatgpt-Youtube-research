@@ -53,3 +53,7 @@ YouTube's public feed service was returning errors during this collection, so th
 ## Head to head with animals and nature, written before its pages were read
 
 After the top-up, places and hidden towns came out first with four of five goals, missing goal 1. To compare it fairly with the last round's pick, animals and nature gets the same number and kind of searches (36 newest first, 20 by relevance, 20 minutes or more) and the same marks.
+
+## Fairness check, added after the strict results were read
+
+The rule leaves out every channel read in an earlier round. True crime and animals had been searched heavily before, so this removed many of their steadiest channels: 27 of the 46 older police and court channels, against 21 of 55 for places. With them put back, police and court cases does much better. `scripts/include_seen.py` repeats the goals for the four niches still being compared with nobody left out. The 45 added channels were sorted blind and saved first. Both versions are reported. This one was not planned, but it is the fairer estimate of what this week's newest-first searches contain.
