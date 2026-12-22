@@ -33,6 +33,10 @@ These are the same marks as the last two rounds. Each test needs at least 12 cha
 - S and F are reported against their marks as warnings. They do not decide, because the last round already had places missing the fast start.
 - **The niche as a whole:** "gets paid" is recalculated on faceless channels only, adding this round's channels to the last round's 29. Mark 25%.
 
+### Clarification, added before any result was computed
+
+Follow-up channels are found by relevance searches, which favour channels that did well. So S, K, P and F are judged on the 50-state channels alone, which came from newest-first searches. L is judged on the follow-up channels, as it has to be. The figures with follow-up channels added are shown beside K and P.
+
 ### Seen before this rule was written
 
 S and K use pages collected about an hour earlier. I had seen these figures: 42 of 308 new one-state channels at 80% of the numbers (all channels, unsorted); 50 of 88 one-state channels listed as over four months old typically at 1,000 or more views (unsorted, older definition by listed videos only); the ten-state table in the state report. L, P and F are new.
