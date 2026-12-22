@@ -43,3 +43,9 @@ This is a pattern, not proof that length causes it.
 - If none does, I say so and report the closest.
 - "Matchable" is sorted by hand from names, titles, lengths and descriptions, without views or subscribers, and committed before the numbers are joined.
 - Animals and nature, the last round's pick, is compared using its fresh channels from that round at 20 minutes or more. Those numbers were already known, so it is a benchmark, not a candidate.
+
+## Stopping early, and the top-up
+
+The first pass left most goals short of 12 channels. Goal 1 is required, so I read that one alone, for all eight. Everyday life in the past (0 of 50), survival and disasters (0 of 33), archaeology (0 of 22), medieval and royal history (2 of 32) and trains (1 of 19) stop there. The other three get 36 extra searches each (`TOPUP3` in `scripts/stage3.py`), written before goals 2 to 5 were read for anyone. After that I stop, whatever the numbers say.
+
+YouTube's public feed service was returning errors during this collection, so the exact account dates and upload dates used in the last round are missing for most channels. Ages and views come from the channel page instead.
