@@ -1,0 +1,280 @@
+# Printed by analyze_fresh.py
+fresh channels 3112, after leaving out any of the 8353 read before; typical video 20 minutes or more
+
+## Everyday life in the past: 0 of 5
+   fail  1 starts fast      0 of 50 (0%, 95% 0-7)              mark 20%
+   fail  2 keeps its views  2 of 12 (17%, 95% 5-45)            mark 50%
+   short 3 lasts            3 of 6 (50%, 95% 19-81)            mark 40%
+   short 4 gets paid        4 of 7 (57%, 95% 25-84)            mark 25%
+   fail  5 you can make it  2 of 5 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 0 of 16 (0%, 95% 0-19) | full 1,000 and 4,000: 0 of 50 (0%, 95% 0-7) | any video over 1,000 views: 8 | typical view count, matchable older: 107 | follow-up stopped: 3
+
+## Places and hidden towns: 4 of 5
+   fail  1 starts fast      17 of 149 (11%, 95% 7-18)          mark 20%
+   PASS  2 keeps its views  20 of 34 (59%, 95% 42-74)          mark 50%
+   PASS  3 lasts            19 of 45 (42%, 95% 29-57)          mark 40%
+   PASS  4 gets paid        12 of 41 (29%, 95% 18-44)          mark 25%
+   PASS  5 you can make it  20 of 35 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 10 of 52 (19%, 95% 11-32) | full 1,000 and 4,000: 16 of 149 (11%, 95% 7-17) | any video over 1,000 views: 84 | typical view count, matchable older: 2,500 | follow-up stopped: 17
+
+## Medieval and royal history: 0 of 5
+   fail  1 starts fast      2 of 32 (6%, 95% 2-20)             mark 20%
+   short 2 keeps its views  1 of 5 (20%, 95% 4-62)             mark 50%
+   short 3 lasts            2 of 5 (40%, 95% 12-77)            mark 40%
+   short 4 gets paid        1 of 4 (25%, 95% 5-70)             mark 25%
+   fail  5 you can make it  1 of 1 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 1 of 16 (6%, 95% 1-28) | full 1,000 and 4,000: 2 of 32 (6%, 95% 2-20) | any video over 1,000 views: 13 | typical view count, matchable older: 401 | follow-up stopped: 2
+
+## Archaeology and lost civilisations: 0 of 5
+   fail  1 starts fast      0 of 22 (0%, 95% 0-15)             mark 20%
+   short 2 keeps its views  0 of 4 (0%, 95% 0-49)              mark 50%
+   short 3 lasts            0 of 0                             mark 40%
+   short 4 gets paid        1 of 5 (20%, 95% 4-62)             mark 25%
+   fail  5 you can make it  0 of 5 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 0 of 12 (0%, 95% 0-24) | full 1,000 and 4,000: 0 of 22 (0%, 95% 0-15) | any video over 1,000 views: 7 | typical view count, matchable older: 67 | follow-up stopped: 0
+
+## Survival and disasters: 0 of 5
+   fail  1 starts fast      0 of 33 (0%, 95% 0-10)             mark 20%
+   short 2 keeps its views  0 of 7 (0%, 95% 0-35)              mark 50%
+   short 3 lasts            2 of 3 (67%, 95% 21-94)            mark 40%
+   short 4 gets paid        1 of 4 (25%, 95% 5-70)             mark 25%
+   fail  5 you can make it  0 of 3 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 0 of 7 (0%, 95% 0-35) | full 1,000 and 4,000: 0 of 33 (0%, 95% 0-10) | any video over 1,000 views: 9 | typical view count, matchable older: 18 | follow-up stopped: 1
+
+## Court and police cases: 2 of 5
+   PASS  1 starts fast      19 of 85 (22%, 95% 15-32)          mark 20%
+   fail  2 keeps its views  8 of 19 (42%, 95% 23-64)           mark 50%
+   PASS  3 lasts            10 of 17 (59%, 95% 36-78)          mark 40%
+   fail  4 gets paid        4 of 22 (18%, 95% 7-39)            mark 25%
+   fail  5 you can make it  8 of 17 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 9 of 24 (38%, 95% 21-57) | full 1,000 and 4,000: 19 of 85 (22%, 95% 15-32) | any video over 1,000 views: 57 | typical view count, matchable older: 517 | follow-up stopped: 3
+
+## Unsolved mysteries and cults: 1 of 5
+   fail  1 starts fast      3 of 36 (8%, 95% 3-22)             mark 20%
+   short 2 keeps its views  6 of 11 (55%, 95% 28-79)           mark 50%
+   short 3 lasts            6 of 10 (60%, 95% 31-83)           mark 40%
+   PASS  4 gets paid        5 of 17 (29%, 95% 13-53)           mark 25%
+   fail  5 you can make it  6 of 14 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 0 of 5 (0%, 95% 0-43) | full 1,000 and 4,000: 2 of 36 (6%, 95% 2-18) | any video over 1,000 views: 15 | typical view count, matchable older: 14,000 | follow-up stopped: 3
+
+## Trains and railways: 0 of 5
+   fail  1 starts fast      1 of 19 (5%, 95% 1-25)             mark 20%
+   short 2 keeps its views  1 of 3 (33%, 95% 6-79)             mark 50%
+   short 3 lasts            1 of 1 (100%, 95% 21-100)          mark 40%
+   short 4 gets paid        0 of 1 (0%, 95% 0-79)              mark 25%
+   fail  5 you can make it  1 of 1 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 1 of 5 (20%, 95% 4-62) | full 1,000 and 4,000: 1 of 19 (5%, 95% 1-25) | any video over 1,000 views: 9 | typical view count, matchable older: 547 | follow-up stopped: 0
+
+## Animals and nature: 2 of 5
+   fail  1 starts fast      11 of 124 (9%, 95% 5-15)           mark 20%
+   fail  2 keeps its views  14 of 42 (33%, 95% 21-48)          mark 50%
+   PASS  3 lasts            8 of 15 (53%, 95% 30-75)           mark 40%
+   fail  4 gets paid        2 of 35 (6%, 95% 2-19)             mark 25%
+   PASS  5 you can make it  14 of 19 lasting channels are matchable
+         new channels 32 to 59 days old at 80% of the numbers: 8 of 46 (17%, 95% 9-31) | full 1,000 and 4,000: 9 of 124 (7%, 95% 4-13) | any video over 1,000 views: 55 | typical view count, matchable older: 492 | follow-up stopped: 5
+
+ranking:
+   no    4 0.49 Places and hidden towns
+   no    2 0.38 Court and police cases
+   no    2 0.26 Animals and nature
+   no    1 0.31 Unsolved mysteries and cults
+   no    0 0.07 Trains and railways
+   no    0 0.05 Medieval and royal history
+   no    0 0.05 Everyday life in the past
+   no    0 0.00 Archaeology and lost civilisations
+   no    0 0.00 Survival and disasters
+
+# Printed by include_seen.py all
+channels 3900; earlier channels put back in
+
+## Places and hidden towns: 4 of 5
+   fail 1 starts fast      20 of 155 (13%, 95% 9-19)          mark 20%
+   PASS 2 keeps its views  23 of 37 (62%, 95% 46-76)          mark 50%
+   PASS 3 lasts            22 of 48 (46%, 95% 33-60)          mark 40%
+   PASS 4 gets paid        14 of 46 (30%, 95% 19-45)          mark 25%
+   PASS 5 you can make it  23 of 40 (58%, 95% 42-71)          mark 50%
+        Join button on matchable channels only: 7 of 29 (24%, 95% 12-42) | second month: 10 of 52 (19%, 95% 11-32) | full 1,000 and 4,000: 18 of 155 (12%, 95% 7-18) | any video over 1,000 views 88 | follow-up stopped 17 | typical 2,500 | unsorted 0
+
+## Court and police cases: 4 of 5
+   PASS 1 starts fast      26 of 108 (24%, 95% 17-33)         mark 20%
+   PASS 2 keeps its views  14 of 26 (54%, 95% 35-71)          mark 50%
+   PASS 3 lasts            22 of 32 (69%, 95% 51-82)          mark 40%
+   PASS 4 gets paid        12 of 37 (32%, 95% 20-49)          mark 25%
+   fail 5 you can make it  14 of 30 (47%, 95% 30-64)          mark 50%
+        Join button on matchable channels only: 8 of 18 (44%, 95% 25-66) | second month: 12 of 34 (35%, 95% 21-52) | full 1,000 and 4,000: 26 of 108 (24%, 95% 17-33) | any video over 1,000 views 76 | follow-up stopped 5 | typical 1,200 | unsorted 0
+
+## Unsolved mysteries and cults: 4 of 5
+   fail 1 starts fast      7 of 47 (15%, 95% 7-28)            mark 20%
+   PASS 2 keeps its views  12 of 17 (71%, 95% 47-87)          mark 50%
+   PASS 3 lasts            9 of 13 (69%, 95% 42-87)           mark 40%
+   PASS 4 gets paid        10 of 27 (37%, 95% 22-56)          mark 25%
+   PASS 5 you can make it  12 of 24 (50%, 95% 31-69)          mark 50%
+        Join button on matchable channels only: 2 of 13 (15%, 95% 4-42) | second month: 1 of 7 (14%, 95% 3-51) | full 1,000 and 4,000: 6 of 47 (13%, 95% 6-25) | any video over 1,000 views 23 | follow-up stopped 3 | typical 30,000 | unsorted 0
+
+## Animals and nature: 2 of 5
+   fail 1 starts fast      16 of 147 (11%, 95% 7-17)          mark 20%
+   fail 2 keeps its views  22 of 52 (42%, 95% 30-56)          mark 50%
+   PASS 3 lasts            21 of 31 (68%, 95% 50-81)          mark 40%
+   fail 4 gets paid        6 of 55 (11%, 95% 5-22)            mark 25%
+   PASS 5 you can make it  22 of 35 (63%, 95% 46-77)          mark 50%
+        Join button on matchable channels only: 4 of 37 (11%, 95% 4-25) | second month: 12 of 56 (21%, 95% 13-34) | full 1,000 and 4,000: 14 of 147 (10%, 95% 6-15) | any video over 1,000 views 67 | follow-up stopped 6 | typical 688 | unsorted 0
+
+the rest, all channels: starts fast | keeps its views | lasts
+   Everyday life in the past            0 of 63 (0%, 95% -0-6)         | 11 of 26 (42%, 95% 26-61)      | 10 of 14 (71%, 95% 45-88)
+   Medieval and royal history           5 of 39 (13%, 95% 6-27)        | 5 of 12 (42%, 95% 19-68)       | 12 of 18 (67%, 95% 44-84)
+   Archaeology and lost civilisations   3 of 31 (10%, 95% 3-25)        | 8 of 14 (57%, 95% 33-79)       | 4 of 5 (80%, 95% 38-96)
+   Survival and disasters               1 of 41 (2%, 95% 0-13)         | 4 of 11 (36%, 95% 15-65)       | 7 of 9 (78%, 95% 45-94)
+   Trains and railways                  3 of 24 (12%, 95% 4-31)        | 3 of 5 (60%, 95% 23-88)        | 2 of 3 (67%, 95% 21-94)
+
+# Printed by place_lanes.py
+
+first searches (where the idea came from): new channels at 80% of the numbers
+   one US state       5 of 23 (22%, 95% 10-42)         | 32-59 days old 5 of 11 | any video over 1,000 views 13
+   one other region   2 of 6 (33%, 95% 10-70)          | 32-59 days old 1 of 1 | any video over 1,000 views 5
+   world tour         2 of 20 (10%, 95% 3-30)          | 32-59 days old 1 of 8 | any video over 1,000 views 13
+   mixed lists        2 of 26 (8%, 95% 2-24)           | 32-59 days old 0 of 7 | any video over 1,000 views 10
+
+top-up searches (the check): new channels at 80% of the numbers
+   one US state       2 of 18 (11%, 95% 3-33)          | 32-59 days old 0 of 6 | any video over 1,000 views 9
+   one other region   2 of 3 (67%, 95% 21-94)          | 32-59 days old 1 of 1 | any video over 1,000 views 3
+   world tour         1 of 31 (3%, 95% 1-16)           | 32-59 days old 1 of 10 | any video over 1,000 views 20
+   mixed lists        1 of 22 (5%, 95% 1-22)           | 32-59 days old 1 of 8 | any video over 1,000 views 11
+
+older channels a faceless creator could match, still at 1,000+ | follow-up still at 1,000+ (stopped) | Join button
+   one US state       3 of 4 | 1 of 3 (0 stopped) | 0 of 1
+   one other region   0 of 1 | 1 of 2 (1 stopped) | 0 of 1
+   world tour         13 of 17 | 10 of 19 (7 stopped) | 4 of 13
+   mixed lists        4 of 12 | 7 of 21 (9 stopped) | 2 of 11
+
+# Printed by region_all.py
+places, everyone included | new at 80% of the numbers | second month | full 1,000 and 4,000 | older matchable at 1,000+ | follow-up matchable at 1,000+ | Join, matchable
+one region   | 12 of 51 (24%, 95% 14-37) | 7 of 19 | 11 | 4 of 6 | 2 of 5 | 0 of 3
+world tour   | 5 of 53 (9%, 95% 4-20) | 2 of 18 | 4 | 15 of 19 | 12 of 21 | 5 of 15
+mixed lists  | 3 of 51 (6%, 95% 2-16) | 1 of 15 | 3 | 4 of 12 | 8 of 22 | 2 of 11
+
+new channels whose first long video is about two weeks old or less
+   Places and hidden towns              at 80%: 1 of 49 (2%, 95% 0-11)
+         Geography Uncensored 2,800 subs, 49,809 h, 13 videos, 12 days
+   Court and police cases               at 80%: 3 of 39 (8%, 95% 3-20)
+         Unpaid Files 1,340 subs, 30,253 h, 12 videos, 11 days
+         Silent Witness Files 1,350 subs, 27,094 h, 12 videos, 12 days
+         FEDERAL CASE FILES 3,760 subs, 36,238 h, 12 videos, 11 days
+   Unsolved mysteries and cults         at 80%: 1 of 18 (6%, 95% 1-26)
+         Morbid Zone 1,600 subs, 15,823 h, 9 videos, 12 days
+   Animals and nature                   at 80%: 0 of 35 (0%, 95% 0-10)
+   all nine niches                      at 80%: 7 of 205 (3%, 95% 2-7)
+
+# Printed by court_lanes.py
+lane | new at 80% of the numbers | older matchable at 1,000+ | follow-up matchable at 1,000+ | Join, matchable
+footage of arrests and patrols   | 8 of 18 (44%, 25-66)     | 3 of 5 (60%, 23-88)      | 3 of 4 (75%, 30-95)      | 2 of 4
+interrogations                   | 4 of 23 (17%, 7-37)      | 2 of 6 (33%, 10-70)      | 11 of 15 (73%, 48-89)    | 1 of 4
+courtroom                        | 1 of 8 (12%, 2-47)       | 1 of 3 (33%, 6-79)       | 1 of 2 (50%, 9-91)       | 1 of 2
+told stories, cold cases         | 4 of 30 (13%, 5-30)      | 2 of 5 (40%, 12-77)      | 5 of 9 (56%, 27-81)      | 2 of 2
+other                            | 9 of 29 (31%, 17-49)     | 6 of 7 (86%, 49-97)      | 2 of 2 (100%, 34-100)    | 2 of 6
+
+# Printed by benchmark.py
+
+Typical video 20+ minutes
+niche | starts fast | keeps its views, matchable | lasts, all channels | Join
+AI news and model tests              | 0 of 0)            | 0 of 0)            | 2 of 2 (100%)      | 1 of 4 (25%)
+Space and science                    | 1 of 27 (4%)       | 4 of 7 (57%)       | 8 of 13 (62%)      | 1 of 6 (17%)
+Animals and nature                   | 3 of 14 (21%)      | 3 of 5 (60%)       | 14 of 21 (67%)     | 3 of 10 (30%)
+Medieval and royal history           | 1 of 10 (10%)      | 1 of 3 (33%)       | 9 of 21 (43%)      | 1 of 3 (33%)
+Archaeology and lost civilisations   | 3 of 8 (38%)       | 0 of 0)            | 10 of 14 (71%)     | 0 of 3 (0%)
+True crime                           | 3 of 20 (15%)      | 2 of 4 (50%)       | 26 of 34 (76%)     | 4 of 16 (25%)
+World War 2 (control)                | 7 of 29 (24%)      | 0 of 2 (0%)        | 13 of 40 (32%)     | 1 of 4 (25%)
+
+Typical video 0+ minutes
+niche | starts fast | keeps its views, matchable | lasts, all channels | Join
+AI news and model tests              | 3 of 22 (14%)      | 17 of 21 (81%)     | 9 of 13 (69%)      | 14 of 41 (34%)
+Space and science                    | 2 of 41 (5%)       | 6 of 19 (32%)      | 9 of 14 (64%)      | 2 of 11 (18%)
+Animals and nature                   | 5 of 52 (10%)      | 5 of 10 (50%)      | 19 of 46 (41%)     | 6 of 14 (43%)
+Medieval and royal history           | 2 of 27 (7%)       | 1 of 6 (17%)       | 11 of 26 (42%)     | 1 of 4 (25%)
+Archaeology and lost civilisations   | 3 of 23 (13%)      | 2 of 4 (50%)       | 12 of 22 (55%)     | 1 of 7 (14%)
+True crime                           | 3 of 27 (11%)      | 2 of 7 (29%)       | 26 of 36 (72%)     | 6 of 20 (30%)
+World War 2 (control)                | 7 of 50 (14%)      | 1 of 5 (20%)       | 17 of 51 (33%)     | 1 of 5 (20%)
+
+# Printed by analyze_discovery.py
+channels 1135 | English 968 | new 116 | new without a likely earlier audience 103 | at 80% of the goal 80 
+
+ 27,300 subs |   892,431 h |  66 min | 14 vids | 59d | REDEECRAFTX | GOOD MORNING! LET'S GO UNBOXING AND ASSEMBLY CHOO CHOO CHARLES SPECIAL / REDEECRAFTX is Back! Good Morning Guys Let's Unboxing And Assembly Cho
+ 86,000 subs |   613,665 h |  16 min | 27 vids | 59d | Zack Mils | My CRUSH Asked Me to Fix Her KITCHEN PIPES... / A SNOWSTORM Left Me Alone With My CRUSH for 72 HOURS
+107,000 subs |   508,019 h |  53 min | 18 vids | 59d | FaKT BHOLENATH | Why did Ram tell Lakshman that Bharat was the greatest? / Shurpanakha asked Lord Ram: Why did King Dasharatha have three wives? 
+ 11,500 subs |   445,839 h |  89 min | 24 vids | 27d | Men of Action | THE SCENT OF THE NIGHT (L'odore della notte, 1998) 🔫🔥 Cult Italian Cri / ACQUASANTA JOE (1971) 🤠💥 A Mysterious Gunfighter Hunts a Ruthless Gang
+ 29,000 subs |   393,600 h |  23 min | 27 vids | 34d | Form GTA | Treasure Hunting in GTA 6 Made Me FILTHY RICH! / Hunting GTA 6’s EXOTIC Animals Made Me RICH!
+ 18,400 subs |   370,926 h |  74 min | 24 vids | 59d | Romantic Meloria | The Most Beautiful Love Songs 💕  When Love Felt Like Forever | 80s & 9 / The Most Beautiful Love Songs 💕 70s 80s 90s Greatest Hits | Best Roman
+198,000 subs |   361,772 h |  26 min |  5 vids | 27d | Kai Cenat Gaming | NEVER Say No to Suzy / The BIGGEST Heist In GTA 6...
+ 13,100 subs |   351,175 h |  48 min | 15 vids | 59d | MrDru Lab Hungarian | WE OPENED SPONGEBOB LEGO SETS AT 3AM! 🇺🇸 / WE CALLED SUBWAY SURFERS & SCARY MONSTERS AT 3AM! 🇺🇸
+ 19,300 subs |   278,862 h | 169 min |  5 vids | 59d | mcsleepy | I extinguish the sun while you sleep / I pick up 300,000 leaves while you sleep
+ 33,000 subs |   277,816 h |  37 min | 26 vids | 59d | Talia Mar but she vlogs | We Went To Visit Josh & Freya Again! | Vlogmas #21 / I Went Out Into London... | Vlogmas #8
+  9,190 subs |   273,052 h |  29 min | 11 vids | 59d | Dark Mobile | Every Mobile Games That Secretly Hid VIRUSES! / What Happened To EVERY Forgotten PVZ Clone?
+  3,070 subs |   252,457 h |  55 min | 12 vids | 27d | Bajo el Cielo del Oeste | "Take my daughter, nobody wants her," said the Apache chief… The cowbo / El Vaquero Dio Comida A Dos Hermanas Apaches… Y Al Día Siguiente, 700 
+ 27,500 subs |   243,647 h |  41 min | 16 vids | 59d | africaregions | 9 Weirdest and Most Isolated Towns in the Free State Most South Africa / Zimbabwe Is Hiding Something Most South Africans Never Notice
+ 18,900 subs |   233,278 h |  26 min |  5 vids | 59d | File X | He Hacked the Pentagon to Prove Aliens Exist / The FBI Built Its Own Phone and Sold It to Narcos
+  6,480 subs |   227,931 h |  53 min | 13 vids | 27d | In Kind Pictures | SEAL's Widow Abandoned His Mom on a Highway—Unaware the Man Who Stoppe / Navy SEAL's K9 Defied Him to Follow a Broke Grandma — At Her House, Wh
+ 12,700 subs |   215,748 h |  10 min | 22 vids | 59d | Slot Studio | What If You Were 1% as Strong as Saitama? / What If Every Kick You Threw Was Twice as Strong?
+  6,920 subs |   195,949 h |  36 min | 17 vids | 59d | Trex10nyson | Investigate Haunted Secrets Places In GTA 6 / Creepy Monster Hiding in GTA 6
+ 11,000 subs |   174,711 h |  18 min | 22 vids | 59d | Kokishin | What If You Were a Mafia Boss Trying to Live a Normal School Life? / What If You Were the Strongest but Pretended to Be Weak?
+  7,970 subs |   156,992 h |  13 min |  8 vids | 27d | Mobile Fruits | Do NOT Download These Fake Pou Games... / What Happened to EVERY Talking Tom Game?
+ 16,000 subs |   141,644 h |  23 min | 23 vids | 27d | Declassified Cam | Welfare Check Uncovers Michigan's Worst House of Horrors.. (bodycam) / Welfare Check Leads Police Straight Into Florida State Worst House of 
+ 21,400 subs |   140,581 h |  12 min |  3 vids | 59d | What If Survival | What If You Had a Hidden Survival Station Underwater? / What If You Found The Cure?
+  7,770 subs |   126,826 h |  16 min | 13 vids | 20d | Mr. Gulfstream | Ex-Google AI Scientist: "No One Is Ready For What's Coming" / No, We Can't Just Unplug AI; It's Actually Much Worse | AI Scientist
+ 45,400 subs |   125,019 h |  13 min | 15 vids | 59d | Porchswing Tech for Senior | The iPhone Screen Most Seniors Only Find by Accident / The Hidden iPhone Menu Every Senior Should Know
+ 19,500 subs |   121,096 h |  17 min | 23 vids | 59d | Dark Legends Explained (DL | She Will Take Over Her Body If She Breaks Rule #1 / Strange Creatures Are Living Inside Humans, Waiting to Eat You
+ 40,600 subs |   119,006 h |  23 min | 19 vids | 27d | Daily Dashcam | 100 Worst Car Crashes Ever Caught On Camera / 100+ WORST CAR ACCIDENTS, Red Light Runners, Hit And Run, Road Rage, B
+  8,000 subs |   115,091 h |  32 min | 21 vids | 59d | Bruce Chancellor | The Rise and Fall of South Africa's Most Notorious Tower: Ponte City / Why Nobody Wants to Visit Hartbeespoort Anymore
+  2,930 subs |   113,446 h |  19 min | 14 vids | 59d | Moviera | 65 Things You Missed in Avengers: Doomsday (That Nobody Told You) / Doctor Doom Explained: Everyone He Took Before Doomsday
+ 15,500 subs |   103,213 h |  37 min | 19 vids | 59d | Slow English Practice | Her Uncle Paid for Her College… Now He Wants Something in Return! 😱💔 | / She Trusted Her Sister… Until Her Sister Started Dating Her Ex-Husband
+  6,730 subs |    97,725 h |  27 min | 21 vids | 59d | Bankrolled History | The Real Reason America Never Claimed Antarctica / The Real Reason Bolivia Protected the Butcher of Lyon
+  9,870 subs |    94,086 h |  21 min |  4 vids | 27d | Stanley's Latest Movies  | She Funded His Dream, Then He Replaced Her... Then She Pulled the Plug / She Gave Birth To A Monster.... 48 Hours Later, He Turned | Full Fanta
+  4,950 subs |    91,139 h |  75 min |  9 vids | 59d | EchoDrama | [FULL]  ❤️ CEO Pretends to Be Poor and Blind, Then Meets His True Love / [FULL] A 5-Year-Old Mermaid Swam Ashore to Find Her Billionaire Daddy!
+  8,500 subs |    89,162 h |  25 min | 13 vids | 59d | JustApolloPlays | This NEW Monster Should NOT Be This OVERPOWERED in Gilla VR.. / NEW SCHOOL MAP UPDATE is INSANE in GILLA VR..
+  4,350 subs |    87,083 h |  20 min | 10 vids | 59d | Ando | Do Cops Follow Real Laws in GTA 6? / Don't Hide in NPCs Homes in GTA 6
+  6,210 subs |    85,789 h |  25 min |  7 vids | 34d | Blocky Twist | If Your BALLOON Pops, You're FORGOTTEN Forever... and 9 More Roblox St / In This Town, You Get 1,000,000 Steps... and 14 More Roblox Stories (C
+  5,490 subs |    82,295 h |  20 min | 26 vids | 27d | Dennis Hollister | Ex-Slot Engineer Reveals How Slot Machines Are Actually Made / Are Slot Machines Rigged? The Engineer Who Built 212 of Them Answers
+  2,250 subs |    69,890 h |  34 min |  4 vids | 27d | Hammad Voice | Be Reham Soteeli Maa Aur Motia Beti Ka Waqia | Moral Story in Urdu in  / Wazir Ne Aisa Kya Kiya Ke Shehzadi Ne Uska Raaz Khol Diya | Jab Uska P
+  1,600 subs |    68,867 h |  62 min | 15 vids | 59d | Nature Alive | World's Deadliest of Lion | Only the Strongest Survive | FULL EPISODE  / African Lion | Nature's Most Dangerous Predators | FULL EPISODE | Wild
+  7,370 subs |    66,454 h |  40 min | 26 vids | 59d | KONTINUUM | No human could do it for 60 years. Then came this AI. / Der Rand des Universums ist seltsamer, als du denkst
+  4,840 subs |    65,769 h |  23 min | 22 vids | 59d | Life After the Club | Who Was the Most FEARED Motorcycle Club President in History Ranked Fr / 11 Forgotten Mods Every Outlaw Motorcycle Had In The ’70s
+  2,650 subs |    62,105 h | 101 min | 13 vids | 59d | TV | 5 Neighborhood Mysteries by the Fireplace | Relaxing Sleep Stories for / 🌙 Black Friday After Dark | 7 Cozy Mysteries to Fall Asleep To
+  8,420 subs |    61,937 h |  13 min |  8 vids | 59d | Descend Studio | What IF You Wore Rock Lee's Weights for 10 Years? / What IF You Could Control Ice and Fire?
+ 10,300 subs |    61,056 h |  20 min |  8 vids | 59d | Blush & Betrayal | "Do I Know You?" Said the Reaper Who Died for Me | BL Ep. 2 / He Wore Kyle’s Face, But Tyler Knew It Wasn’t Him
+  7,470 subs |    51,129 h |  20 min | 16 vids | 59d | Retro Refactored | Can You Win Base Wars Without Scoring a Run? / NES Wheel of Fortune Has a Puzzle It Can't Pick
+ 32,800 subs |    50,610 h |  44 min | 22 vids | 27d | All Crime  | A Mind Without Empathy: The Colin Ireland | Confessions of a Serial Ki / The Wrongful Execution That Changed British Justice | Murder Casebook 
+ 10,200 subs |    48,975 h |  22 min | 10 vids | 34d | Small Print | Russia's German City Explained (The Full Story) / Why Does America Want Cuba So Badly? (The Full Story)
+  2,640 subs |    46,908 h |  34 min |  7 vids | 27d | SRV Untold Stories of the  | Stevie Ray Vaughan Walked Off a 22-Million-Viewer TV Special to Play o / 'Anybody Play Bass?' Stevie Ray Vaughan Asked 1,800 Fans — A Church La
+  2,280 subs |    36,096 h |  21 min | 17 vids | 59d | The Food Globe | How People Really Eat in Ukraine | One of Europe's Most Underrated Foo / How People Really Eat in Malaysia | A Food Paradise You Never Knew Exi
+  3,470 subs |    35,440 h |  37 min | 19 vids | 59d | GUILT. | Remember Shanquella Robinson? This Is What Actually Happened To Her / Remember Kindra Chapman? Why The Case Was Worse Than You Thought
+  5,540 subs |    34,723 h |  66 min | 24 vids | 34d | VOIDLINE | The CIA Officer Found Floating in Chesapeake Bay / The Reporter Who Sent One Last Email
+  1,290 subs |    31,216 h |  20 min | 11 vids | 27d | Panel Brawl | Justin Timberlake's Marriage To Jessica Biel EXPOSED By Megyn Kelly / Gutfeld ROASTS Chalamet — Harry Styles & Bad Bunny as Tarantino Says H
+  1,530 subs |    30,927 h |  14 min | 14 vids | 59d | Wildlume | Why Did 9 Lions Hunt One Baby Elephant for 2 Nights? / A Grieving Mother Stole the Only White Baby in the Forest… Then a Chim
+  2,020 subs |    27,889 h |  19 min |  3 vids | 27d | thodh | The Man Who Beat The Price Is Right / The Biggest Cheat in Game Show History?
+  1,910 subs |    26,561 h |  15 min | 14 vids | 59d | Aggro Theory | AI Just Replaced Overpaid Game Devs / GTA 6's First 90 Minutes Were... Something.
+  2,450 subs |    26,466 h |  33 min | 21 vids | 20d | When the Throne Fell | 1540: What Happened to Anne of Cleves After Henry VIII Divorced Her / What Happened to the Ottoman Royal Family After the Empire Collapsed?
+  1,900 subs |    25,106 h |  21 min | 14 vids | 59d | Hidden War Memories | The Real Reason America Never Rescued Bataan / The Real Reason Japan Never Invaded Australia
+  3,110 subs |    24,094 h |  66 min |  5 vids | 20d | APEX WILD - Animal Documen | FORBIDDEN SUMATRA: The Tattooed Tribes Living Among Tigers in Asia's W / FORBIDDEN BORNEO: The Headhunter Tribes Living Among the Deadliest Ani
+  2,120 subs |    23,434 h |  33 min | 13 vids | 12d | WW2 Recap  | They Asked Jodl Why Germany Couldn't Defeat America in the Ardennes -  / They Asked Göring Why Germany Lost to America - He Blamed One Critical
+  2,570 subs |    21,506 h |  22 min |  7 vids | 59d | Criminally Unhinged | He Made Bond on Friday. By Saturday Morning, a Man Was Dead / PSYCHOPATH Wife Murders Husband And Lives Off His Money. She Thought S
+  1,360 subs |    21,007 h |  20 min |  6 vids | 20d | sdf | The Latest CONFESSION From Terry Farrell AKA 'Jadzia Dax' WILL Shock Y / Melissa Joan Hart Aka 'Sabrina' BREAKS Her Silence — What Really Happe
+  1,040 subs |    20,867 h |  21 min |  9 vids | 59d | Unredacted Crime | Tiffany Henyard Faces 105 Years? What the Indictment Actually Says / He Hacked GTA 6 With a Hotel TV at 17. Then Walked Out the Same Day
+  2,570 subs |    20,705 h |   9 min | 14 vids | 27d | OMNEXA | The Forbidden Books of History | Books They Tried to Erase / The Temple That Rewrote History | Göbekli Tepe
+  2,510 subs |    20,296 h |  23 min | 11 vids | 11d | MegaProcess 3D | How Drinking Water Is Actually Made (3D Animation) / How Your Trash Is Actually Processed After You Throw It Away (3D Anima
+  1,250 subs |    19,719 h |  33 min | 24 vids | 27d | Real Life On Earth | Real Life in the 10 SMALLEST Countries: Lost Riches and Citizens "On L / Real Life in DHAKA: Embassy Towers, a Tin-Roof Slum and the "Invisible
+  1,990 subs |    18,995 h |  20 min | 20 vids | 59d | Old Ireland Files | Why The Irish Stopped Dancing In London / Lisdoonvarna’s Last Big Music Festival | The Summer of 1983
+  1,290 subs |    18,377 h |  54 min | 10 vids | 12d | His Hoodie | I Spent 4 Years Avoiding Him in Law School… Now He’s My Vampire Boss! / He Moved In With His Unconscious Husband… Unaware the Man Could Read H
+    958 subs |    18,346 h |  27 min |  9 vids | 59d | Tomas Sakinis | Changed My Mind About the Danger of AI, and Why / It Will Never, Part 3: The Replies. AI predictions that came true, and
+  1,530 subs |    18,271 h |  26 min | 15 vids | 59d | Giggle Gold | Rodney Dangerfield's DIRTIEST Jokes Had Celebrities LOSING IT! / Japan Bombed Darwin 64 Times. So Why Didn't It Invade Australia?
+  1,970 subs |    18,121 h |  29 min | 21 vids | 20d | The Animated Past | Why Did the Mughal Empire Collapse While the Marathas Rose to Rule Ind / The Bloody Rise of the Greek Gods
+  1,600 subs |    15,823 h |  56 min |  9 vids | 12d | Morbid Zone | 53 MINUTES of MORBID FACTS COMPILATION You’ll Wish You Never Heard ❗️❗ / 50 MINUTES of MORBID Facts You’ll Wish You Never Heard : Don't Watch A
+  1,180 subs |    14,828 h |  42 min | 15 vids | 59d | Bygone America | How Did Tenement Families Survive a New York Winter in 1910? / Inside America's All-Black Towns, From Kansas to Mississippi
+  1,530 subs |    14,598 h |  26 min |  9 vids | 34d | Baey Jun Kai Singapore | Many Singapore Families Had Someone Working Here... Then One Morning t / 10 Lost Amusement Parks in Singapore That Once Drew Massive Crowds
+  1,860 subs |    13,947 h |  42 min | 17 vids | 59d | Pantry Wise Folks | 14 Grocery Stores Audited for Real Chicken & Ground Beef — Only 5 Pass / Your Milk & Butter Have a Hidden Stamp Code — Once You See It, You'll 
+    955 subs |    12,389 h |  24 min | 11 vids | 59d | Unseen Mexico | Who Is Really Buying Valle de Guadalupe, and Why Nobody Says It? / Who Is Really Buying Loreto, and Why Nobody Says It?
+  1,770 subs |    11,224 h |  27 min |  6 vids | 27d | Timeless Ruins | The City of Bethlehem Is Hiding Something Nobody Talks About / Theologians Just Found Out Who Jesus' Brother Actually Was
+  1,010 subs |    10,290 h |  43 min | 10 vids | 59d | The Faded Spotlight | How the Ultimate Warrior Went From Champion to Fired in 16 Months / How Good Was Andre the Giant Actually?
+  1,010 subs |     9,006 h |  19 min |  4 vids | 59d | CompuStory | I Read All 4,030 Lines of the MS-DOS Kernel. Here's How It Works / The Computer With No Keyboard That Created Microsoft
+  1,480 subs |     8,209 h |  25 min | 26 vids | 27d | THE MAP NEVER DRAWN | The Real Reason America Never Launched a First Strike / Why Stalin Failed to Keep Iran in 1946: Moscow's Failed Gamble and Lim
+  1,090 subs |     7,928 h |  38 min | 24 vids | 20d | THE CATHOLIC VOICE | CHOSEN ONES: Never Keep These 3 Things in Your Home Before Christmas! / OVER 60? 7 THINGS GOD NO LONGER EXPECTS YOU TO DO — #5 WILL CHANGE HOW
+  1,290 subs |     7,780 h |  21 min | 18 vids | 59d | South Dakota Plainspoken | South Dakota Is Hiding Something Nobody Talks About / 17 FORBIDDEN Places in South Dakota You're Not Allowed To Visit
+  1,220 subs |     5,272 h |  24 min |  4 vids | 12d | John Brown | 11 Things You Should NEVER Have in Your BACKYARD in Texas — They're IL / 11 Things Your Neighbor Can LEGALLY Do to Your Home in Texas (and 5 Th
+

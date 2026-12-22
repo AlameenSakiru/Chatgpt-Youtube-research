@@ -2,6 +2,8 @@
 
 Written on 22 December 2026 for the channel owner and for ChatGPT.
 
+> **Replaced later the same day.** A fairer test did not confirm animals and nature. See [Niche that meets the goal](Niche%20that%20meets%20the%20goal.md).
+
 ## The answer
 
 **Go with animals and nature.** Make long, faceless videos about real animals and the strange true things they do.

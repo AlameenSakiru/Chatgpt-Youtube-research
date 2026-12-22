@@ -56,4 +56,44 @@ After the top-up, places and hidden towns came out first with four of five goals
 
 ## Fairness check, added after the strict results were read
 
-The rule leaves out every channel read in an earlier round. True crime and animals had been searched heavily before, so this removed many of their steadiest channels: 27 of the 46 older police and court channels, against 21 of 55 for places. With them put back, police and court cases does much better. `scripts/include_seen.py` repeats the goals for the four niches still being compared with nobody left out. The 45 added channels were sorted blind and saved first. Both versions are reported. This one was not planned, but it is the fairer estimate of what this week's newest-first searches contain.
+The rule leaves out every channel read in an earlier round. True crime and animals had been searched heavily before, so this removed many of their steadiest channels: 16 of the 46 older police and court channels and 20 of the 70 for animals, against 5 of 55 for places. With them put back, police and court cases does much better. `scripts/include_seen.py` repeats the goals for the four niches still being compared with nobody left out. The 45 added channels were sorted blind and saved first. Both versions are reported. This one was not planned, but it is the fairer estimate of what this week's newest-first searches contain.
+
+## Result
+
+Strict = the rule as written. Fair = the same marks with earlier channels put back in. Printed in full in `results.txt`.
+
+| Niche | Strict | Fair | 1 Starts fast | 2 Keeps its views | 3 Lasts | 4 Join button | 5 Lasting channels that are matchable |
+|---|---|---|---|---|---|---|---|
+| Places and hidden towns | 4 of 5 | 4 of 5 | 20 of 155 (13%) | 23 of 37 (62%) | 22 of 48 (46%) | 14 of 46 (30%) | 23 of 40 (58%) |
+| Police and court cases | 2 of 5 | 4 of 5 | 26 of 108 (24%) | 14 of 26 (54%) | 22 of 32 (69%) | 12 of 37 (32%) | 14 of 30 (47%) |
+| Unsolved mysteries and cults | 1 of 5 | 4 of 5 | 7 of 47 (15%) | 12 of 17 (71%) | 9 of 13 (69%) | 10 of 27 (37%) | 12 of 24 (50%) |
+| Animals and nature | 2 of 5 | 2 of 5 | 16 of 147 (11%) | 22 of 52 (42%) | 21 of 31 (68%) | 6 of 55 (11%) | 22 of 35 (63%) |
+
+The columns show the fair version. By the strict rule **no niche meets the goal**, because goal 1 is required and only police and court cases passes it, with two goals in all. In the fair version police and court cases is the only one that meets it.
+
+The recommendation is still places and hidden towns, one region first. That is a judgement and not the rule's output. The reasons: it is the only niche at four of five both ways, its one-region lane starts about as fast as police and court cases, and it does not depend on other people's footage.
+
+### The one-region lane
+
+A single state, province or country named in 40% or more of the titles. I saw the pattern in the first 14 searches (7 of 29, against 4 of 46 for the rest) and checked it on the 22 top-up searches, which I had not looked at: 4 of 21, against 2 of 53. With everyone included it is 12 of 51 (24%), against 8 of 104 for the rest. In the second month it is 7 of 19.
+
+There is little evidence yet that this lane lasts: 4 of 6 older channels, 2 of 5 in the follow-up, and no Join button on the 3 checked. The lasting evidence for the niche comes mostly from world-tour channels (15 of 19 older channels, 12 of 21 in the follow-up, 5 of 15 with a Join button).
+
+### Correction to the last round
+
+The last round put animals and nature first. It mixed newest-first searches with relevance searches, and relevance searches favour channels that are already popular. On newest-first searches alone, limited to 20 minutes or more, animals meets two of five goals.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `discovery_channels.jsonl`, `discovery_searches.csv` | The open search: 1,135 channels |
+| `fresh_channels.jsonl`, `fresh_searches.csv` | The test: 324 searches, 3,902 channels |
+| `makeable_blind.csv`, `makeable_blind_seen.csv` | Which channels a faceless creator could match, sorted before views were joined |
+| `join_button.csv`, `join_button_seen.csv` | Join button checks, strict and fair |
+| `results.txt` | Everything the scripts print |
+| `scripts/stage3.py` | Searches and niche words |
+| `scripts/discover.py`, `collect_fresh.py` | Collection. These need the network |
+| `scripts/analyze_fresh.py`, `counts.py` | The strict test |
+| `scripts/include_seen.py` | The fair version |
+| `scripts/place_lanes.py`, `region_all.py`, `court_lanes.py`, `benchmark.py`, `analyze_discovery.py` | Descriptive checks |
