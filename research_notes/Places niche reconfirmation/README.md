@@ -47,3 +47,49 @@ S and K use pages collected about an hour earlier. I had seen these figures: 42 
 - **Typical upload:** views from the channel page or the feed, whichever covers more of the last 30 days. A video counts once it is two days old.
 - **Follow-up searches:** the three "newest first" phrases of the 50-state comparison, now run as "this year, by relevance", plus the 50 by-relevance searches already on disk. 200 in all.
 - **Join button:** shows YouTube has accepted the channel for payment. A missing button proves nothing on its own.
+
+## Result
+
+Printed in full in `results.txt`. 656 one-state channels from the 50-state count, 566 of them faceless. 150 new follow-up searches plus 50 on disk found 505 channels behind videos 4 to 12 months old; 93 are one-state and 59 faceless. Feeds loaded for all 706 channels. Join pages: 270 checked, 3 did not load, the control channel showed its button.
+
+| Test | Mark | Result | |
+|---|---|---|---|
+| K Keeps its views | 50% | 27 of 53 (51%) | Pass |
+| L Lasts | 40% | 19 of 55 (35%) | **Fail** |
+| P Gets paid | 25% | 5 of 37 (14%) | **Fail** |
+| S Starts fast | 20% | 41 of 306 (13%) | Fail |
+| F New uploads still get views | 25% | 152 of 485 (31%) | Pass |
+
+**Verdict by the rule: not reconfirmed.** L fails with enough channels, and P fails as well.
+
+**The niche as a whole, "gets paid" on faceless channels only:** last round 7 of 29, this round's older one-state channels 5 of 35, together 12 of 64 (19%). Fail. With payment read this way, places meets three of the five goals of the last round, not four.
+
+### Checks made after the tests were read (`scripts/extras.py`), descriptive only
+
+- **L fails mostly on channels that never took off.** Follow-up channels with 5,000 or more subscribers today: 16 of 26 still typically get 1,000 or more views, and 2 stopped. Smaller ones: 3 of 29. The same split in earlier rounds: animals 19 of 25, true crime 20 of 27, royal history 9 of 15, World War 2 12 of 29.
+- **A rush of new channels.** 276 of the 566 faceless one-state channels are on accounts created in the last 90 days.
+- **Old accounts.** Of 501 channels whose first listed upload is four months old or less, 80 (16%) run on accounts more than five years old. Join buttons on those with 1,000 or more subscribers: 6 of 28. On accounts made in the last 120 days: 1 of 79.
+- **Six channels with a Join button now typically get under 1,000 views**, among them one with 22,700 subscribers.
+- **Minnesota:** all 13 faceless Minnesota channels began posting in the last two to three months. The one Join button is on an account 11 years old.
+- **Length:** new channels at 80% of the numbers: 3 of 34 under 20 minutes, 30 of 225 at 20 to 30 minutes, 8 of 47 at 30 minutes or more.
+
+### Limits
+
+- A Join button is a weak sign. Channels can be paid without one, and new channels need time to be accepted. P failing means payment is not shown, not that YouTube refuses these channels.
+- Follow-up searches for state phrases reach smaller channels than the same searches did for broad niches, which lowers L here compared with other niches.
+- Channels were sorted as faceless from names, lengths and titles. No video was watched.
+- All of this was read on one day.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `faceless_blind.csv` | 558 one-state channels sorted as faceless or not, saved before any number was joined |
+| `followup_searches.csv`, `followup_channels.jsonl` | 200 by-relevance searches and the pages of 505 channels behind videos 4 to 12 months old |
+| `feeds.jsonl` | Public feeds of 706 channels: account date and latest uploads |
+| `join_button.csv` | Join button on 270 one-state channels with 1,000 or more subscribers |
+| `last_round_join.csv` | The last round's 29 faceless places channels with a Join reading |
+| `results.txt` | Everything the scripts print |
+| `scripts/common.py`, `collect.py`, `blind.py` | Reading, collection (needs the network) and the list used for sorting |
+| `scripts/analyze.py` | The tests and the verdict |
+| `scripts/extras.py`, `last_round.py` | Descriptive checks |

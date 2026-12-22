@@ -2,6 +2,8 @@
 
 Written on 22 December 2026 for the channel owner and for ChatGPT.
 
+> **Not reconfirmed later the same day.** A stricter check did not support starting with one state. See [Places niche reconfirmation](Places%20niche%20reconfirmation.md).
+
 ## The answer
 
 **Go with places and hidden towns, starting with one US state.** Long, faceless videos such as the strangest towns in one state, why a town emptied out, or what life costs there.

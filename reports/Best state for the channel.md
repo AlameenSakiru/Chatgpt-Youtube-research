@@ -2,6 +2,8 @@
 
 Written on 22 December 2026 for the channel owner and for ChatGPT.
 
+> **Not reconfirmed later the same day.** A stricter check did not support starting with one state. See [Places niche reconfirmation](Places%20niche%20reconfirmation.md).
+
 ## The answer
 
 **Minnesota.** I found 12 faceless channels that cover only Minnesota, and 10 of them typically get 1,000 or more views a video. That is the best rate of the ten states I tested closely.

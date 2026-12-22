@@ -1,0 +1,215 @@
+# Printed by analyze.py list
+one-state channels in the 50-state count: 656 | faceless: 566 | not faceless: 90 | unsorted: 0 | with a feed: 656
+follow-up: channels behind a video 4 to 12 months old: 361 with a video that counts | one-state: 93 | faceless: 59 | unsorted: 0
+
+S starts fast         41 of 306 (13%, 95% 10-18)         mark 20%  FAIL
+      second month only: 32 of 175 (18%, 95% 13-25) | full 1,000 and 4,000: 35 of 306 (11%, 95% 8-15) | any video over 1,000 views: 190
+K keeps its views     27 of 53 (51%, 95% 38-64)          mark 50%  PASS
+      with follow-up channels added (these favour winners): 28 of 63 (44%, 95% 33-57) | middle channel's typical video: 1,000 | at 10,000+: 8
+L lasts               19 of 55 (35%, 95% 23-48)          mark 40%  FAIL
+      stopped: 14 | still posting but under 1,000: 22
+P gets paid           5 of 37 (14%, 95% 6-28)            mark 25%  FAIL
+      with follow-up channels added: 7 of 54 (13%, 95% 6-24) | every faceless one-state channel with 1,000+ subscribers, any age: 19 of 204 (9%, 95% 6-14) | pages that did not load: 3 | control: yes
+F new uploads         152 of 485 (31%, 95% 27-36)        mark 25%  PASS
+      by channel (its middle upload of the last 1 to 3 days at 1,000+): 95 of 305 (31%, 95% 26-37)
+
+VERDICT: Not reconfirmed: K or L fails
+
+The niche as a whole, faceless channels only: last round 7 of 29, this round's older one-state channels 5 of 35, together 12 of 64 (19%, 95% 11-30)  mark 25%  FAIL
+
+When the faceless one-state channels were created (account date from the public feed), and how they do now
+   last 30 days      92 channels | typical upload at 1,000+: 16 of 87 (18%, 95% 12-28)        | 1,000+ subscribers:   6 | Join: 0 of 6
+   31 to 60 days    124 channels | typical upload at 1,000+: 43 of 123 (35%, 95% 27-44)       | 1,000+ subscribers:  15 | Join: 0 of 15
+   61 to 90 days     60 channels | typical upload at 1,000+: 37 of 60 (62%, 95% 49-73)        | 1,000+ subscribers:  35 | Join: 0 of 35
+   91 to 120 days    32 channels | typical upload at 1,000+: 20 of 32 (62%, 95% 45-77)        | 1,000+ subscribers:  23 | Join: 1 of 23
+   4 to 12 months    74 channels | typical upload at 1,000+: 28 of 72 (39%, 95% 28-50)        | 1,000+ subscribers:  32 | Join: 3 of 32
+   over a year      184 channels | typical upload at 1,000+: 79 of 179 (44%, 95% 37-51)       | 1,000+ subscribers:  74 | Join: 12 of 73
+
+Join button by size, faceless one-state channels of any age
+    1,000 to         3,000 subscribers: 7 of 117 (6%, 95% 3-12)
+    3,000 to        10,000 subscribers: 6 of 65 (9%, 95% 4-19)
+   10,000 to        30,000 subscribers: 3 of 16 (19%, 95% 7-43)
+   30,000 to 1,000,000,000 subscribers: 3 of 6 (50%, 95% 19-81)
+
+## K: older channels that still post
+   South Carolin | South Carolina Uncovered     |   23,900 subs | began   5.7 mo ago | account   6 mo | typical   42,000 | 23 uploads in 30 d | Join no
+   Pennsylvania  | Pennsylvanian Grandpa Charli |   10,600 subs | began   5.9 mo ago | account  19 mo | typical   28,000 | 11 uploads in 30 d | Join no
+   North Carolin | Relocation Nation            |    2,450 subs | began   4.9 mo ago | account   5 mo | typical   23,000 | 10 uploads in 30 d | Join no
+   Louisiana     | Louisiana Uncovered          |   10,200 subs | began   4.1 mo ago | account   6 mo | typical   21,000 | 23 uploads in 30 d | Join no
+   New York      | The Other New York           |    5,160 subs | began   8.1 mo ago | account  86 mo | typical   19,000 | 26 uploads in 30 d | Join no
+   Massachusetts | Off-Map America              |   31,100 subs | began  11.1 mo ago | account  52 mo | typical   15,000 | 27 uploads in 30 d | Join no
+   Missouri      | Missouri Uncovered           |    9,720 subs | began   4.2 mo ago | account 219 mo | typical   12,000 | 19 uploads in 30 d | Join no
+   Wisconsin     | Hidden Hometowns             |    7,540 subs | began   6.4 mo ago | account 154 mo | typical   11,000 | 14 uploads in 30 d | Join no
+   California    | InsideCalifornia             |   22,100 subs | began   8.8 mo ago | account  12 mo | typical    7,750 | 16 uploads in 30 d | Join yes
+   California    | The Yankee Life              |   27,500 subs | began  20.2 mo ago | account  32 mo | typical    5,850 | 14 uploads in 30 d | Join no
+   Florida       | Floridian Living             |   27,100 subs | began   5.5 mo ago | account   6 mo | typical    5,850 | 28 uploads in 30 d | Join no
+   South Carolin | Finding South Carolina       |    7,400 subs | began   3.9 mo ago | account   4 mo | typical    5,700 | 21 uploads in 30 d | Join no
+   Oklahoma      | Uncharted Oklahoma           |    2,150 subs | began   9.5 mo ago | account  11 mo | typical    5,600 | 29 uploads in 30 d | Join no
+   Florida       | Floridian Life               |    8,600 subs | began   4.3 mo ago | account   5 mo | typical    3,400 | 21 uploads in 30 d | Join no
+   Ohio          | Haunted Ohio                 |      538 subs | began   4.9 mo ago | account  83 mo | typical    3,400 | 23 uploads in 30 d | Join -
+   Florida       | Housing Files                |    5,870 subs | began   9.6 mo ago | account  61 mo | typical    2,950 | 22 uploads in 30 d | Join no
+   California    | Edward's Living History      |   13,900 subs | began   7.6 mo ago | account 210 mo | typical    2,800 | 21 uploads in 30 d | Join no
+   Texas         | Texas Reality                |    9,000 subs | began   5.2 mo ago | account  13 mo | typical    2,700 | 19 uploads in 30 d | Join no
+   California    | Disturbing California        |      586 subs | began   7.9 mo ago | account  46 mo | typical    2,600 | 23 uploads in 30 d | Join -
+   Tennessee     | Disturbing Tennessee         |      237 subs | began   9.9 mo ago | account  48 mo | typical    2,600 | 22 uploads in 30 d | Join -
+   Pennsylvania  | Disturbing Pennsylvania      |      657 subs | began   7.9 mo ago | account  54 mo | typical    1,900 | 23 uploads in 30 d | Join -
+   Florida       | นิเวศน์ บุญเอนก              |      131 subs | began   7.9 mo ago | account  48 mo | typical    1,800 | 10 uploads in 30 d | Join -
+   New York      | Burnett Wilcox               |       49 subs | began   4.9 mo ago | account  92 mo | typical    1,350 | 10 uploads in 30 d | Join -
+   South Carolin | SC Off the Map               |      281 subs | began   5.9 mo ago | account  89 mo | typical    1,100 | 28 uploads in 30 d | Join -
+   Massachusetts | Massachusetts Off The Map    |      553 subs | began   4.9 mo ago | account 127 mo | typical    1,050 | 26 uploads in 30 d | Join -
+   Arkansas      | Homes Brief                  |    2,300 subs | began   5.0 mo ago | account   7 mo | typical    1,000 | 27 uploads in 30 d | Join no
+   Texas         | The Texan Life               |   16,100 subs | began   5.6 mo ago | account 184 mo | typical    1,000 | 16 uploads in 30 d | Join no
+   Arizona       | Arizonian Life               |    8,530 subs | began   4.7 mo ago | account 187 mo | typical      957 | 14 uploads in 30 d | Join no
+   North Carolin | Carolina Compass             |    4,380 subs | began   4.4 mo ago | account  22 mo | typical      784 | 26 uploads in 30 d | Join no
+   Arkansas      | Texas Town Explorer          |    2,730 subs | began   5.4 mo ago | account 171 mo | typical      750 | 20 uploads in 30 d | Join no
+   California    | Homeland Brief               |    4,350 subs | began   6.2 mo ago | account 153 mo | typical      730 | 28 uploads in 30 d | Join yes
+   California    | Hello Cali                   |   22,700 subs | began   7.0 mo ago | account  76 mo | typical      717 | 25 uploads in 30 d | Join yes
+   South Carolin | Raw South Carolina           |      558 subs | began   5.9 mo ago | account  93 mo | typical      617 | 25 uploads in 30 d | Join -
+   Delaware      | State of Unseen              |      255 subs | began   6.9 mo ago | account   7 mo | typical      600 |  3 uploads in 30 d | Join -
+   Michigan      | Lost Michigan                |    4,010 subs | began   5.9 mo ago | account 182 mo | typical      592 |  8 uploads in 30 d | Join no
+   Michigan      | Cities Unfolded              |      743 subs | began   4.9 mo ago | account   6 mo | typical      584 |  6 uploads in 30 d | Join -
+   Pennsylvania  | Pennsylvania Living          |    3,190 subs | began   4.0 mo ago | account   5 mo | typical      562 | 15 uploads in 30 d | Join no
+   Michigan      | Michigan Off the Record      |      132 subs | began   5.9 mo ago | account  89 mo | typical      539 | 27 uploads in 30 d | Join -
+   Florida       | Raw Florida                  |      580 subs | began   4.9 mo ago | account  91 mo | typical      496 | 26 uploads in 30 d | Join -
+   California    | California Unfiltered        |    1,020 subs | began   4.1 mo ago | account 227 mo | typical      388 | 12 uploads in 30 d | Join no
+   Tennessee     | State Scout                  |    9,780 subs | began  12.4 mo ago | account  15 mo | typical      358 | 14 uploads in 30 d | Join no
+   Florida       | Florida Report               |    1,580 subs | began   4.8 mo ago | account  17 mo | typical      336 | 23 uploads in 30 d | Join no
+   Florida       | Bryten Roddy                 |      218 subs | began   6.9 mo ago | account   8 mo | typical      308 | 10 uploads in 30 d | Join -
+   Arizona       | Townline Journal             |    1,570 subs | began   3.9 mo ago | account  93 mo | typical      304 | 26 uploads in 30 d | Join no
+   California    | Homeland Scope               |    4,930 subs | began   6.6 mo ago | account   8 mo | typical      266 | 24 uploads in 30 d | Join yes
+   Texas         | Texas Off The Record         |       89 subs | began   7.9 mo ago | account  88 mo | typical      238 | 26 uploads in 30 d | Join -
+   California    | Goal To Global               |    1,860 subs | began   9.0 mo ago | account  11 mo | typical      236 | 20 uploads in 30 d | Join no
+   Nebraska      | Nebraska Now                 |       16 subs | began   6.9 mo ago | account   7 mo | typical      208 |  4 uploads in 30 d | Join -
+   Georgia       | Georgia Unwritten            |       21 subs | began   9.9 mo ago | account  60 mo | typical      175 | 17 uploads in 30 d | Join -
+   Arizona       | Arizona Insight              |    2,840 subs | began   8.8 mo ago | account 201 mo | typical      115 | 17 uploads in 30 d | Join no
+   New York      | Explore with Alex            |    1,340 subs | began   4.9 mo ago | account   6 mo | typical       84 |  4 uploads in 30 d | Join yes
+   South Carolin |  Uncovered South Carolina    |    2,920 subs | began   6.3 mo ago | account  13 mo | typical       83 | 11 uploads in 30 d | Join no
+   Texas         | GhostMire                    |    1,220 subs | began  13.4 mo ago | account  13 mo | typical       39 |  8 uploads in 30 d | Join no
+
+## L: follow-up
+   South Carolin | South Carolina Uncovered     |   23,900 subs | began   5.7 mo ago | account   6 mo | typical   42,000 | 23 uploads in 30 d | Join no
+   Pennsylvania  | Pennsylvanian Grandpa Charli |   10,600 subs | began   5.9 mo ago | account  19 mo | typical   28,000 | 11 uploads in 30 d | Join no
+   North Carolin | Relocation Nation            |    2,450 subs | began   4.9 mo ago | account   5 mo | typical   23,000 | 10 uploads in 30 d | Join no
+   Texas         | The Texas Retiree            |   12,800 subs | began   3.6 mo ago | account   6 mo | typical   20,500 | 16 uploads in 30 d | Join no
+   New York      | The Other New York           |    5,160 subs | began   8.1 mo ago | account  86 mo | typical   19,000 | 26 uploads in 30 d | Join no
+   Massachusetts | Off-Map America              |   31,100 subs | began  11.1 mo ago | account  52 mo | typical   15,000 | 27 uploads in 30 d | Join no
+   Missouri      | Missouri Uncovered           |    9,720 subs | began   4.2 mo ago | account 219 mo | typical   12,000 | 19 uploads in 30 d | Join no
+   Wisconsin     | Hidden Hometowns             |    7,540 subs | began   6.4 mo ago | account 154 mo | typical   11,000 | 14 uploads in 30 d | Join no
+   California    | InsideCalifornia             |   22,100 subs | began   8.8 mo ago | account  12 mo | typical    7,750 | 16 uploads in 30 d | Join yes
+   Texas         | Backroad Estates             |    6,300 subs | began   6.1 mo ago | account   6 mo | typical    7,600 |  9 uploads in 30 d | Join no
+   California    | The Yankee Life              |   27,500 subs | began  20.2 mo ago | account  32 mo | typical    5,850 | 14 uploads in 30 d | Join no
+   Florida       | Floridian Living             |   27,100 subs | began   5.5 mo ago | account   6 mo | typical    5,850 | 28 uploads in 30 d | Join no
+   South Carolin | Finding South Carolina       |    7,400 subs | began   3.9 mo ago | account   4 mo | typical    5,700 | 21 uploads in 30 d | Join no
+   North Carolin | Inside The Carolinas         |    6,090 subs | began   3.7 mo ago | account  14 mo | typical    3,700 | 28 uploads in 30 d | Join no
+   Texas         | Texas Reality                |    9,000 subs | began   5.2 mo ago | account  13 mo | typical    2,700 | 19 uploads in 30 d | Join no
+   Florida       | FloridaPulse                 |   13,600 subs | began   3.6 mo ago | account  73 mo | typical    1,600 | 27 uploads in 30 d | Join no
+   Arkansas      | Homes Brief                  |    2,300 subs | began   5.0 mo ago | account   7 mo | typical    1,000 | 27 uploads in 30 d | Join no
+   Texas         | The Texan Life               |   16,100 subs | began   5.6 mo ago | account 184 mo | typical    1,000 | 16 uploads in 30 d | Join no
+   South Carolin | Carolina Living              |    8,710 subs | began   2.8 mo ago | account  96 mo | typical      984 | 30 uploads in 30 d | Join no
+   Hawaii        | Hidden Hawaii                |    3,330 subs | began   6.3 mo ago | account  95 mo | typical      979 | 19 uploads in 30 d | Join no
+   Arizona       | Arizonian Life               |    8,530 subs | began   4.7 mo ago | account 187 mo | typical      957 | 14 uploads in 30 d | Join no
+   North Carolin | Carolina Compass             |    4,380 subs | began   4.4 mo ago | account  22 mo | typical      784 | 26 uploads in 30 d | Join no
+   California    | Hello Cali                   |   22,700 subs | began   7.0 mo ago | account  76 mo | typical      717 | 25 uploads in 30 d | Join yes
+   Texas         | Texas Knows                  |   14,000 subs | began   6.9 mo ago | account 242 mo | typical      640 | 20 uploads in 30 d | Join no
+   Michigan      | Lost Michigan                |    4,010 subs | began   5.9 mo ago | account 182 mo | typical      592 |  8 uploads in 30 d | Join no
+   Florida       | Mr. True States              |   16,200 subs | began  11.2 mo ago | account  11 mo | typical      562 |  7 uploads in 30 d | Join no
+   Florida       | Retiree Compass              |    9,880 subs | began  12.7 mo ago | account  16 mo | typical      546 | 10 uploads in 30 d | Join no
+   Texas         | Digital Dive                 |    2,710 subs | began   4.9 mo ago | account   7 mo | typical      446 | 24 uploads in 30 d | Join no
+   California    | California Unfiltered        |    1,020 subs | began   4.1 mo ago | account 227 mo | typical      388 | 12 uploads in 30 d | Join no
+   Tennessee     | State Scout                  |    9,780 subs | began  12.4 mo ago | account  15 mo | typical      358 | 14 uploads in 30 d | Join no
+   California    | Homeland Scope               |    4,930 subs | began   6.6 mo ago | account   8 mo | typical      266 | 24 uploads in 30 d | Join yes
+   Ohio          | Ohio Living                  |      420 subs | began   3.9 mo ago | account   6 mo | typical      237 |  9 uploads in 30 d | Join -
+   Pennsylvania  | Orchardly                    |    2,350 subs | began   7.9 mo ago | account   8 mo | typical      154 | 18 uploads in 30 d | Join yes
+   California    | The Other California         |    2,360 subs | began   5.5 mo ago | account   7 mo | typical      116 | 11 uploads in 30 d | Join no
+   Arizona       | Arizona Insight              |    2,840 subs | began   8.8 mo ago | account 201 mo | typical      115 | 17 uploads in 30 d | Join no
+   South Carolin |  Uncovered South Carolina    |    2,920 subs | began   6.3 mo ago | account  13 mo | typical       83 | 11 uploads in 30 d | Join no
+   Florida       | Discover Florida             |    3,830 subs | began   5.7 mo ago | account   9 mo | typical       66 | 19 uploads in 30 d | Join yes
+   Texas         | GhostMire                    |    1,220 subs | began  13.4 mo ago | account  13 mo | typical       39 |  8 uploads in 30 d | Join no
+   Arizona       | USAhomes                     |      129 subs | began   8.9 mo ago | account  15 mo | typical        0 |  0 uploads in 30 d | Join -
+   California    | Loving Californian           |    6,600 subs | began   7.9 mo ago | account 126 mo | typical        0 |  0 uploads in 30 d | Join no
+   Florida       | Front Door America           |    8,690 subs | began   9.6 mo ago | account 201 mo | typical        0 |  1 uploads in 30 d | Join no
+   Florida       | The Floridian Insider        |      138 subs | began   6.9 mo ago | account 187 mo | typical        0 |  0 uploads in 30 d | Join -
+   California    | Exposed Towns                |    2,760 subs | began   6.6 mo ago | account   7 mo | typical        0 |  0 uploads in 30 d | Join no
+   Illinois      | Inside Illinois              |       20 subs | began   6.9 mo ago | account   8 mo | typical        0 |  1 uploads in 30 d | Join -
+   California    | MrTown                       |      255 subs | began   9.2 mo ago | account  11 mo | typical        0 |  0 uploads in 30 d | Join -
+   New York      | Holly Watkins                |      217 subs | began   6.9 mo ago | account   8 mo | typical        0 |  0 uploads in 30 d | Join -
+   New York      | Inside NewYork               |       19 subs | began   7.9 mo ago | account   9 mo | typical        0 |  0 uploads in 30 d | Join -
+   Ohio          | Life In Ohio                 |      135 subs | began   3.9 mo ago | account  67 mo | typical        0 |  0 uploads in 30 d | Join -
+   Texas         | Galang Wicak                 |    3,550 subs | began   4.9 mo ago | account   5 mo | typical        0 |  0 uploads in 30 d | Join no
+   Pennsylvania  | Zipcode Files                |    3,140 subs | began   6.9 mo ago | account  10 mo | typical        0 |  0 uploads in 30 d | Join no
+   Texas         | Loving Lone Star             |    5,850 subs | began   7.9 mo ago | account 115 mo | typical        0 |  0 uploads in 30 d | Join no
+   Texas         | InsideTexas                  |    1,520 subs | began   7.9 mo ago | account   9 mo | typical        0 |  0 uploads in 30 d | Join no
+   Texas         | Mr Real Texas                |      345 subs | began  10.9 mo ago | account  18 mo | typical        0 |  0 uploads in 30 d | Join -
+   Pennsylvania  | Beyond the Interstate        |    2,630 subs | began   8.3 mo ago | account   8 mo | typical        0 |  0 uploads in 30 d | Join no
+   Missouri      | Across America               |    3,660 subs | began  11.1 mo ago | account 170 mo | typical        0 |  1 uploads in 30 d | Join no
+
+## P: channels showing a Join button, any age
+   Ohio          | Ohio Unfiltered              |   11,900 subs | began   1.3 mo ago | account 240 mo | typical   47,000 | 29 uploads in 30 d | Join yes
+   Arizona       | Living in Arizona Now        |  186,000 subs | began  99.3 mo ago | account  99 mo | typical   34,000 |  5 uploads in 30 d | Join yes
+   Connecticut   | Gilded Angeles               |    1,100 subs | began   0.9 mo ago | account 240 mo | typical   21,340 | 11 uploads in 30 d | Join yes
+   New Jersey    | New Jersey Uncovered         |   32,500 subs | began  52.3 mo ago | account 107 mo | typical   19,500 | 10 uploads in 30 d | Join yes
+   West Virginia | Hidden West Virginia         |    4,300 subs | began 228.1 mo ago | account 239 mo | typical   10,500 | 18 uploads in 30 d | Join yes
+   Florida       | Sunshine State Insider       |   86,700 subs | began  36.4 mo ago | account 238 mo | typical    9,200 | 15 uploads in 30 d | Join yes
+   Minnesota     | The Cabin Ledger             |    2,500 subs | began   2.2 mo ago | account 136 mo | typical    9,150 | 24 uploads in 30 d | Join yes
+   California    | InsideCalifornia             |   22,100 subs | began   8.8 mo ago | account  12 mo | typical    7,750 | 16 uploads in 30 d | Join yes
+   Tennessee     | Tennessee Insider            |    1,870 subs | began   2.8 mo ago | account   4 mo | typical    5,000 | 21 uploads in 30 d | Join yes
+   Tennessee     | Housenomics                  |    3,770 subs | began   2.0 mo ago | account 242 mo | typical    4,600 | 21 uploads in 30 d | Join yes
+   Indiana       | Houses for Nothing           |    8,820 subs | began   3.0 mo ago | account 241 mo | typical    3,700 | 17 uploads in 30 d | Join yes
+   Colorado      | Colorado Files               |    1,350 subs | began   2.8 mo ago | account   3 mo | typical    2,600 | 25 uploads in 30 d | Join yes
+   Florida       | Florida with Frank           |    2,780 subs | began   3.4 mo ago | account 158 mo | typical    1,700 | 27 uploads in 30 d | Join yes
+   California    | Homeland Brief               |    4,350 subs | began   6.2 mo ago | account 153 mo | typical      730 | 28 uploads in 30 d | Join yes
+   California    | Hello Cali                   |   22,700 subs | began   7.0 mo ago | account  76 mo | typical      717 | 25 uploads in 30 d | Join yes
+   California    | Homeland Scope               |    4,930 subs | began   6.6 mo ago | account   8 mo | typical      266 | 24 uploads in 30 d | Join yes
+   Pennsylvania  | Orchardly                    |    2,350 subs | began   7.9 mo ago | account   8 mo | typical      154 | 18 uploads in 30 d | Join yes
+   New York      | Explore with Alex            |    1,340 subs | began   4.9 mo ago | account   6 mo | typical       84 |  4 uploads in 30 d | Join yes
+   Florida       | Discover Florida             |    3,830 subs | began   5.7 mo ago | account   9 mo | typical       66 | 19 uploads in 30 d | Join yes
+
+# Printed by extras.py
+1. HOW OLD THE ACCOUNTS ARE. Faceless one-state channels whose first listed upload is four months old or less:
+   account made in the last 120 days    308 channels ( 61%) | new ones at 80% of the numbers: 31 of 223 (14%, 95% 10-19)   | Join, 1,000+ subscribers: 1 of 79
+   account 4 to 12 months old            59 channels ( 12%) | new ones at 80% of the numbers: 0 of 18 (0%, 95% 0-18)       | Join, 1,000+ subscribers: 1 of 21
+   account 1 to 5 years old              54 channels ( 11%) | new ones at 80% of the numbers: 4 of 27 (15%, 95% 6-32)      | Join, 1,000+ subscribers: 0 of 14
+   account over 5 years old              80 channels ( 16%) | new ones at 80% of the numbers: 6 of 38 (16%, 95% 7-30)      | Join, 1,000+ subscribers: 6 of 28
+
+2. WHEN THE CHANNELS BEGAN POSTING (first upload), and how they do now. These are channels still posting this month.
+   under 1 month   317 channels | typical upload at 1,000+: 86 of 308 (28%, 95% 23-33)       | middle typical     274 | Join, 1,000+ subscribers: 1 of 44
+   1 to 2 months   140 channels | typical upload at 1,000+: 74 of 140 (53%, 95% 45-61)       | middle typical   1,100 | Join, 1,000+ subscribers: 2 of 61
+   2 to 3 months    35 channels | typical upload at 1,000+: 21 of 34 (62%, 95% 45-76)        | middle typical   2,650 | Join, 1,000+ subscribers: 4 of 28
+   3 to 4 months     7 channels | typical upload at 1,000+: 7 of 7 (100%, 95% 65-100)        | middle typical   4,700 | Join, 1,000+ subscribers: 1 of 7
+   4 to 6 months    29 channels | typical upload at 1,000+: 15 of 28 (54%, 95% 36-70)        | middle typical   1,000 | Join, 1,000+ subscribers: 1 of 20
+   6 to 12 months   23 channels | typical upload at 1,000+: 11 of 22 (50%, 95% 31-69)        | middle typical   1,265 | Join, 1,000+ subscribers: 4 of 14
+   1 to 3 years      3 channels | typical upload at 1,000+: 1 of 3 (33%, 95% 6-79)           | middle typical     358 | Join, 1,000+ subscribers: 0 of 3
+   over 3 years     12 channels | typical upload at 1,000+: 8 of 11 (73%, 95% 43-90)         | middle typical   3,173 | Join, 1,000+ subscribers: 3 of 7
+
+3. FOLLOW-UP, split by size today (5,000 subscribers or more = the channel took off)
+   took off  still at 1,000+: 16 of 26 (62%, 95% 43-78) | stopped 2 | posting but under 1,000: 8
+   smaller   still at 1,000+: 3 of 29 (10%, 95% 4-26) | stopped 12 | posting but under 1,000: 14
+   the same split in earlier rounds, took off: animals 19 of 25, true crime 20 of 27, archaeology 10 of 13, royal history 9 of 15, World War 2 12 of 29
+
+4. CHANNELS WITH A JOIN BUTTON WHOSE VIEWS HAVE FALLEN (typical upload under 1,000)
+   Hello Cali                 California    22,700 subscribers | typical upload   717 views | 25 uploads in 30 days
+   Homeland Scope             California     4,930 subscribers | typical upload   266 views | 24 uploads in 30 days
+   Homeland Brief             California     4,350 subscribers | typical upload   730 views | 28 uploads in 30 days
+   Discover Florida           Florida        3,830 subscribers | typical upload    66 views | 19 uploads in 30 days
+   Orchardly                  Pennsylvania   2,350 subscribers | typical upload   154 views | 18 uploads in 30 days
+   Explore with Alex          New York       1,340 subscribers | typical upload    84 views | 4 uploads in 30 days
+
+5. MINNESOTA, the state picked earlier: every faceless one-state channel
+   Minnesota Hometowns         6,360 subs | began  1.8 months ago | account     3 months old | typical  15,000 | Join no
+   The Cabin Ledger            2,500 subs | began  2.2 months ago | account   136 months old | typical   9,150 | Join yes
+   Minnesota Secrets           1,510 subs | began  2.0 months ago | account     3 months old | typical   8,700 | Join no
+   Vanished Minnesota            933 subs | began  1.0 months ago | account     1 months old | typical   8,450 | Join -
+   Minnesota Back Roads          603 subs | began  1.0 months ago | account     6 months old | typical   4,650 | Join -
+   Pure Minnesota                552 subs | began  1.0 months ago | account    92 months old | typical   1,750 | Join -
+   Adam Minnesota              1,000 subs | began  1.0 months ago | account    48 months old | typical   1,600 | Join no
+   Minnesota Uncovered!!       1,160 subs | began  1.0 months ago | account     2 months old | typical   1,100 | Join no
+   Inside Minnesota               84 subs | began  1.0 months ago | account     2 months old | typical     514 | Join -
+   Mike Minnesota                  7 subs | began  0.5 months ago | account    11 months old | typical     106 | Join -
+   Eighty-Seven Counties           2 subs | began  1.0 months ago | account     2 months old | typical      23 | Join -
+   States Archive                  2 subs | began  0.5 months ago | account   216 months old | typical      15 | Join -
+   Hello Minnesota                 2 subs | began  2.0 months ago | account     2 months old | typical      12 | Join -
+
+6. STATES WITH THE MOST FACELESS ONE-STATE CHANNELS
+   Michigan 29, Texas 28, California 27, Pennsylvania 26, Florida 25, Ohio 24, Louisiana 22, Wisconsin 19, Arizona 19, Oklahoma 18, Missouri 18, Illinois 17 | fewest: New Hampshire 3, Alaska 3, Wyoming 3, Connecticut 3, Hawaii 3, Rhode Island 3
+
+7. NEW CHANNELS AT 80% OF THE NUMBERS, by video length: under 20 min 3 of 34 | 20 to 30 min 30 of 225 | 30 min or more 8 of 47
