@@ -1,5 +1,7 @@
 # Evidence for the first places title
 
+> **Paused on 23 December 2026, before a title was picked.** The rule below was written first. The live searches and title checks were collected, but no result has been written up. Nothing here is a recommendation yet.
+
 The niche is settled: long, faceless documentaries about how people live in different places. This picks the first title.
 
 An earlier title formula of mine, for World War 2, looked excellent on the channels it was built from and failed on channels it had not seen (0 of 19). So this time every idea is found on one half of the channels and checked on the other half before it is used.
